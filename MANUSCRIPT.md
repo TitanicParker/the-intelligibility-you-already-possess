@@ -916,6 +916,954 @@ The next thing we are going to do with it is rather unusual.
 
 We are going to bring a little of its proficiency into view.
 
+## Chapter Four — What You Already Know How to Do
+
+I would like you to consider a little question.
+
+Is the window open?
+
+Imagine that you are in a room with somebody who has asked you that question. You can turn towards the window and look at it. If you see that it is open, you can tell them so.
+
+You have no need to know why the person wishes to know.
+
+Perhaps they are going to leave the room and are concerned about the weather. Perhaps they have been hearing a sound which they thought might be coming from outside.
+
+As long as you can recognise the question and the condition of the window, you can give them an answer.
+
+Now consider a slightly different question.
+
+Can the window be opened?
+
+It might be closed on this occasion. You may nevertheless be perfectly capable of answering the question in the affirmative.
+
+The distinction between the two questions is fundamental to the adequacy of the subsequent conversation. Yet if you were to encounter either of them in the course of your afternoon, you would probably have very little conscious awareness of your proficiency in distinguishing them.
+
+You have been exercising distinctions of this nature for much of your life.
+
+We are now going to turn towards something of the character of that proficiency.
+
+### Two little questions
+
+Suppose somebody asks you where the library is.
+
+You could tell them that it closes at six.
+
+There is nothing particularly difficult about understanding either of these expressions. They both concern the library. You might be quite certain that it does close at six.
+
+Nevertheless, you can already see that the response has not accomplished what the question required.
+
+You would not first have to consult a rule of grammar or investigate a definition of appropriateness.
+
+What did you recognise?
+
+Something about the relationship between the person asking and the person answering had become determinate before you possessed any particular knowledge of the library.
+
+You could recognise what would have to become intelligible for the question to have received an answer.
+
+If the question had concerned a post office halfway around the world, you could have recognised a precisely corresponding inadequacy in the response.
+
+The fact that you are not acquainted with the geographical location of that post office does not deprive you of the means of recognising the inadequacy.
+
+*We can sometimes have a remarkably precise acquaintance with the intelligible requirements of an undertaking in which we possess almost none of the relevant knowledge.*
+
+This is a very congenial kind of intellectual resource.
+
+A child discovers that an adult has not answered their question.
+
+The child may not know the answer. The adult may know a great deal more about the subject than the child. Yet the child may be perfectly capable of recognising that something remains outstanding in the encounter.
+
+There is an interesting possibility of companionship between different histories of acquisition.
+
+Someone who has studied a difficult subject for forty years and someone who has been studying it for forty minutes need not have forty years' difference in their ability to recognise that a question has not been answered.
+
+### Something to look at
+
+Look at these little arrangements.
+
+**●　○**
+
+**○　●**
+
+Now consider these.
+
+**◆　◇**
+
+**◇　◆**
+
+The first two arrangements contain circles. The second two contain diamonds.
+
+Those are intelligible distinctions. They might be quite important to a person interested in circles and diamonds.
+
+However, if you were asked what occurred across the two arrangements of circles, and what occurred across the two arrangements of diamonds, you might recognise a different sort of correspondence.
+
+The particular shapes changed. The relationship between their positions did not.
+
+You could produce another instance with a pencil. You could do it with two objects on a table. You could describe it to somebody who could not see what we are looking at.
+
+Something of what we have recognised is available through the differences between the materials in which we recognise it.
+
+We are able to preserve what we are interested in while permitting considerable variation in other respects.
+
+You can do this with a great deal of sophistication.
+
+You can recognise a tune played on a different instrument. You can recognise a familiar route drawn at a different scale. You can recognise something of the relationship between the branches of a tree and the tributaries of a river without supposing the tree and the river to be the same sort of thing.
+
+Your acquaintance with the intelligible world has acquainted you with far more than a collection of particular objects.
+
+There is a very extensive proficiency in the recognition of relationships which can become operative amidst new circumstances.
+
+Notice that we have not needed to formulate a complete description of that proficiency before making a little use of it.
+
+### A visitor
+
+A visitor enters your house and asks whether they can have a glass of water.
+
+Consider how much you can do with that expression.
+
+You can recognise it as a request rather than an inquiry concerning the visitor's physical ability to possess a glass of water. You can recognise that the visitor has not asked you to establish the manufacturing history of the glass, or to offer an account of the water supply.
+
+You can furnish an answer by doing something which need not involve saying anything.
+
+You might go to the sink, fill a glass and hand it to them.
+
+The visitor can recognise that what they asked for has been made available.
+
+What a remarkable little arrangement between human beings.
+
+The expression need not designate the precise glass which will be employed. The visitor does not need to specify a route through your kitchen. The final movement of your hand is not contained in their sentence.
+
+Much of what would constitute the accomplishment is already intelligibly available without being expressed.
+
+There is no need to articulate the entire circumstances of a request in order for its recipient to recognise its requirements.
+
+Perhaps this visitor was from another country, and the words they employed were an approximate rendition of something they would have expressed with much greater fluency in their first language. That does not necessarily make the little encounter a less adequate one.
+
+Both people can recognise the achievement.
+
+It is not the succession of words by virtue of which they happened to recognise the request which constitutes the entire relationship between them.
+
+And what is being exercised in this little encounter deserves our attention independently of the refinement with which either speaks.
+
+### The correction of a correction
+
+Imagine two people putting up a shelf.
+
+One holds the shelf while the other stands a little distance away.
+
+'It is too high on your side.'
+
+The person holding it makes an adjustment.
+
+'That's better. A little more.'
+
+Another small adjustment is made.
+
+'There.'
+
+For the purpose of this little encounter, what did the last expression accomplish?
+
+It might have furnished the very thing the other person needed to know before proceeding to secure the shelf in place. The person did not need to hear a full description of the situation in order to recognise that no further adjustment was being requested.
+
+Now imagine that the person who said 'There' looks a moment later and notices that they had been taking their bearings from a surface which is itself not level.
+
+The position of the shelf can have remained unchanged during this rather interesting discovery.
+
+The difficulty is no longer merely one of adjusting the shelf.
+
+They have had to reconsider what they had been employing as the criterion for an appropriate adjustment.
+
+There is a difference between the correction of a position and the correction of what we consider to be the right position.
+
+The people involved can recognise both sorts of difficulty. The second may become intelligible through the very success of their earlier activity.
+
+They thought the shelf was right.
+
+They discover something that affects the adequacy of their understanding of what right consists in.
+
+An extraordinary range of human endeavours contains possibilities of this nature. A person learning a language can correct an expression. They can also discover that the rule through which they were deciding what an appropriate expression would be was itself inadequate. A community can correct the conduct of an institution. It can also discover a defect in the standard by which that conduct was being assessed.
+
+We need not treat these as identical accomplishments merely because they might all be spoken of as corrections.
+
+This is going to become quite important.
+
+We can acquire a more precise acquaintance with what we are doing by becoming acquainted with distinctions we have already been capable of exercising.
+
+### Before you have decided what it means
+
+Here is a very small sequence of expressions.
+
+The plant was dying.
+
+The plant was dying, and…
+
+The plant was dying, although…
+
+Read them once more.
+
+A considerable change in the circumstances of your reading may occur upon the addition of a single word.
+
+You may recognise that something remains outstanding in the second expression which was not outstanding in the first. In the third, you probably recognise a somewhat different requirement upon the forthcoming expression.
+
+You do not yet need to be told whether the plant had been well tended. You do not need to know whether somebody is going to discover an unusual disease, or whether the account will concern a failure of their own attention.
+
+You have already been participating in the constitution of the outstandingness.
+
+Consider the following completions.
+
+The plant was dying, although it was receiving plenty of water.
+
+The plant was dying, although I had followed the instructions.
+
+The plant was dying, although the other plants in the garden were flourishing.
+
+The meanings can enter very different inquiries. The first might occasion an investigation of the soil and roots. The second might occasion an investigation of the adequacy of the instructions. The third might occasion an investigation of what distinguishes one particular plant from its neighbours.
+
+Yet all three continuations can be recognised as appropriate in a respect which was already available to your attention before you encountered any of them.
+
+There is a portion of your proficiency which concerns what is fitting, even while the particular meaning through which the fit will be achieved remains unavailable.
+
+Now turn to another respect of your reading.
+
+You might recognise that the contrast concerning the water provides a better beginning to a particular explanation than the contrast concerning the instructions. That discernment would depend upon circumstances which have not yet been furnished.
+
+The recognition of a general requirement and the recognition that a particular accomplishment is adequate to the circumstances in which it is undertaken are not the same achievement.
+
+Very frequently we exercise both without attending to their distinction.
+
+The former can provide direction before we have the knowledge through which the latter becomes possible.
+
+### Here, and not there
+
+A friend says:
+
+'The keys are on the table.'
+
+Now suppose there are three otherwise indistinguishable sets of keys on the table, and you are looking for your own.
+
+The expression is quite intelligible. You might recognise it as a helpful contribution. Yet when you come upon the three sets, the relevance of a further distinction is immediately apparent.
+
+You can ask the friend which set of keys was the one they noticed you leaving there.
+
+Or you might see something of the arrangement which enables you to distinguish your own.
+
+Imagine now that the keys had not been lost at all. The purpose of putting them on the table was that different people preparing to leave the house could use them.
+
+What interests you in this circumstance might be the question of what you are now able to do through your possession of one of the keys.
+
+The particular material objects need not change for the character of our undertaking to change in relation to them.
+
+It is possible for several very different intelligible achievements to concern the same object.
+
+It is possible for the same kind of intelligible achievement to concern very different objects.
+
+You have been quite capable of participating in both possibilities.
+
+Much of our capacity to investigate this territory arises from the fact that we can sustain interest in a particular respect of an encounter without having to deny the importance of its other respects.
+
+We can become interested in the position of the keys without denying their usefulness.
+
+We can become interested in the nature of the accomplishment involved in recognising which keys are yours without losing the significance of their being yours.
+
+### A proficiency becoming available to itself
+
+Let us return to the window with which we began.
+
+A person who has made the distinction between an open window and an openable window need not spend much of their life in the company of that particular distinction. They may go off and do a great many interesting things without encountering it again.
+
+But in making that distinction we have furnished ourselves with a further possibility.
+
+We can ask whether something recognisably similar becomes intelligible when a person distinguishes the existence of a route from their present employment of it.
+
+Or the availability of an acquired mathematical proficiency from the particular occasion of its exercise.
+
+Or the possibility of speaking honestly to somebody from the accomplishment of having spoken honestly to them.
+
+These are matters in which we could become interested quite independently. It is also possible to become interested in a respect of their intelligibility that becomes particularly visible when they are considered together.
+
+A proficiency which has been exercised in the course of countless different undertakings is beginning to furnish the circumstances of an inquiry into its own exercise.
+
+You possess this proficiency.
+
+It is the very resource through which you have been able to consider what is happening throughout these pages.
+
+And there is something that we are now in a position to do with it which ordinarily has very little occasion to be done.
+
+We can attend to what remains the same when the meanings change.
+
+We can also attend to what changes while the meaning, or a substantial part of it, remains the same.
+
+This is the beginning of a rather beautiful adventure.
+
+In the next chapter we will consider the strange intimacy between what an expression means and the form of its intelligible accomplishment.
+
+They have accompanied one another through every intelligible sentence you have ever read.
+
+Perhaps we are now sufficiently acquainted with our own proficiency to discern one without losing the other.
+
+## Chapter Five — On the Other Side of Meaning
+
+We have been reading together for quite a while now.
+
+I would like to ask you a peculiar question about the reading.
+
+At any point, have you encountered an intelligible structure separately from the meaning which became intelligible to you?
+
+I am not asking whether you have been able to consider a sentence grammatically, or whether you have noticed that two passages have a similar arrangement of words.
+
+I am asking you about the actual encounter in which something became intelligible.
+
+Perhaps we should approach the question a little more slowly.
+
+The meeting has been postponed.
+
+There is a very ordinary sort of intelligibility in that expression. You can receive it quite fluently.
+
+You may recognise its meaning without knowing what the meeting concerns, who decided to postpone it, or how the people involved will be affected by the decision.
+
+What has become intelligible to you has a determinate character, even while a great many matters concerning its particular significance remain open.
+
+Now suppose the meeting was one you greatly wished to avoid.
+
+Something more might become intelligible through the encounter.
+
+The character of the postponement in your life has no need to have been specified in the expression.
+
+Nevertheless, you did not have to encounter something called 'the structure of the announcement' and then fit the meaning of your relief into it.
+
+Your experience need not have contained that separation.
+
+This is one of the extraordinary naturalnesses of intelligible life.
+
+What becomes intelligible and the manner in which it becomes an intelligible achievement arrive in a remarkable intimacy.
+
+### Across the languages
+
+Imagine a person who has worked for many years as a translator.
+
+Somebody gives them the following expression.
+
+One of these two keys opens the front door, and the other opens the back door.
+
+To convey what has been understood, a translation may require the use of quite a different grammatical arrangement. The particular expressions through which the differences between the keys and between the doors are made available may be very unlike the English expressions.
+
+Yet something essential to the success of the original articulation must become available again.
+
+It would not be an adequate translation of that particular understanding to represent both keys as opening the front door.
+
+Nor would it be enough merely to furnish its recipient with the knowledge that there are two keys.
+
+The translator can recognise what must survive the change of language.
+
+A person who has acquired a proficiency in more than one language may become so adept at this kind of discernment that its extraordinary character almost entirely eludes their attention.
+
+Consider how much remains open to the translator in the choice of expressions, and how little remains open in the question of what relationship the chosen expressions are to establish.
+
+They possess a freedom in one respect that is accompanied by a very definite requirement in another.
+
+*The possibility of being articulated differently belongs to the richness of an intelligible achievement, not to an inadequacy in its constitution.*
+
+The language may change. The relationship made intelligible may remain.
+
+Now imagine the same two keys having been the subject of a conversation conducted through gestures.
+
+Someone holds up a key, points towards one door, makes the appropriate movement with their hand and proceeds to make the other key's relationship to the other door equally clear.
+
+What becomes intelligible need not have been constituted through a grammatical sentence at all.
+
+There is something of enormous interest here to our investigation.
+
+But we have not yet reached the other side of meaning.
+
+### Two arrangements
+
+Think of the following little circumstances.
+
+A row of trees contains two small trees between two pairs of large trees.
+
+Four people are seated around a circular table, and the arrangement of places they occupy is reproduced by four counters on a piece of paper.
+
+In a sketch of a room the doorway has the same position in relation to the two windows as it has in the room itself.
+
+A model of a bridge preserves the disposition of its supports.
+
+A set of beats is arranged in the same pattern as a set of flashes of light.
+
+There can be a great variety of meanings in our acquaintance with these examples.
+
+One could become a rather interesting inquiry into landscaping. Another could be an inquiry into the relationship between a drawing and the space it represents. The final example might be particularly interesting to somebody investigating correspondences between sound and vision.
+
+Notice what you can recognise in the following expressions.
+
+The arrangement of the beads mirrors the arrangement of the stars.
+
+The ordering of the paintings reproduces the ordering of the events.
+
+The distribution of the openings follows the same pattern as the distribution of the openings on the opposite wall.
+
+The arrangement of colours in the small picture is the same as the arrangement in the larger one.
+
+The positions of the pieces are the same in both diagrams.
+
+*Something may already be becoming familiar to you.*
+
+The materials keep changing. You are not acquiring a particularly extensive knowledge of stars, painting, architecture or colour through these expressions.
+
+Nevertheless, the character of something they have accomplished has begun to make an impression upon your attention.
+
+Perhaps you would recognise another expression of this nature more readily now than you would have recognised it a few minutes ago.
+
+For example:
+
+The disposition of the branches in the drawing corresponds to the disposition of the branches in the tree.
+
+You could go on encountering expressions of this nature through a vast diversity of meanings.
+
+There is a recognisable character to the accomplishment that is not reproduced merely by repeating the things it concerns.
+
+One of the voices of the Fifty-Four has this very concise articulation:
+
+*The same arrangement.*
+
+That is not a miniature inventory of all the matters to which the form applies. Nor does it require that all expressions realising the form employ those three words.
+
+Its interest for us is that it can direct our recognition towards something that has been familiar throughout the succession of examples.
+
+We will return to this particular form when we become acquainted with the architecture.
+
+For now, let us remain with the experience of having recognised something beneath the extraordinary diversity of meanings.
+
+### A correspondence that concerns something else
+
+Let us stay with the stars and the beads.
+
+Suppose that one of the beads represents a particular star.
+
+Two beads can be placed in just the same arrangement as two stars without their having been assigned this particular representational relationship.
+
+It is possible for the beads to become a means of identifying which of the stars is being referred to.
+
+There is a difference between the recognition of the same arrangement and the recognition that something occupies the corresponding role in another intelligible circumstance.
+
+A person can discover the former without having discovered the latter.
+
+How interesting it is that the very proximity of these accomplishments can make their distinction particularly rewarding.
+
+Imagine that an adult uses an apple and three oranges to communicate something of the relationship between the sun and three planets to a child.
+
+There may be a recognisable correspondence in the disposition of the objects. The fruit may also represent different elements in the child's developing understanding.
+
+The apple can be placed in a correspondingly central position without its particular representational role having become intelligible to the child.
+
+Conversely, while the fruit is still sitting in a little pile on the table, the child may understand from the adult's instruction which one is going to represent the sun. The mapping of roles can be established before the spatial pattern is realised.
+
+The similarities of content can be very great.
+
+The accomplishments we are interested in can be different.
+
+Consider once again the quite astonishing capacity you have for discerning differences of this nature.
+
+You can do so without losing the recognition of what the fruit is or what the child is trying to understand.
+
+There is no need to remove meaning from the encounter to investigate its intelligible constitution.
+
+It is through our acquaintance with the meaningful encounters that we come to discern their constitutions.
+
+### The same subject
+
+Imagine a door that is presently locked.
+
+It is possible to articulate something concerning the position of the door.
+
+It is possible to articulate something concerning the relationship between the door and the key.
+
+It is possible to articulate something concerning a fault in its locking mechanism.
+
+It is possible to articulate something concerning a previously unavailable route that would be opened by unlocking it.
+
+And it is possible to articulate something concerning the completion of a search for a means of locking the building.
+
+We could spend a great deal of time in the company of the same door and repeatedly encounter intelligible achievements whose constitutions are quite different.
+
+The fact that their subject matter is shared could make it particularly easy to mistake them for one another.
+
+We can make the distinction more intimate.
+
+Consider these three little expressions.
+
+The door is open.
+
+Through that door we can reach the garden.
+
+We need no longer wait for the door to be unlocked.
+
+Imagine the same door, on the same occasion, with its handle, frame and hinges in exactly the same arrangement.
+
+In the first encounter somebody might be identifying the present condition of the door. In the second the bearing of that availability on a particular destination becomes intelligible. In the third a former impediment to the undertaking no longer needs to govern the participants' activity.
+
+These may be contributions to one little episode in the lives of two people. A shared physical circumstance may furnish the material of each of them.
+
+Their intelligible accomplishments are distinguishable.
+
+Even a succession of words as familiar as 'The door is open' can fulfil different undertakings in different circumstances. It can be an observation to be taken into account, an answer to a question, or the report of something that has been accomplished after considerable difficulty.
+
+When we come to examine an expression, it will matter which achievement is being established through it.
+
+The words can provide extraordinary assistance in this discernment without always settling it independently of the circumstances.
+
+*The structure with which we are concerned is the character of an accomplished intelligibility, not a feature to be mechanically extracted from the words.*
+
+### What we have to do with meaning
+
+There is perhaps something rather difficult to contemplate in all this.
+
+If we distinguish the structure of an intelligible accomplishment from its particular meaning, it might seem that what remains is an exceedingly poor thing.
+
+Consider the expression:
+
+After all those years, they finally understood one another.
+
+It can be deeply moving. The richness of what has become intelligible may come largely from the particular human circumstances which this expression allows us to contemplate. You may be reminded of experiences in your own life. You may imagine what has now become possible for the two people.
+
+Another expression may be of considerable importance to a mathematician, or a child, or a person who has been waiting a very long time to receive a particular piece of information.
+
+When we recognise the structural identity of an accomplishment, we are not required to regard those meanings as somehow secondary in the lives of the people to whom they become intelligible.
+
+They may be of incalculable importance.
+
+The structure itself does not contain all those meanings. It does not have a biography, a particular sense of the importance of the occasion, or a preference for whether the achievement will be made by this person rather than another.
+
+It is a constitution through which particular meanings can be realised.
+
+Nor should we think of that constitution as one further particular meaning amidst all the other meanings of the expression.
+
+If I give an account of a structural identity in words, my account will itself become meaningful. Those words may be concerned with structure, but their meaningfulness is part of the intelligible achievement of the account.
+
+There is a distinction between the structure itself and the meaning through which we make it the object of our examination.
+
+Consider how easily the two could become conflated.
+
+We might regard a description of a cell's identity as the meaning shared by all the expressions realising it. But a description is another intelligible accomplishment. The description itself can be articulated differently, and can become intelligible through a form different from the one it concerns.
+
+We can employ a contrast to explain a correspondence.
+
+We can employ a correspondence to make a distinction intelligible.
+
+We can articulate a requirement that will enable somebody to recognise an accomplishment precisely because our expression has not yet been furnished with an example of its fulfilment.
+
+The architecture is available to our examination through its own exercise.
+
+There is something quite extraordinary about that circumstance.
+
+### A few words doing a great deal
+
+Think of a long explanation somebody has just given you.
+
+It might be a proof of a mathematical theorem.
+
+It may contain an enormous quantity of detail. It may concern relationships the audience has taken many years to acquire the ability to understand.
+
+Then suppose the person says:
+
+This is the result I want you to remember.
+
+A little act of articulation can bring a considerable intellectual accomplishment into the attention of another person as a single matter.
+
+The proof can now become the subject of a subsequent question. The complete result can become a premise in another proof. Somebody may investigate whether it has a bearing on an undertaking that has never been considered in this connection before.
+
+There is a great significance to the fact that a new structural accomplishment can accommodate an earlier intelligible accomplishment as its material.
+
+It can accommodate hundreds of such accomplishments.
+
+Its structural identity does not have to multiply in proportion to the complexity of what we can make available through it.
+
+Imagine an investigator being obliged to acquire a wholly new fundamental form of intelligibility each time a more complex meaning became possible.
+
+How different the future of intellectual life would be.
+
+But we have a resource of a very different character.
+
+We can take something which has become intelligible in the course of a lifetime of inquiry and make it the subject of the simplest intelligible observations.
+
+We can draw attention to it.
+
+We can ask a question concerning it.
+
+We can discover a distinction in our acquaintance with it which alters the significance of that lifetime of inquiry.
+
+And the discovery itself becomes available for further activity of these very familiar kinds.
+
+### The intimacy
+
+Look once more at the words you are reading.
+
+We have been investigating the distinction between an intelligible structure and the particular meaning through which it becomes actual within our shared undertaking.
+
+There has not been a point at which the two have had to part in order for us to make the distinction.
+
+The meanings have kept arriving in intelligible wholes.
+
+What we have attained is a change in what we can discern in their arrival.
+
+We can begin to recognise the abundance of meaning without being obliged to suppose that an equally abundant multiplication of fundamental structural identities is involved in its realisation.
+
+There is no contradiction in the possibility of a finite architecture participating in the constitution of meanings that it cannot contain in advance.
+
+Its finitude would be of quite a different character from a limit placed upon the originality of a human life.
+
+What a wonderful possibility for our investigation.
+
+But there remains a question.
+
+If the forms we have begun to recognise concern intelligible accomplishments, what kind of event is an accomplishment?
+
+What is it that we recognise when we recognise that something has become enough?
+
+We have been making this discernment all along.
+
+Let us give it the attention it deserves.
+
+## Chapter Six — The Nature of Enough
+
+Somebody asks you what time it is.
+
+You look at your watch.
+
+You answer.
+
+For the purposes of that little exchange, the person may not require anything further from you.
+
+There is a moment in the encounter at which a question that was previously outstanding no longer needs to be outstanding.
+
+It is a phenomenon of extraordinary frequency.
+
+And we have a wonderful proficiency in recognising it.
+
+A conversation might move immediately to the next subject. The person might thank you and go on their way. You might never discover why they wanted to know the time.
+
+The occurrence of an accomplishment is so ordinary in our lives that we rarely provide it with any conscious consideration of its own.
+
+Yet we are extraordinarily dependent upon the adequacy of the accomplishment in our further activity.
+
+The answer may furnish somebody with a means of deciding whether to make a telephone call, whether to order a cup of coffee, or whether to set off on a journey.
+
+Something which was previously outstanding can become one of the conditions of another undertaking.
+
+What is the nature of that transformation?
+
+### An answer that is standing by
+
+Imagine that somebody asks a question about when a particular shop closes.
+
+The person to whom they address their question responds that the shop closes at five.
+
+There is a very familiar sufficiency to the response.
+
+And we can entertain a number of perfectly intelligible possibilities concerning the encounter.
+
+The person might be mistaken. Perhaps the shop now closes at four.
+
+They might be telling the truth but not know that the shop is closed for renovations.
+
+Or the recipient might hear 'nine' instead of 'five.'
+
+Notice the different characters of difficulty which can arise.
+
+In one case we might be entirely clear about what has been communicated, and discover that the information is inaccurate.
+
+In another, the information might be accurate, but insufficient for a particular purpose other than the one the speaker understood the question to concern.
+
+In the last, the very intelligibility made available may not have been the intelligibility subsequently acquired.
+
+We can discover the inadequacy of a particular accomplishment without requiring it to have been unintelligible in every respect.
+
+An inaccurate map can be quite beautifully drawn. An inadequately warranted conclusion can be expressed with extraordinary clarity. A misunderstood instruction can give rise to a very coherent course of activity which is nonetheless inappropriate to the circumstances.
+
+Intelligibility is not a substitute for truth.
+
+Indeed, the possibility of discovering an inaccuracy or a misunderstanding depends upon our ability to recognise something of the achievement with whose adequacy we are concerned.
+
+The question of whether an accomplishment is adequate in a particular respect can itself become the subject of a further intelligible undertaking.
+
+The distinction is worth preserving.
+
+We are investigating the constitution of accomplished intelligibility, not distributing a certificate of truth or goodness to everything that becomes intelligible.
+
+### Enough to what?
+
+Imagine walking along a road and coming upon a river.
+
+You wish to get to the other side.
+
+Someone points out a bridge in the distance.
+
+There has been a wonderful little enlargement of your acquaintance with the circumstances of your undertaking. A way across has become available to your understanding.
+
+But you have not yet crossed the river.
+
+The bridge might be a quite adequate answer to the question of how to get across. The discovery might be a perfectly real accomplishment even if you have no intention of employing it for another half hour.
+
+There is a difference between completing the inquiry into the availability of a way across and completing the journey across.
+
+There is a difference again between establishing that the bridge will bear your weight and actually arriving on the other side.
+
+Let us make the little circumstances a bit more complicated.
+
+You arrive at the bridge and discover that it has been temporarily closed for repairs.
+
+Someone has made arrangements through which another way of crossing is available.
+
+You might find that the second way is considerably less convenient.
+
+But if the undertaking which concerns you is simply to reach the other side, you may recognise its sufficiency without judging it the most desirable of all possible arrangements.
+
+The question of what is sufficient acquires its definiteness in relation to a particular undertaking.
+
+*Something can be enough in a respect in which we have no wish for it to be everything.*
+
+We exercise this discernment very frequently.
+
+A satisfactory answer to a question need not be a comprehensive account of its subject. The remark that someone will be arriving at half past six can be quite sufficient without furnishing you with the history of the person's afternoon.
+
+A well-constructed explanation need not concern everything its author knows about the subject.
+
+A chair need not become a better means of doing a great many other things in order to become a sufficient means of sitting down.
+
+The nature of enough concerns what has been accomplished in the respect in which an accomplishment was called for.
+
+There is a rather interesting generosity to this aspect of intelligibility.
+
+Through it one person can genuinely fulfil the requirements of a little undertaking without having to possess an understanding of the entirety of the lives in which it is situated.
+
+### The invitation of the unfinished
+
+A person is telling you about an evening they spent with some friends.
+
+'Just as the meal was finishing…'
+
+Your attention can remain with the arising possibility of what follows.
+
+You may recognise that something has become outstanding through the very character of what has been said.
+
+The person might stop there because a telephone has begun to ring.
+
+You can recognise the interruption of the activity without knowing the particular expression with which it would have continued.
+
+But suppose the person says:
+
+'Just as the meal was finishing, the lights went out.'
+
+This expression can accomplish something that the first could not accomplish, although it may be the beginning of a considerable amount of interesting conversation.
+
+You can recognise something of the completion of a particular articulation without supposing that the conversation itself has come to an end.
+
+Imagine how differently we could conduct our conversations if the emergence of every new possibility made the preceding articulation somehow deficient.
+
+An earlier expression would never be allowed to have achieved anything while another expression remained possible.
+
+An intellectual undertaking can have an extraordinary profusion of unanticipated consequences which owe their possibility to the sufficiency of a particular attainment.
+
+It is important that we distinguish what has not yet been accomplished from what is now available to become another undertaking.
+
+Those are two very different kinds of future.
+
+Think of a person repairing a bicycle in the morning.
+
+The repair has been completed.
+
+A journey becomes possible.
+
+The journey that has not yet occurred is an extraordinary vindication of the sufficiency of the earlier accomplishment, rather than a further deficiency of the repair.
+
+We may even find that the possibility of an exciting journey had not occurred to the person until the bicycle was working.
+
+*Completion can be amongst the circumstances of a future whose character we have yet to discover.*
+
+What a resource this is in a world so rich in possibilities of becoming.
+
+### The moment at the workbench
+
+People are engaged in the construction of a little wooden frame. They have four pieces of wood of appropriate dimensions. They have the means of fastening the pieces together.
+
+They can bring the pieces to the workbench and recognise all of them as the pieces needed to make the frame.
+
+A great many preparations may have been entirely adequate before the frame itself becomes a reality.
+
+The corners have to enter into particular relationships with one another. The individual pieces have to acquire determinate roles in the resulting arrangement. It must become possible for the whole arrangement to remain in place when the people no longer hold it together with their hands.
+
+What interests us for the moment is not an account of the activities by which frames are manufactured.
+
+It is the question of what has become sufficient.
+
+The last fastening is put in place.
+
+One of the people steps back and looks at the frame.
+
+Another picks it up and has a rather pleasing experience of the capacity of the completed arrangement to remain what it is while being moved.
+
+Consider a few distinctions.
+
+They have not manufactured all four pieces of wood at that moment.
+
+They have not necessarily discovered a new technique of fastening pieces of wood.
+
+But something has become a whole which was not previously available as a whole in the same respect.
+
+It has been accomplished through the establishment of a particular condition of organisation.
+
+And it is now available for something further.
+
+We could become interested in the fact that there is a frame.
+
+We could become interested in the manner in which its parts sustain one another.
+
+We could become interested in what the completed organisation is now capable of doing.
+
+The same collection of wood may furnish the material of each of these investigations.
+
+Notice how much of the character of any one of these accomplishments would be lost if we did not distinguish the nature of the achievement from the particular manner in which it is constituted and available.
+
+The formal inquiry begins to become very interesting at precisely this point.
+
+### Three things to attend to
+
+Suppose somebody has set out to correct a clock which is displaying the wrong time.
+
+We could attempt to become acquainted with the character of the accomplishment through a few rather ordinary questions.
+
+*What has changed?*
+
+The answer may concern a fault in what the clock was displaying, and the correction of that fault.
+
+But not all the circumstances of the accomplishment are contained in the answer that something has been corrected.
+
+Consider a different question.
+
+*What makes the change complete?*
+
+Perhaps the clock was only a little slow and the correction has been made by adjusting the position of its hands. The decisive result, in this undertaking, is an accurately displayed time.
+
+If instead a house contains several clocks that have to remain coordinated with one another, the correction of a single displayed time may not constitute the sufficiency of the undertaking. The relevant agreement has to hold across the several clocks.
+
+And there may be an undertaking in which the problem is that the clocks remain governed by a faulty reference. Altering the hands once will not suffice if the old reference continues to determine how they subsequently run. The old dependency has to cease to govern the result.
+
+These are not necessarily three degrees of severity of the same difficulty.
+
+They direct attention towards differences in the constitution of the accomplishment itself.
+
+And there is yet another question that we can ask.
+
+*How does the achievement remain available?*
+
+A determination can have been established which we can recognise again. An arrangement can remain intelligible through the relationships by which it is sustained. An accomplishment can make a difference to what becomes possible in the subsequent activity of the people who employ it.
+
+Consider a person who has made a correction to the time shown on a clock and a person who has made a correction to the running of a clock.
+
+The two clocks can display the same time at the moment we encounter them.
+
+The ongoing operation of the clock may nevertheless be of the very character of the second person's accomplishment.
+
+The questions are closely connected.
+
+If we ask them well, they do not have to supply us with three independent characteristics which can subsequently be added together to describe a completed arrangement.
+
+They can direct us towards three distinguishable aspects of one and the same achievement, each of which helps determine how the others become actual in that achievement.
+
+There is something of the richness of a single accomplishment that becomes available through their conjunction.
+
+This will matter a great deal as we proceed.
+
+### The many ways of arriving
+
+Imagine that someone has been attempting to open a jar.
+
+The lid finally yields.
+
+There is a rather lovely little moment in which something previously required of the person ceases to be required.
+
+They are no longer obliged to direct their attention towards opening the jar. They can do the thing for the sake of which they wished to open it.
+
+Now consider somebody who has been trying to find a way of explaining a difficulty to their friend.
+
+Eventually the friend understands.
+
+The speaker may have a remarkably similar experience of no longer needing to continue the explanatory undertaking.
+
+The achievements can have consequences of quite different significance. One might alter the character of an entire relationship, whereas the other might make it possible to put some jam on a piece of toast.
+
+We can nevertheless become acquainted with something in the nature of their arrival.
+
+There is a difference between the availability of a route and the arrival for the sake of which the route became interesting to us.
+
+There is also a difference between arriving somewhere and no longer being governed by an outstanding matter.
+
+A person who has arrived at a station may still have the demand of purchasing a ticket. Someone else may discover in a conversation that a purchase they have already made means they have no outstanding requirement to purchase another ticket at all.
+
+We are becoming more sensitive to possibilities of distinction.
+
+The same general sort of interest can provide us with the beginning of a much closer acquaintance with what is being accomplished.
+
+And the distinctions can become available through things of extraordinary diversity.
+
+We need not spend our lives enquiring exclusively into clocks, bridges or railway stations to benefit from what we begin to recognise through them.
+
+### The unfinished life
+
+There is perhaps a much more personal significance to the phenomenon of sufficiency than we ordinarily recognise.
+
+A person can make a quite adequate contribution to the life of another person without being in possession of all the means through which that other person's wellbeing will subsequently be determined.
+
+You may speak kindly to someone this afternoon.
+
+You may discover that a matter which was outstanding between the two of you has become sufficiently clear.
+
+You may be able to leave them to the freedom of their own future.
+
+In many aspects of our lives, we might benefit from an acquaintance with the difference between what is enough and what would be everything.
+
+An accomplishment that has become sufficient does not require the person who achieved it to cease developing. A person who has much to learn need not be making an inadequate contribution whenever they exercise something of what they have already learned.
+
+Indefinite possibility need not mean indefinite inadequacy.
+
+There is an invitation here to consider the significance of what we can genuinely accomplish in the company of other human beings.
+
+There is also an invitation to rest.
+
+You can have understood something sufficiently for now.
+
+You need not continue making it more and more explicit at every subsequent moment in order to justify the adequacy of your encounter with it.
+
+You can exercise what you have acquired without continuing to give your attention to its acquisition.
+
+And there can be occasions on which the sufficiency of an earlier undertaking consists precisely in your being able to attend to something else.
+
+### The first movement of our architecture
+
+We have spent quite a little time with what happens when something becomes enough.
+
+There has been very little need to leave the familiar circumstances of our lives during the investigation.
+
+Yet we have begun to furnish ourselves with some quite precise inquiries into the constitution of an intelligible accomplishment.
+
+Consider the first of our three questions.
+
+What has changed?
+
+We might be concerned with the recognition of a difference, the making available of a possibility, the establishment of a relationship, the correction of something inadequate, the organisation of things into a whole, or the discharge of a demand which was previously outstanding.
+
+You have been encountering these kinds of change throughout the book.
+
+You have been exercising them in your reading.
+
+And you were exercising them long before we began.
+
+They concern something quite different from the things about which you have been reading.
+
+In the next chapter we will begin to bring their identities into much greater clarity.
+
+It is not a step towards an inventory of everything that can happen in a human life.
+
+It is a step towards an acquaintance with the extraordinary economy of what makes a human life's accomplishments intelligible.
+
 ## Conclusion — The world is still here
 
 There is something delightful about reaching the end of a book on intelligibility.
