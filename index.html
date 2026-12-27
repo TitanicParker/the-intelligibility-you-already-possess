@@ -77,6 +77,36 @@
       article h1 { font-size:clamp(2.6rem,9vw,4rem); }
     }
     @media print { header,.sidebar,.mobile-nav,.status,.skip { display:none!important; } body { background:#fff;color:#161616;font-size:12pt; } .layout { display:block; max-width:none;padding:0; } article h1,article h2 { break-after:avoid; } .table-wrap { overflow:visible; } table { min-width:0;font-size:9pt; } }
+    .quote-button { font:600 13px/1.4 var(--sans); background:transparent; color:var(--accent); border:1px solid var(--line); border-radius:4px; padding:.6rem .85rem; cursor:pointer; white-space:nowrap; }
+    .quote-button[aria-pressed="true"] { background:var(--accent); color:var(--paper); border-color:var(--accent); }
+    .quote-help { margin:0 auto; max-width:1220px; padding:.3rem 2rem .6rem; color:var(--muted); font:13px/1.5 var(--sans); }
+    .quote-help[hidden] { display:none; }
+    .quote-sentence { border-radius:3px; }
+    .quote-mode .quote-sentence { cursor:pointer; }
+    .quote-mode .quote-sentence:hover, .quote-mode .quote-sentence:focus-visible { background:var(--panel); outline:none; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:.18em; }
+    .quote-dialog { width:min(94vw,700px); max-height:94dvh; padding:0; border:1px solid #314953; border-radius:8px; background:#0b141c; color:#eafff7; overflow:auto; font:14px/1.5 var(--sans); }
+    .quote-dialog::backdrop { background:rgba(5,8,13,.75); }
+    .quote-dialog-head { display:flex; align-items:center; justify-content:space-between; padding:.85rem 1rem; border-bottom:1px solid #263d49; position:sticky; top:0; background:#0b141c; z-index:1; }
+    .quote-dialog-head h2 { font-size:15px; font-weight:600; margin:0; }
+    .quote-close { border:0; color:#eafff7; background:none; cursor:pointer; font:24px/1 var(--sans); padding:.3rem; }
+    .quote-preview { padding:1rem; display:grid; justify-items:center; }
+    #quote-canvas { max-width:100%; max-height:62dvh; height:auto; width:auto; object-fit:contain; border:1px solid #263d49; border-radius:3px; }
+    .quote-actions { display:flex; gap:.55rem; flex-wrap:wrap; padding:0 1rem 1rem; align-items:center; justify-content:center; }
+    .quote-actions button,.quote-actions a { display:inline-flex; align-items:center; justify-content:center; border:1px solid #3c6068; background:transparent; color:#eafff7; font:600 13px/1.4 var(--sans); padding:.65rem .9rem; border-radius:4px; cursor:pointer; text-decoration:none; }
+    .quote-actions .primary { background:#64ffd2; border-color:#64ffd2; color:#08131e; }
+    .quote-actions button:disabled,.quote-actions a[aria-disabled="true"] { opacity:.4; pointer-events:none; }
+    #quote-feedback { padding:0 1rem 1rem; margin:0; text-align:center; color:#b6c8c8; font:13px/1.4 var(--sans); }
+    #stencil-frame { position:fixed; left:-12000px; top:0; width:1080px; height:1080px; border:0; pointer-events:none; }
+    @media(max-width:620px) {
+      .bar { flex-wrap:wrap; gap:.4rem; }
+      .brand { margin-right:auto; font-size:18px; }
+      .tabs { order:3; width:100%; }
+      .tabs button { flex:1; }
+      .quote-button { padding:.45rem .6rem; }
+      .quote-help { padding:.25rem 1rem .5rem; }
+      html { scroll-padding-top:8.5rem; }
+    }
+    @media print { .quote-dialog,#stencil-frame,.quote-help { display:none!important; } }
   </style>
 </head>
 <body>
@@ -88,7 +118,9 @@
         <button type="button" data-view="manuscript" aria-current="page">Manuscript</button>
         <button type="button" data-view="appendices">Appendices</button>
       </nav>
+      <button id="quote-toggle" class="quote-button" type="button" aria-pressed="false" title="Select a sentence or highlight a passage to make a shareable image">Quote image</button>
     </div>
+    <div class="quote-help" id="quote-help" role="status" hidden>Select any sentence to create its shareable quote image. Or highlight a passage and choose Quote image.</div>
   </header>
   <div class="layout">
     <aside class="sidebar">
@@ -105,6 +137,13 @@
       <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> or the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a>.</p></noscript>
     </main>
   </div>
+  <dialog class="quote-dialog" id="quote-dialog" aria-labelledby="quote-title">
+    <div class="quote-dialog-head"><h2 id="quote-title">Quote image</h2><button class="quote-close" id="quote-close" type="button" aria-label="Close quote image">×</button></div>
+    <div class="quote-preview"><canvas id="quote-canvas" role="img" aria-label="Selected quotation on Theorem Zero visual" hidden></canvas></div>
+    <div class="quote-actions"><button class="primary" id="share-quote" type="button" disabled>Share image</button><button id="copy-quote" type="button" disabled>Copy image</button><a id="download-quote" download="the-intelligibility-you-already-possess-quote.png" aria-disabled="true">Download PNG</a></div>
+    <p id="quote-feedback" role="status"></p>
+  </dialog>
+  <iframe id="stencil-frame" src="theorem-zero-stencil.html" title="Theorem Zero quote background" aria-hidden="true" tabindex="-1"></iframe>
   <script>
     "use strict";
     const files = { manuscript: "MANUSCRIPT.md", appendices: "THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md" };
@@ -223,7 +262,7 @@
         if(!response.ok) throw new Error("HTTP "+response.status);
         const parsed=markdown(await response.text());
         if(ticket!==generation) return;
-        text.innerHTML=parsed.html; showContents(parsed.contents,view);
+        text.innerHTML=parsed.html; selectedPassage=""; prepareSentences(); showContents(parsed.contents,view);
         status.textContent=""; current=view;
         const latest=route(); scrollToSection(latest.view===view?latest.id:"");
       } catch(error) {
@@ -235,6 +274,168 @@
         status.append(p,retry,link);
       }
     }
+    const quoteToggle=document.getElementById("quote-toggle");
+    const quoteHelp=document.getElementById("quote-help");
+    const quoteDialog=document.getElementById("quote-dialog");
+    const quoteCanvas=document.getElementById("quote-canvas");
+    const quoteFeedback=document.getElementById("quote-feedback");
+    const shareQuote=document.getElementById("share-quote");
+    const copyQuote=document.getElementById("copy-quote");
+    const downloadQuote=document.getElementById("download-quote");
+    const stencilFrame=document.getElementById("stencil-frame");
+    let quoteMode=false, quoteFile=null, quoteBlob=null, quoteURL=null, quoteTicket=0, selectedPassage="", lastQuoteTrigger=null;
+    const sentenceSegmenter=typeof Intl.Segmenter==="function"?new Intl.Segmenter("en",{granularity:"sentence"}):null;
+    function segmentSentences(s) {
+      const raw=sentenceSegmenter?Array.from(sentenceSegmenter.segment(s),x=>({index:x.index,segment:x.segment})):Array.from(s.matchAll(/[^.!?…]+(?:[.!?…]+["'”’)]*|$)|[.!?…]+/g),x=>({index:x.index,segment:x[0]}));
+      return raw.map(x=>{const a=x.segment.search(/\S/),trimmed=x.segment.trim();return a<0?null:{start:x.index+a,end:x.index+a+trimmed.length,value:trimmed};}).filter(Boolean);
+    }
+    function boundary(block,offset) {
+      const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
+      let remaining=offset,last=null;
+      while(walker.nextNode()) {
+        const node=walker.currentNode;last=node;
+        if(remaining<=node.length) return [node,remaining];
+        remaining-=node.length;
+      }
+      return last?[last,last.length]:null;
+    }
+    function prepareSentences() {
+      // Work from the final sentence backwards so text offsets remain stable.
+      // DOM ranges preserve emphasis and inline code instead of rewriting the prose.
+      for(const block of text.querySelectorAll("p,li,h1,h2,h3,h4,h5,h6,td,th")) {
+        if(block.querySelector(".quote-sentence")||block.closest("pre"))continue;
+        const full=block.textContent;
+        const segments=segmentSentences(full);
+        for(const s of segments.reverse()) {
+          const start=boundary(block,s.start),end=boundary(block,s.end);
+          if(!start||!end)continue;
+          const range=document.createRange();range.setStart(...start);range.setEnd(...end);
+          if(range.collapsed)continue;
+          const span=document.createElement("span");span.className="quote-sentence";span.dataset.quote=s.value;
+          span.append(range.extractContents());range.insertNode(span);
+        }
+      }
+      updateQuoteMode();
+    }
+    function updateQuoteMode() {
+      text.classList.toggle("quote-mode",quoteMode);
+      quoteToggle.setAttribute("aria-pressed",String(quoteMode));
+      quoteHelp.hidden=!quoteMode;
+      for(const span of text.querySelectorAll(".quote-sentence")) {
+        if(quoteMode){span.tabIndex=0;span.setAttribute("role","button");span.setAttribute("aria-label","Create quote image: "+span.dataset.quote);}
+        else{span.removeAttribute("tabindex");span.removeAttribute("role");span.removeAttribute("aria-label");}
+      }
+    }
+    function selectionInText() {
+      const sel=window.getSelection();
+      if(!sel||sel.isCollapsed||!text.contains(sel.anchorNode)||!text.contains(sel.focusNode))return "";
+      return sel.toString().trim().replace(/\s+/g," ");
+    }
+    document.addEventListener("selectionchange",()=>{const s=selectionInText();if(s)selectedPassage=s;});
+    text.addEventListener("pointerdown",()=>{selectedPassage="";});
+    quoteToggle.addEventListener("pointerdown",()=>{selectedPassage=selectionInText()||selectedPassage;});
+    quoteToggle.addEventListener("click",()=>{
+      const selected=selectionInText()||selectedPassage;
+      if(selected){openQuote(selected,quoteToggle);selectedPassage="";return;}
+      quoteMode=!quoteMode;updateQuoteMode();
+    });
+    text.addEventListener("click",event=>{
+      if(!quoteMode)return;
+      const span=event.target.closest(".quote-sentence");if(!span)return;
+      const selected=selectionInText();
+      if(selected)return; // A dragged selection can be exported using the toolbar.
+      openQuote(span.dataset.quote,span);
+    });
+    text.addEventListener("keydown",event=>{
+      if(!quoteMode||!(event.key==="Enter"||event.key===" "))return;
+      const span=event.target.closest(".quote-sentence");if(span){event.preventDefault();openQuote(span.dataset.quote,span);}
+    });
+    function getStencil() {
+      const read=()=>{try{const doc=stencilFrame.contentDocument;return doc?.documentElement?.dataset.stencilReady==="true"?doc.getElementById("theorem-zero-canvas"):null;}catch{return null;}};
+      return new Promise((resolve,reject)=>{
+        const ready=read();if(ready){resolve(ready);return;}
+        let tries=0;const timer=setInterval(()=>{const canvas=read();if(canvas){clearInterval(timer);resolve(canvas);}else if(++tries>60){clearInterval(timer);reject(new Error("Theorem Zero stencil could not be loaded."));}},100);
+      });
+    }
+    function wrapQuote(ctx,value,maxWidth) {
+      const lines=[];let line="";
+      for(const word of value.split(/\s+/)){
+        const candidate=line?line+" "+word:word;
+        if(ctx.measureText(candidate).width<=maxWidth){line=candidate;continue;}
+        if(line){lines.push(line);line="";}
+        if(ctx.measureText(word).width<=maxWidth){line=word;continue;}
+        for(const character of Array.from(word)){const next=line+character;if(line&&ctx.measureText(next).width>maxWidth){lines.push(line);line=character;}else line=next;}
+      }
+      if(line)lines.push(line);return lines;
+    }
+    async function drawQuote(value) {
+      const stencil=await getStencil();
+      const W=1080,pad=110,width=W-pad*2;
+      let ctx=quoteCanvas.getContext("2d"),fontSize=value.length<100?65:value.length<220?55:48;
+      const font=()=>`${fontSize}px Georgia, "Times New Roman", serif`;
+      ctx.font=font();let lines=wrapQuote(ctx,value,width);
+      while(lines.length*fontSize*1.35>2900&&fontSize>28){fontSize-=2;ctx.font=font();lines=wrapQuote(ctx,value,width);}
+      const lineHeight=fontSize*1.36, H=Math.max(1080,Math.ceil(lines.length*lineHeight+340));
+      quoteCanvas.width=W;quoteCanvas.height=H;ctx=quoteCanvas.getContext("2d");
+      // The reference background and actual canonical renderer's frozen frame.
+      const background=ctx.createRadialGradient(W/2,H*.45,0,W/2,H*.45,Math.max(W,H)*.65);
+      background.addColorStop(0,"#162d3c");background.addColorStop(.82,"#05080d");background.addColorStop(1,"#05080d");
+      ctx.fillStyle=background;ctx.fillRect(0,0,W,H);
+      // Keep the entire field visible. A dark centre veil preserves legibility.
+      const size=W*1.02;ctx.globalAlpha=.88;ctx.drawImage(stencil,(W-size)/2,(H-size)/2,size,size);ctx.globalAlpha=1;
+      const veil=ctx.createRadialGradient(W/2,H/2,80,W/2,H/2,Math.max(W,H)*.62);
+      veil.addColorStop(0,"rgba(5,8,13,0.93)");veil.addColorStop(.52,"rgba(5,8,13,0.83)");veil.addColorStop(1,"rgba(5,8,13,0.07)");
+      ctx.fillStyle=veil;ctx.fillRect(0,0,W,H);
+      ctx.strokeStyle="rgba(100,255,210,.42)";ctx.lineWidth=1.5;ctx.strokeRect(45,45,W-90,H-90);
+      ctx.textAlign="center";ctx.textBaseline="middle";
+      const top=(H-lines.length*lineHeight)/2-18;
+      ctx.fillStyle="#ffd36e";ctx.font="100px Georgia, serif";ctx.fillText("“",W/2,top-65);
+      ctx.font=font();ctx.fillStyle="#eafff7";
+      lines.forEach((line,i)=>ctx.fillText(line,W/2,top+(i+.5)*lineHeight));
+      ctx.strokeStyle="#64ffd2";ctx.globalAlpha=.8;ctx.beginPath();ctx.moveTo(W/2-36,H-126);ctx.lineTo(W/2+36,H-126);ctx.stroke();ctx.globalAlpha=1;
+      ctx.font="20px Arial, sans-serif";ctx.fillStyle="#eafff7";
+      ctx.fillText("THE INTELLIGIBILITY YOU ALREADY POSSESS",W/2,H-92,width);
+      return new Promise((resolve,reject)=>quoteCanvas.toBlob(blob=>blob?resolve(blob):reject(new Error("The image could not be exported.")),"image/png"));
+    }
+    async function openQuote(value,trigger) {
+      value=value.trim().replace(/\s+/g," ");if(!value)return;
+      lastQuoteTrigger=trigger;
+      if(!quoteDialog.open)quoteDialog.showModal();
+      const ticket=++quoteTicket;quoteFile=null;quoteBlob=null;
+      if(quoteURL){URL.revokeObjectURL(quoteURL);quoteURL=null;}
+      downloadQuote.removeAttribute("href");downloadQuote.setAttribute("aria-disabled","true");
+      shareQuote.disabled=true;copyQuote.disabled=true;quoteCanvas.hidden=true;
+      quoteFeedback.textContent="Preparing your Theorem Zero quote image…";
+      quoteCanvas.setAttribute("aria-label",value+" — The Intelligibility You Already Possess");
+      if(value.length>4000){quoteFeedback.textContent="Select a shorter passage (up to 4,000 characters) for the shareable image.";return;}
+      try{
+        const blob=await drawQuote(value);if(ticket!==quoteTicket||!quoteDialog.open)return;
+        quoteBlob=blob;quoteFile=new File([blob],"the-intelligibility-you-already-possess-quote.png",{type:"image/png"});
+        quoteURL=URL.createObjectURL(blob);downloadQuote.href=quoteURL;downloadQuote.removeAttribute("aria-disabled");
+        quoteCanvas.hidden=false;shareQuote.disabled=false;copyQuote.disabled=false;
+        quoteFeedback.textContent="Share directly, copy the image, or download the PNG.";
+      }catch(error){if(ticket===quoteTicket)quoteFeedback.textContent=error.message||"Unable to create the quote image.";}
+    }
+    shareQuote.addEventListener("click",async()=>{
+      if(!quoteFile)return;
+      try{
+        if(navigator.share&&(!navigator.canShare||navigator.canShare({files:[quoteFile]}))){
+          await navigator.share({files:[quoteFile],title:"The Intelligibility You Already Possess"});quoteFeedback.textContent="Image shared.";
+        } else if(navigator.clipboard?.write&&typeof ClipboardItem!=="undefined"){
+          await navigator.clipboard.write([new ClipboardItem({"image/png":quoteBlob})]);quoteFeedback.textContent="Image copied. Paste it into the app where you want to share it.";
+        } else {
+          downloadQuote.click();quoteFeedback.textContent="Direct sharing is unavailable here. Download the image and share it from your device.";
+        }
+      }catch(e){if(e.name!=="AbortError")quoteFeedback.textContent="Direct sharing is unavailable. Use Download PNG to share the image from your device.";}
+    });
+    copyQuote.addEventListener("click",async()=>{
+      if(!quoteBlob)return;
+      try{if(!navigator.clipboard?.write||typeof ClipboardItem==="undefined")throw new Error();await navigator.clipboard.write([new ClipboardItem({"image/png":quoteBlob})]);quoteFeedback.textContent="Image copied. Paste it wherever you want to share it.";}
+      catch{quoteFeedback.textContent="Image copying is unavailable here. Use Download PNG instead.";}
+    });
+    document.getElementById("quote-close").addEventListener("click",()=>quoteDialog.close());
+    quoteDialog.addEventListener("close",()=>{quoteTicket++;selectedPassage="";window.getSelection()?.removeAllRanges();if(lastQuoteTrigger?.isConnected)lastQuoteTrigger.focus({preventScroll:true});});
+
     buttons.forEach(b=>b.addEventListener("click",()=>navigate(b.dataset.view)));
     jump.addEventListener("change",()=>{if(jump.value)navigate(route().view,jump.value);});
     document.querySelector(".skip").addEventListener("click",event=>{event.preventDefault();document.getElementById("reader").focus();});
