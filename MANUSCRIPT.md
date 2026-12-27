@@ -32,7 +32,7 @@ You do not yet know what I am going to say. Nevertheless, you may already recogn
 
 *You can recognise a requirement without yet possessing its fulfilment.*
 
-The room was warm, but the children had kept their coats on. The room was warm, but the bread had not risen. The room was warm, but I still wished to go outside.
+Although the room was warm, the children had kept their coats on. Although the room was warm, the bread had not risen. Although the room was warm, I still wished to go outside.
 
 Entirely different meanings can furnish what the unfolding requires. You need not anticipate the particular one I will choose in order to participate in what is occurring.
 
@@ -318,9 +318,9 @@ A sock. A room. A window. A bus.
 
 You may have imagined quite different objects from the ones I had in mind. The window could have been overlooking a garden or a crowded street. The two people on the bus could have been of any age. You did not need to receive a complete specification of any of these objects or circumstances before you could follow what we were doing.
 
-And a quite different sort of accomplishment has taken place in the course of your reading.
+Before we proceed, choose an ordinary object we have not considered here. How much intelligibility had to become available before it could enter your life in this particular form?
 
-You have come to recognise something of the extraordinary magnitude of what ordinarily surrounds you.
+Take the inquiry as far as interests you. The object might furnish a better acquaintance with what we are discussing than anything I have written.
 
 The sock has not changed.
 
@@ -366,9 +366,7 @@ Perhaps the answer has already occurred to you.
 
 An interesting thing about the encounter you have just had is that I did not need to be here to receive your answer. You may nevertheless have answered me. And although my question was prepared before our encounter, your answer need not have been.
 
-You have taken up one side of a conversation, and you are quite capable of continuing it in my absence.
-
-You might even ask yourself a question about the answer you have given.
+The question leaves room for a contribution I cannot supply on your behalf. You can continue the conversation in my absence, or ask yourself a question about the answer that has occurred to you.
 
 There is something rather extraordinary in that possibility.
 
@@ -990,13 +988,11 @@ Now consider these.
 
 **◇　◆**
 
-The first two arrangements contain circles. The second two contain diamonds.
+What happened between the first two lines? Can you recognise something of the same kind of change between the next two?
 
-Those are intelligible distinctions. They might be quite important to a person interested in circles and diamonds.
+*Try describing it before reading further.*
 
-However, if you were asked what occurred across the two arrangements of circles, and what occurred across the two arrangements of diamonds, you might recognise a different sort of correspondence.
-
-The particular shapes changed. The relationship between their positions did not.
+The circles have exchanged positions. So have the diamonds. The particular marks differ, and their positions change; what recurs is the exchange of positions between the two contrasting marks.
 
 You could produce another instance with a pencil. You could do it with two objects on a table. You could describe it to somebody who could not see what we are looking at.
 
@@ -1182,9 +1178,7 @@ These are matters in which we could become interested quite independently. It is
 
 A proficiency which has been exercised in the course of countless different undertakings is beginning to furnish the circumstances of an inquiry into its own exercise.
 
-You possess this proficiency.
-
-It is the very resource through which you have been able to consider what is happening throughout these pages.
+That proficiency has already been available for us to examine. It is worth attending to an occasion of its exercise in your own life, perhaps one quite unlike the examples in this chapter.
 
 And there is something that we are now in a position to do with it which ordinarily has very little occasion to be done.
 
@@ -1276,97 +1270,89 @@ But we have not yet reached the other side of meaning.
 
 ### Two arrangements
 
-Think of the following little circumstances.
+Look first at the marks on the two lines.
 
-A row of trees contains two small trees between two pairs of large trees.
+**●　●　○　●**
 
-Four people are seated around a circular table, and the arrangement of places they occupy is reproduced by four counters on a piece of paper.
+**◆　◇　◆　◆**
 
-In a sketch of a room the doorway has the same position in relation to the two windows as it has in the room itself.
+If we required the marks to correspond in shape and position, beginning at the left, the arrangements would not match.
 
-A model of a bridge preserves the disposition of its supports.
+*Is there anything that this way of looking at them has prevented us from recognising?*
 
-A set of beats is arranged in the same pattern as a set of flashes of light.
+Take a little time with the two lines.
 
-There can be a great variety of meanings in our acquaintance with these examples.
+You could approach the lower row from the right. You could attend to the relationship of the contrasting mark to its companions, rather than to the particular shape of each mark.
 
-One could become a rather interesting inquiry into landscaping. Another could be an inquiry into the relationship between a drawing and the space it represents. The final example might be particularly interesting to somebody investigating correspondences between sound and vision.
+An arrangement that was difficult to recognise through the earlier way of comparing the rows now stands before us. The second row is the first row's pattern read from the other end, in a different set of marks.
 
-Notice what you can recognise in the following expressions.
+Neither row had to be changed for the correspondence to become intelligible.
 
-The arrangement of the beads mirrors the arrangement of the stars.
+Something had to change in what governed our recognition of it.
 
-The ordering of the paintings reproduces the ordering of the events.
+There is a rather interesting kind of encounter in which a correspondence has been obscured by the importance assigned to a particular circumstance. The obstacle can lose its determining force, and an arrangement which had not been recognisable through the previous frame of comparison becomes quite determinate.
 
-The distribution of the openings follows the same pattern as the distribution of the openings on the opposite wall.
+Suppose two children have each learned a little sequence of claps. One begins very slowly. The other performs it very quickly. They think they have learned different patterns until they compare which claps are separated by a short interval and which by a long one. The difference in speed ceases to decide whether the patterns match.
 
-The arrangement of colours in the small picture is the same as the arrangement in the larger one.
+A gardener compares two plans of a garden. The colours on one are quite different from the colours on the other. The gardener has been trying in vain to match the coloured patches. When the colour legend no longer governs the comparison, the paths and the boundaries of the beds disclose a common arrangement.
 
-The positions of the pieces are the same in both diagrams.
+A family historian encounters a diagram of relationships in an unfamiliar notation. The unfamiliar signs have made it seem unlike an earlier diagram. Eventually the historian can see that the connections are precisely those established in the other document. What had appeared to be a difference of arrangement was a difference in the means of presenting it.
 
-*Something may already be becoming familiar to you.*
+Now imagine two people placing four counters on a table, one reproducing the other's evident arrangement without having to overcome any difficulty of recognition.
 
-The materials keep changing. You are not acquiring a particularly extensive knowledge of stars, painting, architecture or colour through these expressions.
+That is a perfectly intelligible correspondence.
 
-Nevertheless, the character of something they have accomplished has begun to make an impression upon your attention.
+Does it accomplish the same thing as the three earlier encounters?
 
-Perhaps you would recognise another expression of this nature more readily now than you would have recognised it a few minutes ago.
+The mere existence of a matching arrangement does not tell us that a former condition has ceased to govern its recognition. There can be correspondence without this particular release.
 
-For example:
+*Can you think of another occasion on which something you formerly regarded as decisive prevented you from recognising a common arrangement?*
 
-The disposition of the branches in the drawing corresponds to the disposition of the branches in the tree.
-
-You could go on encountering expressions of this nature through a vast diversity of meanings.
-
-There is a recognisable character to the accomplishment that is not reproduced merely by repeating the things it concerns.
+The subject of your example may be quite different from the ones we have encountered.
 
 One of the voices of the Fifty-Four has this very concise articulation:
 
 *The same arrangement.*
 
-That is not a miniature inventory of all the matters to which the form applies. Nor does it require that all expressions realising the form employ those three words.
+Its name in the architecture is Pattern alignment. Here it concerns the standing recognition of a correspondence no longer governed by a former identifying frame.
 
-Its interest for us is that it can direct our recognition towards something that has been familiar throughout the succession of examples.
+The three words alone need not settle that identity. But with a little experience of the encounters through which it becomes recognisable, they can make something of its character immediately available.
 
-We will return to this particular form when we become acquainted with the architecture.
-
-For now, let us remain with the experience of having recognised something beneath the extraordinary diversity of meanings.
+We will return to it when the Fifty-Four come into view.
 
 ### A correspondence that concerns something else
 
-Let us stay with the stars and the beads.
+Let us stay with the two rows of marks.
 
-Suppose that one of the beads represents a particular star.
+You could recognise the repeated arrangement without deciding that any particular circle was to represent something other than itself. The arrangement can stand recognised independently of such a further undertaking.
 
-Two beads can be placed in just the same arrangement as two stars without their having been assigned this particular representational relationship.
+Imagine instead that a teacher asks a child to use some fruit to show a relationship between the sun and the planets.
 
-It is possible for the beads to become a means of identifying which of the stars is being referred to.
+The child thinks that only a lamp could represent the sun. The teacher puts an apple on the table and invites the child to consider what this particular model needs to establish.
 
-There is a difference between the recognition of the same arrangement and the recognition that something occupies the corresponding role in another intelligible circumstance.
+It does not need to illuminate a room.
 
-A person can discover the former without having discovered the latter.
+If the child comes to recognise that the apple can represent the sun in this model through the relationship of the other pieces to it, the earlier restriction on what could occupy that role no longer governs the model. What constitutes the role is its bearing within the relationship being represented.
 
-How interesting it is that the very proximity of these accomplishments can make their distinction particularly rewarding.
+The apple belongs to a rather different world of intelligibility from the lamp.
 
-Imagine that an adult uses an apple and three oranges to communicate something of the relationship between the sun and three planets to a child.
+Yet this plays that role.
 
-There may be a recognisable correspondence in the disposition of the objects. The fruit may also represent different elements in the child's developing understanding.
+The identity of a standing arrangement and the identity of a role constituted by its relation are not the same achievement. Nor is either exhausted by the material through which it has become available.
 
-The apple can be placed in a correspondingly central position without its particular representational role having become intelligible to the child.
+There is a third possibility worth considering.
 
-Conversely, while the fruit is still sitting in a little pile on the table, the child may understand from the adult's instruction which one is going to represent the sun. The mapping of roles can be established before the spatial pattern is realised.
+Two people are engaged in making a drawing together. One has been deciding the course of every contribution; the other has been executing the instructions. When this arrangement ceases to govern their activity, a reciprocal responsiveness develops. A suggestion offered by either can become the means of an unexpectedly appropriate contribution by the other. They begin to produce things together that neither had thought of in advance.
 
-The similarities of content can be very great.
+Something appears between them.
 
-The accomplishments we are interested in can be different.
+It is not enough, here, to recognise a correspondence or to identify the role of either participant. The relationship has become a newly effective coordination.
 
-Consider once again the quite astonishing capacity you have for discerning differences of this nature.
+These are closely related forms of accomplishment. Their material can be extraordinarily similar. Their differences are not matters of how pleasing the results are.
 
-You can do so without losing the recognition of what the fruit is or what the child is trying to understand.
+Which difference would make each of the three accounts inadequate as an account of the particular achievement?
 
-There is no need to remove meaning from the encounter to investigate its intelligible constitution.
-
-It is through our acquaintance with the meaningful encounters that we come to discern their constitutions.
+There is no need to remove meaning from the encounters to investigate their intelligible constitution. We can make the distinctions while remaining fully interested in what the child is learning and what the two people are making.
 
 ### The same subject
 
@@ -1404,7 +1390,13 @@ These may be contributions to one little episode in the lives of two people. A s
 
 Their intelligible accomplishments are distinguishable.
 
-Even a succession of words as familiar as 'The door is open' can fulfil different undertakings in different circumstances. It can be an observation to be taken into account, an answer to a question, or the report of something that has been accomplished after considerable difficulty.
+Imagine these two scenes.
+
+A caretaker is inspecting a building. They look at one of its doors and report its present condition: 'The door is open.'
+
+Two people are waiting outside a building. Their earlier attempts at gaining admission have been unsuccessful. One of them tries the door again, finds that it is no longer an impediment to their entrance, and calls to the other: 'The door is open.'
+
+In the first scene the observation is the establishment of a condition. In the second it can make available a route previously unavailable to the undertaking. The words are identical. What would have to remain outstanding for each utterance to fail in its particular purpose?
 
 When we come to examine an expression, it will matter which achievement is being established through it.
 
@@ -1730,9 +1722,9 @@ Suppose somebody has set out to correct a clock which is displaying the wrong ti
 
 We could attempt to become acquainted with the character of the accomplishment through a few rather ordinary questions.
 
-*What has changed?*
+*What was unresolved, and what has become different in that respect?*
 
-The answer may concern a fault in what the clock was displaying, and the correction of that fault.
+The answer may concern a fault in what the clock was displaying, and the correction of that fault. The mere fact that the hands have moved does not yet tell us what has been accomplished.
 
 But not all the circumstances of the accomplishment are contained in the answer that something has been corrected.
 
@@ -1752,9 +1744,11 @@ They direct attention towards differences in the constitution of the accomplishm
 
 And there is yet another question that we can ask.
 
-*How does the achievement remain available?*
+*In what manner does the achievement remain achieved?*
 
-A determination can have been established which we can recognise again. An arrangement can remain intelligible through the relationships by which it is sustained. An accomplishment can make a difference to what becomes possible in the subsequent activity of the people who employ it.
+A corrected determination can stand as the result. A result can be what it is through a constitutive relationship. An accomplishment can consist in a changed operative capacity.
+
+We are not yet asking how long the clock will last, whether somebody will remember the correction, or whether the result will be passed on to another person. Those are further questions about its history. We are asking what manner of achieved availability belongs to the identity of the accomplishment itself.
 
 Consider a person who has made a correction to the time shown on a clock and a person who has made a correction to the running of a clock.
 
@@ -1762,13 +1756,9 @@ The two clocks can display the same time at the moment we encounter them.
 
 The ongoing operation of the clock may nevertheless be of the very character of the second person's accomplishment.
 
-The questions are closely connected.
+The questions are closely connected. If we ask them well, they do not supply three independent characteristics which can subsequently be added together to describe a completed arrangement. They direct us towards three distinguishable aspects of one and the same achievement, each of which helps determine how the others become actual in that achievement.
 
-If we ask them well, they do not have to supply us with three independent characteristics which can subsequently be added together to describe a completed arrangement.
-
-They can direct us towards three distinguishable aspects of one and the same achievement, each of which helps determine how the others become actual in that achievement.
-
-There is something of the richness of a single accomplishment that becomes available through their conjunction.
+We asked the questions in a succession because we are reading a book. The accomplishment is not constituted by three successive additions. What is changed, what makes that change sufficient, and the manner in which it remains achieved belong together.
 
 This will matter a great deal as we proceed.
 
@@ -1846,17 +1836,15 @@ Yet we have begun to furnish ourselves with some quite precise inquiries into th
 
 Consider the first of our three questions.
 
-What has changed?
+What was unresolved, and what has become different in that respect?
 
 We might be concerned with the recognition of a difference, the making available of a possibility, the establishment of a relationship, the correction of something inadequate, the organisation of things into a whole, or the discharge of a demand which was previously outstanding.
 
-You have been encountering these kinds of change throughout the book.
+Before we proceed, recall a recent conversation. What did somebody accomplish in it? What would have had to remain outstanding for that particular accomplishment not to have occurred?
 
-You have been exercising them in your reading.
+It might be a very modest thing. A distinction that was finally made clear, or a request that no longer needed to be made.
 
-And you were exercising them long before we began.
-
-They concern something quite different from the things about which you have been reading.
+The question directs us towards the governing achievement of the occasion rather than its subject matter. That is what we will learn to recognise with much greater precision.
 
 In the next chapter we will begin to bring their identities into much greater clarity.
 
@@ -1884,7 +1872,7 @@ A distinction made a hundred years ago may remain available in the words you emp
 
 What a remarkable life of inheritance this is.
 
-The architecture is finite; nothing about that finitude requires the meanings of our lives to be finite in their variety or development. There is always the possibility that the accomplishments already available to us will enter into a relationship that has never been established before.
+The Fifty-Four constitute a finite architecture of forms; nothing about the finitude of the architecture requires the meanings of our lives to be finite in their variety or development. There is always the possibility that the accomplishments already available to us will enter into a relationship that has never been established before.
 
 Something quite familiar can become the means of an unfamiliar discovery.
 
