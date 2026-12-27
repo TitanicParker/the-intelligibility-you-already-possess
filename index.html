@@ -198,7 +198,7 @@
     }
     function showContents(items,view) {
       toc.replaceChildren(); jump.replaceChildren(new Option("Contents",""));
-      const headings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-H]/.test(h.label):h.level===2);
+      const headings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-Z]/.test(h.label):h.level===2);
       for(const h of headings) {
         const a=document.createElement("a"); a.href="#"+view+"/"+h.id; a.textContent=h.label; toc.append(a);
         jump.append(new Option(h.label,h.id));
