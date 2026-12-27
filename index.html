@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="The Intelligibility You Already Possess — an introduction to the Fifty-Four.">
+  <title>The Intelligibility You Already Possess</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f9f7f1;
+      --ink: #282b25;
+      --muted: #6b7064;
+      --line: #dedfd3;
+      --accent: #3e6452;
+      --panel: #eeeee4;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { color-scheme: dark; --paper:#222621; --ink:#ebe8dd; --muted:#a9b0a1; --line:#424a40; --accent:#a7c7ae; --panel:#2e352e; }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 6rem; }
+    body { margin: 0; background:var(--paper); color:var(--ink); font-family:var(--serif); font-size:19px; line-height:1.75; }
+    a { color:var(--accent); text-underline-offset:.18em; }
+    button,select { font:inherit; }
+    button:focus-visible, a:focus-visible, select:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    .skip { position:absolute; top:-100px; left:1rem; z-index:20; background:var(--paper); padding:.4rem 1rem; }
+    .skip:focus { top:0; }
+    header { position:sticky; top:0; z-index:5; border-bottom:1px solid var(--line); background:var(--paper); }
+    .bar { max-width:1220px; margin:auto; padding:.9rem 2rem; display:flex; align-items:center; justify-content:space-between; gap:1.2rem; }
+    .brand { color:var(--ink); font-family:var(--serif); text-decoration:none; font-size:21px; font-weight:normal; letter-spacing:-.03em; white-space:nowrap; }
+    .tabs { display:flex; gap:.3rem; padding:.2rem; border:1px solid var(--line); border-radius:5px; font-family:var(--sans); font-size:13px; line-height:1.4; }
+    .tabs button { background:none; color:var(--muted); border:0; border-radius:3px; cursor:pointer; padding:.55rem .85rem; }
+    .tabs button[aria-current="page"] { color:var(--ink); font-weight:650; background:var(--panel); }
+    .layout { max-width:1220px; margin:auto; display:grid; grid-template-columns:215px minmax(0,760px); justify-content:center; gap:3.5rem; padding:3.4rem 2rem 7rem; }
+    .sidebar { align-self:start; position:sticky; top:6rem; max-height:calc(100vh - 7rem); overflow:auto; font:13px/1.6 var(--sans); color:var(--muted); padding-right:.8rem; }
+    .sidebar h2 { font-size:11px; font-weight:650; text-transform:uppercase; letter-spacing:.14em; color:var(--muted); margin:0 0 .6rem; }
+    #toc { display:flex; flex-direction:column; gap:.1rem; padding-bottom:1rem; }
+    #toc a { text-decoration:none; color:var(--muted); padding:.45rem .65rem; border-left:1px solid var(--line); }
+    #toc a:hover, #toc a:focus-visible { color:var(--accent); border-left-color:var(--accent); }
+    .source { display:inline-block; font-size:12px; margin-top:.7rem; text-decoration:none; }
+    .mobile-nav { display:none; }
+    main { min-width:0; }
+    article h1 { font-size:clamp(2.6rem, 5vw, 4.5rem); font-weight:400; line-height:1.02; letter-spacing:-.04em; margin:0 0 1.65rem; color:var(--ink); }
+    article h1:not(:first-child) { font-size:clamp(2rem,4vw,2.7rem); margin:3.5rem 0 1.4rem; border-top:1px solid var(--line); padding-top:2rem; }
+    article h2 { font-size:1.65rem; font-weight:400; line-height:1.25; letter-spacing:-.02em; margin:3.25rem 0 1.1rem; }
+    article h3 { font-size:1.2rem; font-weight:600; line-height:1.4; margin:2rem 0 .65rem; }
+    article h4,article h5,article h6 { font-size:1rem; margin:1.5rem 0 .6rem; }
+    article p { margin:0 0 1.35rem; }
+    .manuscript > p:first-of-type { font-size:1.2rem; font-style:italic; color:var(--muted); margin-bottom:3.4rem; }
+    article ul, article ol { padding-left:1.55rem; margin:0 0 1.5rem; }
+    article li { padding-left:.2rem; margin:.25rem 0; }
+    article blockquote { margin:1.5rem 0; padding:.25rem 1.3rem; border-left:2px solid var(--accent); color:var(--muted); }
+    article blockquote p:last-child { margin-bottom:0; }
+    article hr { border:0; border-top:1px solid var(--line); margin:2rem 0; }
+    article code { font: .78em/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; background:var(--panel); border-radius:3px; padding:.15em .3em; overflow-wrap:anywhere; }
+    article pre { background:var(--panel); padding:1rem; border-radius:4px; overflow:auto; }
+    article pre code { background:none; padding:0; white-space:pre; }
+    .table-wrap { overflow-x:auto; margin:1.5rem 0; border:1px solid var(--line); }
+    table { border-collapse:collapse; width:100%; min-width:500px; font:14px/1.5 var(--sans); }
+    th,td { text-align:left; vertical-align:top; border-bottom:1px solid var(--line); padding:.75rem; }
+    th { background:var(--panel); font-weight:600; }
+    tr:last-child td { border-bottom:0; }
+    .status { color:var(--muted); font:14px/1.6 var(--sans); }
+    .status button { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:4px; padding:.4rem .8rem; cursor:pointer; }
+    .status:empty { display:none; }
+    @media(max-width:850px) {
+      body { font-size:18px; }
+      .bar { padding:.65rem 1rem; }
+      .layout { display:block; padding:1.8rem 1.25rem 5rem; max-width:760px; }
+      .sidebar { display:none; }
+      .mobile-nav { display:block; margin-bottom:2.4rem; }
+      .mobile-nav select { max-width:100%; width:100%; background:var(--paper); border:1px solid var(--line); color:var(--ink); padding:.55rem; border-radius:4px; font:13px/1.4 var(--sans); }
+      article h1 { font-size:clamp(2.6rem,9vw,4rem); }
+    }
+    @media print { header,.sidebar,.mobile-nav,.status,.skip { display:none!important; } body { background:#fff;color:#161616;font-size:12pt; } .layout { display:block; max-width:none;padding:0; } article h1,article h2 { break-after:avoid; } .table-wrap { overflow:visible; } table { min-width:0;font-size:9pt; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#reader">Skip to text</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#manuscript">The Fifty-Four</a>
+      <nav class="tabs" aria-label="Reading sections">
+        <button type="button" data-view="manuscript" aria-current="page">Manuscript</button>
+        <button type="button" data-view="appendices">Appendices</button>
+      </nav>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Contents</h2>
+      <nav id="toc" aria-label="Table of contents"></nav>
+      <a class="source" id="source" href="MANUSCRIPT.md">Markdown source</a>
+    </aside>
+    <main id="reader" tabindex="-1">
+      <div class="mobile-nav">
+        <select id="jump" aria-label="Jump to a section"><option value="">Contents</option></select>
+      </div>
+      <div class="status" id="status" role="status">Opening the manuscript…</div>
+      <article id="text" class="manuscript" aria-label="Manuscript"></article>
+      <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> or the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a>.</p></noscript>
+    </main>
+  </div>
+  <script>
+    "use strict";
+    const files = { manuscript: "MANUSCRIPT.md", appendices: "THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md" };
+    const text = document.getElementById("text");
+    const status = document.getElementById("status");
+    const toc = document.getElementById("toc");
+    const jump = document.getElementById("jump");
+    const source = document.getElementById("source");
+    const buttons = Array.from(document.querySelectorAll("[data-view]"));
+    let current = null, generation = 0;
+    const escapeHTML = s => s.replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+    function inline(s) {
+      const codes = [];
+      let escaped = s.split(/(`[^`\n]+`)/g).map((part,i) => {
+        if (i%2 === 0) return escapeHTML(part);
+        const key = codes.length;
+        codes.push("<code>" + escapeHTML(part.slice(1,-1)) + "</code>");
+        return "\u0001" + key + "\u0002";
+      }).join("");
+      return escaped.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+        .replace(/(?<!\*)\*([^*\n]+)\*(?!\*)/g,"<em>$1</em>")
+        .replace(/\u0001(\d+)\u0002/g,(_,i)=>codes[Number(i)]);
+    }
+    function markdown(input) {
+      const lines = input.replace(/\r\n?/g,"\n").split("\n");
+      const out = [], ids = new Map(), contents = [];
+      const heading = s => s.match(/^(#{1,6})\s+(.+?)\s*$/);
+      const li = s => s.match(/^\s*(?:(\d+)\.\s+|([-+*])\s+)(.+)$/);
+      const fence = s => /^\s*```/.test(s);
+      const rule = s => /^\s*(?:-{3,}|\*{3,}|_{3,})\s*$/.test(s);
+      const row = s => /^\s*\|.*\|\s*$/.test(s);
+      const mask = s => /^\s*\|(?:\s*:?-+:?\s*\|)+\s*$/.test(s);
+      function tableStart(i) { return row(lines[i] || "") && mask(lines[i+1] || ""); }
+      function cells(s) { return s.trim().slice(1,-1).split("|").map(x=>x.trim()); }
+      function slug(s) {
+        const base = s.replace(/[`*]/g,"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"") || "section";
+        const count = ids.get(base) || 0; ids.set(base,count+1);
+        return count ? base+"-"+(count+1) : base;
+      }
+      const block = i => !lines[i]?.trim() || heading(lines[i]) || li(lines[i]) || fence(lines[i]) || rule(lines[i]) || /^\s*>/.test(lines[i]) || tableStart(i);
+      for (let i=0; i<lines.length;) {
+        const s=lines[i];
+        if (!s.trim()) { i++; continue; }
+        if (fence(s)) {
+          const code=[]; i++;
+          while(i<lines.length && !fence(lines[i])) code.push(lines[i++]);
+          if(i<lines.length) i++;
+          out.push("<pre><code>"+escapeHTML(code.join("\n"))+"</code></pre>"); continue;
+        }
+        const h=heading(s);
+        if(h) {
+          const level=h[1].length, label=h[2], id=slug(label);
+          contents.push({level,label:label.replace(/[`*]/g,""),id});
+          out.push("<h"+level+" id=\""+id+"\">"+inline(label)+"</h"+level+">"); i++; continue;
+        }
+        if(rule(s)) { out.push("<hr>"); i++; continue; }
+        if(tableStart(i)) {
+          const head=cells(s); i+=2;
+          const body=[];
+          while(i<lines.length && row(lines[i])) body.push(cells(lines[i++]));
+          out.push('<div class="table-wrap" tabindex="0"><table><thead><tr>'+head.map(c=>"<th scope=\"col\">"+inline(c)+"</th>").join("")+"</tr></thead><tbody>"+body.map(r=>"<tr>"+r.map(c=>"<td>"+inline(c)+"</td>").join("")+"</tr>").join("")+"</tbody></table></div>"); continue;
+        }
+        const item=li(s);
+        if(item) {
+          const ordered=Boolean(item[1]), tag=ordered?"ol":"ul", start=ordered&&Number(item[1])!==1?' start="'+Number(item[1])+'"':"";
+          const items=[];
+          while(i<lines.length) {
+            const m=li(lines[i]); if(!m || Boolean(m[1])!==ordered) break;
+            items.push("<li>"+inline(m[3])+"</li>"); i++;
+          }
+          out.push("<"+tag+start+">"+items.join("")+"</"+tag+">"); continue;
+        }
+        if(/^\s*>/.test(s)) {
+          const quoted=[];
+          while(i<lines.length && /^\s*>/.test(lines[i])) quoted.push(lines[i++].replace(/^\s*>\s?/,""));
+          out.push("<blockquote><p>"+inline(quoted.join(" "))+"</p></blockquote>"); continue;
+        }
+        const para=[s]; i++;
+        while(i<lines.length && !block(i)) para.push(lines[i++]);
+        out.push("<p>"+para.map((line,j)=>inline(line.trim())+(j<para.length-1?(line.endsWith("  ")?"<br>":" "):"")).join("")+"</p>");
+      }
+      return { html:out.join("\n"), contents };
+    }
+    function route() {
+      const [view,id] = location.hash.slice(1).split("/");
+      return { view:view==="appendices"?"appendices":"manuscript", id:id||"" };
+    }
+    function navigate(view,id="") {
+      const hash="#"+view+(id?"/"+id:"");
+      if(location.hash===hash) showRoute(); else location.hash=hash;
+    }
+    function showContents(items,view) {
+      toc.replaceChildren(); jump.replaceChildren(new Option("Contents",""));
+      const headings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-H]/.test(h.label):h.level===2);
+      for(const h of headings) {
+        const a=document.createElement("a"); a.href="#"+view+"/"+h.id; a.textContent=h.label; toc.append(a);
+        jump.append(new Option(h.label,h.id));
+      }
+      jump.disabled=headings.length===0;
+    }
+    function scrollToSection(id) {
+      if(id) document.getElementById(id)?.scrollIntoView();
+      else window.scrollTo({top:0,behavior:"instant"});
+      jump.value=id||"";
+    }
+    async function showRoute() {
+      const {view,id}=route();
+      if(current===view) { scrollToSection(id); return; }
+      const ticket=++generation; current=null;
+      buttons.forEach(b=>b.dataset.view===view?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+      source.href=files[view]; text.className=view; text.setAttribute("aria-label",view==="manuscript"?"Manuscript":"Appendices");
+      text.replaceChildren(); toc.replaceChildren(); jump.replaceChildren(new Option("Contents",""));
+      status.textContent=view==="manuscript"?"Opening the manuscript…":"Opening the appendices…";
+      try {
+        const response=await fetch(files[view],{cache:"no-cache"});
+        if(!response.ok) throw new Error("HTTP "+response.status);
+        const parsed=markdown(await response.text());
+        if(ticket!==generation) return;
+        text.innerHTML=parsed.html; showContents(parsed.contents,view);
+        status.textContent=""; current=view;
+        const latest=route(); scrollToSection(latest.view===view?latest.id:"");
+      } catch(error) {
+        if(ticket!==generation) return;
+        status.replaceChildren();
+        const p=document.createElement("p"); p.textContent="The text could not be loaded. Please try again or open its Markdown source.";
+        const retry=document.createElement("button"); retry.textContent="Try again"; retry.addEventListener("click",showRoute);
+        const link=document.createElement("a"); link.href=files[view]; link.textContent=" Open Markdown";
+        status.append(p,retry,link);
+      }
+    }
+    buttons.forEach(b=>b.addEventListener("click",()=>navigate(b.dataset.view)));
+    jump.addEventListener("change",()=>{if(jump.value)navigate(route().view,jump.value);});
+    document.querySelector(".skip").addEventListener("click",event=>{event.preventDefault();document.getElementById("reader").focus();});
+    window.addEventListener("hashchange",showRoute);
+    showRoute();
+  </script>
+</body>
+</html>
