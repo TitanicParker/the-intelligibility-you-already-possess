@@ -12,6 +12,7 @@ A working collection for an introduction to the Fifty-Four.
 - Appendix F — The intelligible wealth of ordinary life
 - Appendix G — Philosophical developments
 - Appendix H — The literary method
+- Appendix I — The interaxial identities
 
 # Appendix A — The structural constitution
 
@@ -1972,3 +1973,163 @@ The method developed here combines direct address, ordinary recognition, structu
 - Can a reader use an acquired distinction to originate an investigation that the author did not anticipate?
 
 The narrative succeeds insofar as it makes further inquiry possible for the reader, rather than making its own continuation necessary.
+
+# Appendix I — The interaxial identities
+
+The Fifty-Four possess a further economy of constitution. Each unified cell participates in three named interaxial identities, each of which holds two dimensions constant while leaving the third open to variation.
+
+The nine identities of Topology × Persistence are particularly useful because they disclose structural relationships shared across all six Transformation Patterns. The other thirty-six arise through the remaining pairwise conjunctions.
+
+These forty-five shared edges are not additional primitive dimensions or additional cells. They are partial structural determinations within the same architecture. Their names are retained; the accompanying descriptions are working articulations of their commonality, not new canonical definitions.
+
+## I.1 — The nine identities: Topology × Persistence
+
+| Completion Topology | Standing | Bearing | Efficacy |
+|---|---|---|---|
+| Focal | Anchor | Pivot | Actuation |
+| Distributed | Configuration | Nexus | Deployment |
+| Release | Independence | Regrounding | Displacement |
+
+### Anchor
+
+**Conjunction:** Focal × Standing  
+**Cells:** 01, 10, 19, 28, 37, 46
+
+An achievement gathers around a determinate locus and stands as an achieved determination.
+
+### Pivot
+
+**Conjunction:** Focal × Bearing  
+**Cells:** 02, 11, 20, 29, 38, 47
+
+An achievement gathers around a decisive locus through which its constitutive bearing holds.
+
+### Actuation
+
+**Conjunction:** Focal × Efficacy  
+**Cells:** 03, 12, 21, 30, 39, 48
+
+An achieved transformation becomes operative through its decisive locus.
+
+### Configuration
+
+**Conjunction:** Distributed × Standing  
+**Cells:** 04, 13, 22, 31, 40, 49
+
+An achievement stands across the plurality necessary to its constitution.
+
+### Nexus
+
+**Conjunction:** Distributed × Bearing  
+**Cells:** 05, 14, 23, 32, 41, 50
+
+An achievement holds through constitutive relations distributed across the relevant field.
+
+### Deployment
+
+**Conjunction:** Distributed × Efficacy  
+**Cells:** 06, 15, 24, 33, 42, 51
+
+An achieved transformation is effective throughout its constitutive field.
+
+### Independence
+
+**Conjunction:** Release × Standing  
+**Cells:** 07, 16, 25, 34, 43, 52
+
+An achieved determination stands once a former governing condition loses its determinative claim.
+
+### Regrounding
+
+**Conjunction:** Release × Bearing  
+**Cells:** 08, 17, 26, 35, 44, 53
+
+An achievement holds through its constitutive bearing once a former governing condition ceases to determine it.
+
+### Displacement
+
+**Conjunction:** Release × Efficacy  
+**Cells:** 09, 18, 27, 36, 45, 54
+
+The achieved transformation is effective through the loss of a former governing condition's determining force.
+
+## I.2 — Transformation × Persistence: eighteen identities
+
+Topology varies within each family.
+
+| Shared identity | Conjunction | Cells | What is shared |
+|---|---|---|---|
+| Distinction | Differentiation × Standing | 01, 04, 07 | A difference stands as a determinate achievement. |
+| Discrimination | Differentiation × Bearing | 02, 05, 08 | A distinction holds through a constitutive contrast or relation. |
+| Separation | Differentiation × Efficacy | 03, 06, 09 | A distinction becomes operative in what may happen. |
+| Availability | Opening × Standing | 10, 13, 16 | An enlarged possibility stands as achieved. |
+| Passage | Opening × Bearing | 11, 14, 17 | An enlargement of reach or possibility holds through a constitutive bearing. |
+| Expansion | Opening × Efficacy | 12, 15, 18 | An opening consists in an accomplished enlargement of what can happen. |
+| Connection | Relating × Standing | 19, 22, 25 | An established relation stands as a result. |
+| Relational mediation | Relating × Bearing | 20, 23, 26 | A relation is achieved through a bearing constitutive of its result. |
+| Relational enactment | Relating × Efficacy | 21, 24, 27 | An accomplished relation is itself operative. |
+| Recalibration | Repair × Standing | 28, 31, 34 | A corrected determination stands relative to its criterion. |
+| Mediated correction | Repair × Bearing | 29, 32, 35 | A repair holds through the bearing that constitutes its correction. |
+| Effective repair | Repair × Efficacy | 30, 33, 36 | The accomplished correction consists in changed operative capacity or continuation. |
+| Coherence | Integration × Standing | 37, 40, 43 | An integrated whole stands as achieved. |
+| Cohesion | Integration × Bearing | 38, 41, 44 | An integrated whole holds through constitutive support or relation. |
+| Integrated realization | Integration × Efficacy | 39, 42, 45 | The integrated achievement is itself an effective capacity or functioning whole. |
+| Establishment | Settlement × Standing | 46, 49, 52 | An achieved settlement stands as a determinate result. |
+| Consolidation | Settlement × Bearing | 47, 50, 53 | A settlement holds through the relation or condition constituting it. |
+| Outcome settlement | Settlement × Efficacy | 48, 51, 54 | The accomplished settlement is operative in what can happen. |
+
+## I.3 — Transformation × Topology: eighteen identities
+
+Persistence varies within each family.
+
+| Shared identity | Conjunction | Cells | What is shared |
+|---|---|---|---|
+| Demarcation | Differentiation × Focal | 01, 02, 03 | A distinction is completed through a decisive locus. |
+| Contextual delimitation | Differentiation × Distributed | 04, 05, 06 | A distinction completes across a constitutive field. |
+| Contrast | Differentiation × Release | 07, 08, 09 | A distinction becomes complete through the loss of a former governing assimilation or condition. |
+| Origination | Opening × Focal | 10, 11, 12 | An opening is completed through a privileged source or locus. |
+| Extension | Opening × Distributed | 13, 14, 15 | An opening is completed across a constitutive span or plurality. |
+| Latitude | Opening × Release | 16, 17, 18 | An opening is completed through the loss of a governing constraint. |
+| Referential relating | Relating × Focal | 19, 20, 21 | A relation is completed at its constitutive locus. |
+| Linkage | Relating × Distributed | 22, 23, 24 | A relation is completed across its constitutive plurality. |
+| Coordination | Relating × Release | 25, 26, 27 | A relation is completed through a former governing relation losing its determining force. |
+| Redress | Repair × Focal | 28, 29, 30 | A repair is completed at the decisive locus of the misfit. |
+| Realignment | Repair × Distributed | 31, 32, 33 | A repair is completed across the positions necessary to its adequacy. |
+| Reconstitution | Repair × Release | 34, 35, 36 | A repair is completed when the former faulty governance loses its determining force. |
+| Unification | Integration × Focal | 37, 38, 39 | Integration is completed through a constitutive locus of unity. |
+| Articulation | Integration × Distributed | 40, 41, 42 | Integration is completed across the parts and roles constituting the whole. |
+| Convergence | Integration × Release | 43, 44, 45 | Integration is completed through the loss of a former governing constraint on its unity. |
+| Determination | Settlement × Focal | 46, 47, 48 | Settlement is completed through a decisive locus. |
+| Patterned settlement | Settlement × Distributed | 49, 50, 51 | Settlement is completed across a constitutive range or sequence. |
+| Resolution | Settlement × Release | 52, 53, 54 | Settlement is completed through the loss of the governing claim of an outstanding demand. |
+
+## I.4 — The economy of the shared edges
+
+- Nine edges contain six cells each: Topology × Persistence.
+- Eighteen edges contain three cells each: Transformation × Persistence.
+- Eighteen edges contain three cells each: Transformation × Topology.
+- Each cell belongs to three edges.
+- Each cell has nine immediate neighbours, each differing in exactly one dimension.
+- The field contains 243 distinct unordered pairs of such neighbours.
+
+The edge gives us something we can recognise across several different completions. The remaining dimension gives us a field of differences to investigate. The common identity is not a substitute for the particular identity of a completed cell.
+
+## I.5 — Recognition through comparison
+
+Consider Anchor. A distinction, an opening, a relation, a repair, an integration and a settlement may all take a focal standing constitution. Their achieved transformations remain different. Yet their common edge allows something structurally significant to become available without having to discard those differences.
+
+Now compare Anchor with Pivot and Actuation. The focal constitution is retained; the way the achievement remains available differs. Compare Anchor with Configuration and Independence. Standing is retained, but what constitutes the completion differs.
+
+One can therefore move between three levels of recognition:
+
+1. The dimensional values.
+2. The interaxial identity shared by several forms.
+3. The unified identity of one particular completed accomplishment.
+
+## I.6 — Voice and the interaxial identities
+
+The nine identities also provide an avenue of investigation into unfolding articulation. The speaker may establish a determinate point of reference, articulate a constitutive bearing, or make a prior accomplishment operative in the continuation. Several articulated determinations may form a configuration, hold through a nexus or become effective across a developing field. A former constraint may cease to govern a determination, its bearing or its efficacy.
+
+These are prospective avenues of examination, not assignments of an edge to every moment of speech. To recognise a particular completion, we must still identify what has become sufficient and the constitution through which it has become sufficient. The interaxial identities help us attend to commonality and difference without prematurely deciding the third dimension.
+
+The voice may furnish a particularly intimate domain in which to investigate how an accomplishment becomes available for reception and further articulation.
