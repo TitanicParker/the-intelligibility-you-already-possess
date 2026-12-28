@@ -107,6 +107,20 @@
       html { scroll-padding-top:8.5rem; }
     }
     @media print { .quote-dialog,#stencil-frame,.quote-help { display:none!important; } }
+
+    /* Chapter navigation stays within reach during long-form reading. */
+    :root { --reader-offset: 9rem; }
+    html { scroll-padding-top:var(--reader-offset); }
+    .sidebar { top:var(--reader-offset); max-height:calc(100vh - var(--reader-offset) - 1rem); }
+    .chapter-nav { max-width:1220px; margin:auto; padding:0 2rem .7rem; display:flex; align-items:center; gap:.55rem; font:13px/1.4 var(--sans); }
+    .chapter-nav label { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .chapter-nav select { min-width:0; flex:1; max-width:570px; padding:.55rem .65rem; min-height:40px; background:var(--paper); color:var(--ink); border:1px solid var(--line); border-radius:4px; font:inherit; }
+    .chapter-nav button { flex-shrink:0; min-width:42px; min-height:40px; padding:.35rem .7rem; border:1px solid var(--line); border-radius:4px; background:var(--panel); color:var(--ink); font:600 19px/1 var(--sans); cursor:pointer; }
+    .chapter-nav button:hover:not(:disabled) { color:var(--accent); border-color:var(--accent); }
+    .chapter-nav button:disabled,.chapter-nav select:disabled { opacity:.45; cursor:default; }
+    #toc a[aria-current="location"] { color:var(--accent); border-left:2px solid var(--accent); font-weight:650; }
+    @media(max-width:850px) { .chapter-nav { padding:0 1rem .65rem; } }
+    @media(max-width:620px) { .chapter-nav { gap:.4rem; } .chapter-nav label { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap; } .chapter-nav select { font-size:14px; } }
   </style>
 </head>
 <body>
@@ -120,6 +134,12 @@
       </nav>
       <button id="quote-toggle" class="quote-button" type="button" aria-pressed="false" title="Select a sentence or highlight a passage to make a shareable image">Quote image</button>
     </div>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <label id="chapter-label" for="jump">Chapter</label>
+      <button id="chapter-prev" type="button" aria-label="Previous chapter" title="Previous chapter" disabled>‹</button>
+      <select id="jump" aria-label="Choose a chapter" disabled><option value="">Start of book</option></select>
+      <button id="chapter-next" type="button" aria-label="Next chapter" title="Next chapter" disabled>›</button>
+    </nav>
     <div class="quote-help" id="quote-help" role="status" hidden>Select any sentence to create its shareable quote image. Or highlight a passage and choose Quote image.</div>
   </header>
   <div class="layout">
@@ -129,9 +149,6 @@
       <a class="source" id="source" href="MANUSCRIPT.md">Markdown source</a>
     </aside>
     <main id="reader" tabindex="-1">
-      <div class="mobile-nav">
-        <select id="jump" aria-label="Jump to a section"><option value="">Contents</option></select>
-      </div>
       <div class="status" id="status" role="status">Opening the manuscript…</div>
       <article id="text" class="manuscript" aria-label="Manuscript"></article>
       <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> or the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a>.</p></noscript>
@@ -151,6 +168,11 @@
     const status = document.getElementById("status");
     const toc = document.getElementById("toc");
     const jump = document.getElementById("jump");
+    const chapterLabel=document.getElementById("chapter-label");
+    const chapterPrev=document.getElementById("chapter-prev");
+    const chapterNext=document.getElementById("chapter-next");
+    const readerHeader=document.querySelector("header");
+    let chapterHeadings=[], chapterLinks=[], scrollPending=false;
     const source = document.getElementById("source");
     const buttons = Array.from(document.querySelectorAll("[data-view]"));
     let current = null, generation = 0;
@@ -235,19 +257,64 @@
       const hash="#"+view+(id?"/"+id:"");
       if(location.hash===hash) showRoute(); else location.hash=hash;
     }
+    function updateChapterControl(id) {
+      const index=chapterHeadings.findIndex(h=>h.id===id);
+      jump.value=index<0?"":id;
+      chapterPrev.disabled=chapterHeadings.length===0||index<0;
+      chapterNext.disabled=chapterHeadings.length===0||index>=chapterHeadings.length-1;
+      const unit=route().view==="appendices"?"appendix":"chapter";
+      const prev=index>0?chapterHeadings[index-1].label:index===0?"Start of section":"Previous "+unit;
+      const next=index+1<chapterHeadings.length?chapterHeadings[index+1].label:"Next "+unit;
+      chapterPrev.title=prev; chapterPrev.setAttribute("aria-label",index>=0?"Go to "+prev:"Previous "+unit);
+      chapterNext.title=next; chapterNext.setAttribute("aria-label",index+1<chapterHeadings.length?"Go to "+next:"Next "+unit);
+      chapterLinks.forEach((a,i)=>i===index?a.setAttribute("aria-current","location"):a.removeAttribute("aria-current"));
+    }
+    function clearChapterControl(view) {
+      chapterHeadings=[]; chapterLinks=[];
+      const appendix=view==="appendices";
+      chapterLabel.textContent=appendix?"Appendix":"Chapter";
+      jump.setAttribute("aria-label",appendix?"Choose an appendix":"Choose a chapter");
+      jump.replaceChildren(new Option(appendix?"Start of appendices":"Start of book",""));
+      jump.disabled=true; chapterPrev.disabled=true; chapterNext.disabled=true;
+    }
     function showContents(items,view) {
-      toc.replaceChildren(); jump.replaceChildren(new Option("Contents",""));
-      const headings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-Z]/.test(h.label):h.level===2);
-      for(const h of headings) {
-        const a=document.createElement("a"); a.href="#"+view+"/"+h.id; a.textContent=h.label; toc.append(a);
+      toc.replaceChildren(); clearChapterControl(view);
+      chapterHeadings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-Z]/.test(h.label):h.level===2);
+      for(const h of chapterHeadings) {
+        const a=document.createElement("a"); a.href="#"+view+"/"+h.id; a.textContent=h.label; toc.append(a); chapterLinks.push(a);
         jump.append(new Option(h.label,h.id));
       }
-      jump.disabled=headings.length===0;
+      jump.disabled=chapterHeadings.length===0; updateChapterControl("");
+    }
+    function refreshHeaderOffset() {
+      document.documentElement.style.setProperty("--reader-offset",Math.ceil(readerHeader.getBoundingClientRect().height+18)+"px");
+    }
+    function followReadingPosition() {
+      if(!current||!chapterHeadings.length) return;
+      const threshold=readerHeader.getBoundingClientRect().bottom+24;
+      let active="";
+      for(const h of chapterHeadings) {
+        const node=document.getElementById(h.id);
+        if(node&&node.getBoundingClientRect().top<=threshold) active=h.id; else break;
+      }
+      updateChapterControl(active);
+    }
+    function queueReadingPosition() {
+      if(scrollPending) return;
+      scrollPending=true; requestAnimationFrame(()=>{scrollPending=false;followReadingPosition();});
     }
     function scrollToSection(id) {
+      refreshHeaderOffset();
       if(id) document.getElementById(id)?.scrollIntoView();
       else window.scrollTo({top:0,behavior:"instant"});
-      jump.value=id||"";
+      updateChapterControl(id||"");
+      queueReadingPosition();
+    }
+    function stepChapter(direction) {
+      const index=chapterHeadings.findIndex(h=>h.id===jump.value);
+      const target=index+direction;
+      if(target===-1&&index===0) navigate(route().view);
+      else if(target>=0&&target<chapterHeadings.length) navigate(route().view,chapterHeadings[target].id);
     }
     async function showRoute() {
       const {view,id}=route();
@@ -255,7 +322,7 @@
       const ticket=++generation; current=null;
       buttons.forEach(b=>b.dataset.view===view?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
       source.href=files[view]; text.className=view; text.setAttribute("aria-label",view==="manuscript"?"Manuscript":"Appendices");
-      text.replaceChildren(); toc.replaceChildren(); jump.replaceChildren(new Option("Contents",""));
+      text.replaceChildren(); toc.replaceChildren(); clearChapterControl(view);
       status.textContent=view==="manuscript"?"Opening the manuscript…":"Opening the appendices…";
       try {
         const response=await fetch(files[view],{cache:"no-cache"});
@@ -437,7 +504,13 @@
     quoteDialog.addEventListener("close",()=>{quoteTicket++;selectedPassage="";window.getSelection()?.removeAllRanges();if(lastQuoteTrigger?.isConnected)lastQuoteTrigger.focus({preventScroll:true});});
 
     buttons.forEach(b=>b.addEventListener("click",()=>navigate(b.dataset.view)));
-    jump.addEventListener("change",()=>{if(jump.value)navigate(route().view,jump.value);});
+    jump.addEventListener("change",()=>navigate(route().view,jump.value));
+    chapterPrev.addEventListener("click",()=>stepChapter(-1));
+    chapterNext.addEventListener("click",()=>stepChapter(1));
+    window.addEventListener("scroll",queueReadingPosition,{passive:true});
+    window.addEventListener("resize",()=>{refreshHeaderOffset();queueReadingPosition();},{passive:true});
+    if(typeof ResizeObserver==="function") new ResizeObserver(()=>{refreshHeaderOffset();queueReadingPosition();}).observe(readerHeader);
+    refreshHeaderOffset();
     document.querySelector(".skip").addEventListener("click",event=>{event.preventDefault();document.getElementById("reader").focus();});
     window.addEventListener("hashchange",showRoute);
     showRoute();
