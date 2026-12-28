@@ -312,15 +312,9 @@ The past has furnished them with circumstances in which they can accomplish some
 
 ### Something you can return to
 
-While reading the last few pages you have probably imagined several things.
-
-A sock. A room. A window. A bus.
-
-You may have imagined quite different objects from the ones I had in mind. The window could have been overlooking a garden or a crowded street. The two people on the bus could have been of any age. You did not need to receive a complete specification of any of these objects or circumstances before you could follow what we were doing.
-
 Before we proceed, choose an ordinary object we have not considered here. How much intelligibility had to become available before it could enter your life in this particular form?
 
-Take the inquiry as far as interests you. The object might furnish a better acquaintance with what we are discussing than anything I have written.
+*Take the inquiry as far as interests you.*
 
 The sock has not changed.
 
@@ -330,31 +324,17 @@ The door handle has not changed.
 
 They may, however, occupy a different place in your attention.
 
-You might notice one of these things tomorrow and find that it makes something of this chapter available to you again. Or a completely different object might bring the matter to your attention, and you might discover something through it which we have not considered here.
+There is a curious asymmetry between the effort of acquiring a distinction and the ease with which we subsequently exercise it. A child may spend days learning to distinguish the hands of a clock. Years later, a glance is enough.
 
-This is a very congenial kind of intellectual inheritance.
-
-There is a curious asymmetry between the effort of acquiring a distinction and the ease with which we can subsequently exercise it. A child may spend days learning to distinguish the hands of a clock. Years later, a glance is enough. An entire discussion may be required to bring a particular relationship into view, and subsequently its bearing can become apparent in an instant.
-
-Our present inquiry is concerned with a capacity which is already in extraordinarily fluent exercise. We are not beginning with a person who has yet to discover how to make sense of the world.
-
-What we are beginning to acquire is a further acquaintance with the sense we are already making.
-
-We have considered the ways in which human accomplishments become available to us through things. We have considered what becomes available between people. We have even considered how an ordinary thing can assume a new intelligible character without undergoing a corresponding material change.
-
-Something else is happening all the while.
+Something else has been happening all the while.
 
 There is an activity through which you have been able to entertain these observations, move amongst their meanings, discover their significance, and quietly make one of them the means of understanding another.
 
 You do not have to look out of a window to encounter it.
 
-You do not have to wait for the next person to speak.
-
 *It has accompanied you through every sentence of this chapter.*
 
-In the next chapter, we will come a little closer to that extraordinary familiarity.
-
-We will turn our attention to the voice.
+Let us turn our attention to the voice.
 
 ## Chapter Two — The Voice Within
 
@@ -990,7 +970,9 @@ Now consider these.
 
 What happened between the first two lines? Can you recognise something of the same kind of change between the next two?
 
-*Try describing it before reading further.*
+*Try describing it before reading further. What could you change while preserving what has happened?*
+
+---
 
 The circles have exchanged positions. So have the diamonds. The particular marks differ, and their positions change; what recurs is the exchange of positions between the two contrasting marks.
 
@@ -1000,15 +982,7 @@ Something of what we have recognised is available through the differences betwee
 
 We are able to preserve what we are interested in while permitting considerable variation in other respects.
 
-You can do this with a great deal of sophistication.
-
-You can recognise a tune played on a different instrument. You can recognise a familiar route drawn at a different scale. You can recognise something of the relationship between the branches of a tree and the tributaries of a river without supposing the tree and the river to be the same sort of thing.
-
-Your acquaintance with the intelligible world has acquainted you with far more than a collection of particular objects.
-
-There is a very extensive proficiency in the recognition of relationships which can become operative amidst new circumstances.
-
-Notice that we have not needed to formulate a complete description of that proficiency before making a little use of it.
+You can recognise a tune played on a different instrument, or a familiar route drawn at a different scale. Something of the relationship between the branches of a tree and the tributaries of a river may be available to you despite the difference between the things themselves.
 
 ### A visitor
 
@@ -1280,7 +1254,9 @@ If we required the marks to correspond in shape and position, beginning at the l
 
 *Is there anything that this way of looking at them has prevented us from recognising?*
 
-Take a little time with the two lines.
+Stay with the two lines for a moment. See if you can find a correspondence without altering either row.
+
+---
 
 You could approach the lower row from the right. You could attend to the relationship of the contrasting mark to its companions, rather than to the particular shape of each mark.
 
@@ -1289,8 +1265,6 @@ An arrangement that was difficult to recognise through the earlier way of compar
 Neither row had to be changed for the correspondence to become intelligible.
 
 Something had to change in what governed our recognition of it.
-
-There is a rather interesting kind of encounter in which a correspondence has been obscured by the importance assigned to a particular circumstance. The obstacle can lose its determining force, and an arrangement which had not been recognisable through the previous frame of comparison becomes quite determinate.
 
 Suppose two children have each learned a little sequence of claps. One begins very slowly. The other performs it very quickly. They think they have learned different patterns until they compare which claps are separated by a short interval and which by a long one. The difference in speed ceases to decide whether the patterns match.
 
@@ -2089,7 +2063,9 @@ The shelf in Chapter Four was not level. Two people were attempting to make it l
 
 'That's the last one finished.'
 
-The subject of these expressions need not have changed very much. Their character as intelligible accomplishments has.
+*Can you discern which of the six transformations each expression accomplishes, before giving them their names?*
+
+The subject has scarcely changed; the accomplishments have.
 
 We can also imagine three people issuing the same expression about the shelf.
 
@@ -2897,9 +2873,11 @@ The second might say, 'I'm here now.'
 
 The third might say, 'I can get on with things now.'
 
-The finality of a little portion of activity is particularly interesting in each.
+*What makes each of these arrivals sufficient? In what sense is each now available?*
 
-Yet the nature of the accomplishment changes.
+Try distinguishing them before looking at their coordinates.
+
+---
 
 For the committee the particular determination stands as the choice. This is Cell 46, Settled alternative, in the stated circumstances.
 
@@ -3109,9 +3087,11 @@ They have been compared regularly, and the difference between them has been reco
 
 On this particular occasion they both acquire an exactly equal additional mass.
 
-What will happen to the recorded difference between them if they are compared again?
+*What will happen to the recorded difference between them if they are compared again? What will that comparison be incapable of telling you?*
 
-Nothing.
+---
+
+Nothing will happen to the recorded difference.
 
 The same measured relationship would also be consistent with neither weight having changed.
 
@@ -3121,7 +3101,7 @@ The failure of the comparison to establish whether a common change has occurred 
 
 A further comparison, with a suitably independent reference, might enable us to distinguish the two possibilities.
 
-What interests me here is not the magnitude of the change in either weight. It is the rather interesting fact that we can discover a requirement for a new intelligible achievement through an examination of the constitution of the achievement we already possess.
+Examining the constitution of an achievement we already possess has furnished a requirement for a new one.
 
 If we had been concerned only with whether the weights agreed with one another, our earlier comparison might have been quite adequate to that particular concern.
 
@@ -3129,11 +3109,7 @@ The further question concerns whether the standard which we are attempting to ma
 
 Our recognition of the difference can now direct an inquiry beyond the available understanding.
 
-This is something of the generative character of intelligible structure.
-
-It does not supply the particular measurements.
-
-It enables the outstandingness of a particular undertaking to become more clearly recognisable.
+The structure has furnished a question, not the measurements.
 
 There is a further discovery available in our little hypothetical circumstances.
 
@@ -3427,7 +3403,13 @@ One accomplishment can become material.
 
 It can also become a criterion, a condition, a point of departure, a constituent of a whole, a means of correcting something else, or the thing whose governing influence no longer needs to continue.
 
-Some of the sophistication of a wonderful speaker consists in what they become capable of doing with intelligibility that has already become available.
+There is one further distinction worth making here.
+
+Suppose the first report of the roads has prompted the driver to consult an up-to-date map. The map independently establishes which road is usable. The discovery owes its occurrence to the earlier report, but its continuing adequacy does not depend upon the report's accuracy. If the report were withdrawn, the determination furnished by the map could still stand.
+
+In the original sequence, by contrast, the meaning of 'the other' depends upon the two roads having already been made available to us.
+
+An earlier expression can be instrumental in a discovery without continuing to constitute it. Historical succession and intelligible composition are distinguishable.
 
 ### An argument with one small alteration
 
@@ -3891,7 +3873,9 @@ On the neighbouring table somebody may be reading a detective novel. They, too, 
 
 A person who has had a very demanding day at work may arrive home, make a cup of tea, and voluntarily engage in another demanding intelligible undertaking.
 
-We are in the vicinity of something worth attending to.
+Remember the game at the end of the last chapter. The adult could furnish the child with an opportunity by withholding the location of the hidden object. Here somebody has furnished us with just such an opportunity, and we have chosen to receive it.
+
+We can also furnish it to ourselves.
 
 ### The wonderful little worlds of childhood
 
@@ -4085,7 +4069,7 @@ Notice the rather lovely resemblance to the activity of speaking with a purpose.
 
 The possibility furnishes direction. The route remains yours to discover.
 
-Our architecture can become a resource for creation without becoming a set of instructions for what we must create.
+Recall the window in our first chapter. Its makers did not determine what we would one day see through it. Our acquaintance with the architecture can furnish us with a similar availability in creation.
 
 And there is nothing in the fifty-fourth form which could tell us that we have now come to the end of what human beings can make intelligible.
 
@@ -4211,37 +4195,23 @@ What a different kind of biographical inquiry might become possible.
 
 ### A little study of your own
 
-Let me invite you to consider three fairly distinct activities you have enjoyed at different times in your life.
+Choose three quite different activities you have enjoyed at different times in your life.
 
-Perhaps you remember an occasion when you fixed something that had puzzled you. Perhaps you recall a conversation in which you suddenly recognised what the other person was attempting to convey. Perhaps there was an occasion when you devised an arrangement of several things which worked far better than you had anticipated.
+Select occasions whose enjoyment you can still recognise. Try to recover the activity rather than only the gratification of its successful outcome.
 
-The particular experiences are yours to select.
-
-Select an occasion whose enjoyment you can still recognise. Try to recover the activity rather than only the gratification of its successful outcome.
-
-What were you doing at a moment when you were particularly absorbed?
+*What were you doing at a moment when you were particularly absorbed?*
 
 What had become sufficient? What remained outstanding? How did the consequence of an earlier achievement furnish the circumstances of a later one?
 
-Go back to the other two occasions.
+Give each occasion some time of its own.
 
-There may be an interesting correspondence. There may be a difference which is much more consequential than you would have expected.
+Now compare them. What do you recognise across their differences? Is the correspondence a matter of subject, of structural accomplishment, of your purpose in undertaking it, or of something else in the circumstances?
 
-You could bring a little notebook to this investigation. An acquaintance with the architecture might allow you to record what was occurring with a precision that goes beyond the description of the subject.
+---
 
-You might find that the three occasions share a common kind of outstandingness, but that it became sufficient in structurally different ways.
+You need not arrive at a correspondence.
 
-You might notice a common manner in which a result became available for further activity.
-
-You might discover that what you recall most fondly was the exchange between several people rather than the constitution of the particular result; or the feeling of having had time to concern yourself with something in which you were genuinely interested.
-
-Do not deprive these discoveries of their significance merely because they do not have a place as an individual cell.
-
-Our acquaintance with structure offers us a way to ask more discriminating questions about them.
-
-I can imagine a person keeping such a record for many years, not with the intention of discovering which kind of person they are supposed to be, but with a developing curiosity concerning the extraordinary variety of things in which they have found themselves at home.
-
-And I can imagine them discovering new possibilities of intellectual employment by virtue of the correspondences which have become available to them.
+Perhaps you would like to keep a little notebook for the investigation. The significance of what you discover need not be exhausted in an account of its structural identity.
 
 ### Proficiency is not preference
 
@@ -4467,6 +4437,8 @@ It offers a means of seeking commonality which does not make the preservation of
 
 ### Structural hospitality
 
+Remember the bus button from our first chapter. Its arrangement made room for the passenger's purpose without having to prescribe it. We have an opportunity of furnishing something similar to another person's intellectual activity.
+
 Imagine entering a philosophical tradition of which you know very little.
 
 You encounter a passage concerning the relationship between the person, attention and experience.
@@ -4506,6 +4478,8 @@ Through that availability we may eventually come to recognise a possibility in o
 It is not a reduction of one tradition to another.
 
 It is an enlargement of the possible relationships between them.
+
+We can extend the same hospitality to the phenomenon under investigation. If an accomplishment resists our present structural account, we can allow that resistance to become intelligible instead of furnishing it with a name that conceals the difficulty. What would be lost if we admitted only the correspondences our acquaintance with the architecture had prepared us to recognise?
 
 ### An inheritance capable of being differently organised
 
@@ -4563,9 +4537,9 @@ We can ask it to examine two passages for the accomplishments through which they
 
 Such an investigation need not begin with the expectation that the passages belong to the same structural family. The actual correspondence may turn out to be considerably less extensive, or more interesting, than we had anticipated.
 
-And the investigation can itself be made available to another person's examination.
+The apparent fluency of a proposed correspondence can conceal an inadequacy of a kind we already know how to investigate. Preserve the passages in their original circumstances; articulate what each has accomplished before naming an identity; ask what consequential alteration would make that accomplishment no longer sufficient. Record alternatives and what remains outstanding. Do not insist on preserving the correspondence.
 
-We can preserve the passages, the reasons through which a structural discernment was reached, the differences which were protected and the circumstances which might make the discernment inadequate. We can compare alternative examinations and make their differences consequential to a further inquiry.
+The investigation and its reasons can then be made available to other people, who can examine the passages and the grounds for the proposed relationship independently of the instrument that first offered it.
 
 This is an opportunity to develop our intellectual environment, not simply to procure answers from it more efficiently.
 
@@ -4905,45 +4879,25 @@ And now, after all that we have considered together, I would like to bring somet
 
 ### The words you have not yet spoken
 
-Imagine that you are about to say something to somebody whose understanding is of considerable importance to you.
+Remember the person in Chapter Two who, in telling somebody about an unpleasant occasion, became acquainted with why it had been unpleasant.
 
-You have a sense of what you wish to accomplish, but have not yet become acquainted with the articulation through which you will accomplish it.
+We made a little discovery about the voice. The speaker can receive something through their own articulation which they did not possess before speaking.
 
-Perhaps you try one expression and immediately recognise an inadequacy.
+Let us bring the acquaintance we have since acquired to an occasion of that kind.
 
-You have not yet found the expression which would suffice.
+Imagine that you are trying to tell somebody why a particular experience mattered to you. You have found words which they understand.
 
-Now imagine you are considering the matter silently. Perhaps several words become available to you, and you recognise something you have not previously understood.
+What has actually become sufficient in what you have said?
 
-You can find yourself answering a question to which you did not possess the answer at the time you asked it.
-
-Earlier in the book we became acquainted with this extraordinarily ordinary possibility.
-
-There is something in it that I would now like you to notice.
-
-You are not only a participant in an unfolding articulation. You can receive something through the articulation of your own voice.
-
-And the activity of reception can furnish the circumstances of a further articulation which would not have been available in the absence of the first.
-
-You may even become acquainted with the implications of something you have just said.
-
-It is as if an old friend has made a contribution to a conversation which you did not entirely anticipate.
+Perhaps the identity of the experience has become determinate, and you recognise that its bearing upon something else has yet to become intelligible. Perhaps you have corrected an account you once gave of it. The articulation may itself furnish the point from which you are at last able to pursue a question you had never thought to ask.
 
 Notice the distinction between the intelligibility of the expression and the intelligibility of what it discloses to you concerning your own understanding.
 
-The two achievements may be quite closely associated. Yet you could make yourself perfectly intelligible to another person without becoming particularly acquainted with the constitution of the achievement through which you made yourself intelligible.
+You could make yourself perfectly intelligible to another person without becoming particularly acquainted with the constitution of the achievement through which you did so.
 
-The latter kind of acquaintance is now a possibility.
+That further inquiry is now available to you.
 
-You can also turn your attention to an articulation of your own and discover why it does not suffice.
-
-If you become acquainted with the nature of the outstandingness, you need not have an answer before becoming capable of pursuing it.
-
-You can articulate a question to yourself.
-
-The intelligibility of the question can furnish a direction for an activity whose particular contents you do not yet possess.
-
-The development of your understanding remains extraordinarily open even when the nature of its present requirement has become clear.
+If the nature of something outstanding becomes clearer, you may articulate a question to yourself without yet possessing its fulfilment. The question can furnish the direction of your activity while leaving its particular course wonderfully open.
 
 ### The peculiar generosity of completion
 
@@ -5075,10 +5029,6 @@ You have discerned the intelligibility of the proposition before the particular 
 
 You might even find yourself interested in the circumstances in which it could become available.
 
-There is nothing particularly remarkable about the sentence in the wealth of things human beings have said.
-
-But its little accomplishment permits us to consider something quite astonishing.
-
 You are capable of making intelligible the possibility of an experience which has never occurred to you.
 
 You can become interested in it.
@@ -5090,40 +5040,6 @@ You may find that your actual discovery is entirely unlike anything you had in m
 And the experience will contribute to the wealth through which your next intelligible encounter becomes possible.
 
 You are living in the midst of this possibility.
-
-### Before you turn the page
-
-I introduced the Fifty-Four into our reading after you had already become reacquainted with the wealth of your ordinary proficiency.
-
-I would like to leave them available to you in the same relationship.
-
-You may acquire a particularly rich familiarity with their distinctions. Perhaps you will develop an interest in tracing the interaxial identities, listening for a particular structural cadence, or studying the manner in which various accomplishments participate in one another across conversation.
-
-You might never attempt to identify the cell of another expression.
-
-Nevertheless, you will have participated in a consideration of the relationship between the finite constitution of intelligible accomplishment and the inexhaustible variety of what can become intelligible.
-
-I hope you will remember the ordinary person who first began to make the words of this book intelligible.
-
-We were never attempting to replace their capacities with something else.
-
-We were becoming acquainted with what they were already doing.
-
-Our acquaintance may furnish something of the circumstances of their subsequent achievements.
-
-But the world in which those achievements will take place is wonderfully abundant.
-
-There are other voices in it.
-
-There are people of whose understanding you have scarcely become acquainted, and things whose significance to your life is not yet available to any of us.
-
-There is also a silence in which you can leave everything we have spoken about for a little while.
-
-You do not owe that silence another thought.
-
-Your intelligibility will be there when you need it.
-
-And some of what will yet become available through its exercise may be particularly dear to you.
 
 ## Conclusion — The world is still here
 
