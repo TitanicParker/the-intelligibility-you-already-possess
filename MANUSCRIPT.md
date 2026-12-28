@@ -8,9 +8,13 @@ Something rather extraordinary is happening as you read these words.
 
 You are making them intelligible.
 
-You are distinguishing, relating, anticipating and accommodating meaning as it unfolds. You are retaining something of what has been said while receiving something that has not yet been said.
+By the time you reached the second sentence, you had already done precisely what it describes.
 
-You were accomplishing these things before your attention was drawn to them.
+The first sentence had made something available to you while leaving something else to be discovered. You knew that I was referring to something happening as you read. You had yet to be told what it was.
+
+There is a considerable difference between not understanding a sentence and understanding that it has left you with something to discover.
+
+You have been discerning such differences for most of your life.
 
 I do not know what you believe, what you have studied, what language you first learned, or what circumstances brought you here.
 
@@ -20,127 +24,163 @@ The very intelligibility through which you are encountering these observations i
 
 We have already begun.
 
-There are some things which become difficult to notice precisely because they are so readily available. A person can walk through a familiar room without attending to the extraordinary quantity of understanding that makes such an ordinary journey possible. You can listen to someone talking without having to reconstruct each relationship through which their words acquire meaning. You can recognise when you have been misunderstood and find another way of saying what you meant.
+Consider how much you can understand of a question whose speaker has not yet finished asking it.
 
-You have been doing these things for most of your life.
-
-Consider how much is already available in the beginning of a sentence.
-
-Although the room was warm…
-
-You do not yet know what I am going to say. Nevertheless, you may already recognise something of what would make a continuation appropriate. The particular answer is still unavailable, but the outstandingness is not.
+You can sometimes recognise that a reply does not answer the question even though you do not know the answer yourself.
 
 *You can recognise a requirement without yet possessing its fulfilment.*
 
-Although the room was warm, the children had kept their coats on. Although the room was warm, the bread had not risen. Although the room was warm, I still wished to go outside.
+Think of an occasion when you were looking for a word. Someone suggested one.
 
-Entirely different meanings can furnish what the unfolding requires. You need not anticipate the particular one I will choose in order to participate in what is occurring.
+You immediately knew it was not the word you wanted.
 
-Consider your own voice. When you speak to a friend, you may begin with a very definite purpose and discover the particular articulation of that purpose in the course of speaking. You can recognise an inadequate word before you have found the right one. You can hear yourself say something and become acquainted with an implication that was not available to you when you began.
+How could you recognise its inadequacy before you had found the adequate one?
 
-That is a wonderful intimacy. You can make something available to yourself through the very activity in which you are discovering it.
+And then, a moment later, the word occurred to you.
 
-It is easy to regard this as simply the ordinary business of thinking and speaking. But what a wealth of intellectual proficiency is contained in the word *simply*.
+That was it.
 
-And you encounter that wealth not only within yourself.
+The activity you had just been engaged in had ceased to be necessary. You were free to continue with what you had been saying.
 
-Consider a cup. It has a shape which makes containment possible. Its handle permits a particular relationship between the cup and your hand. The materials, the temperatures, the methods of manufacture and the organisation through which it became available to you belong to an enormously rich history of human accomplishment.
+What interests me is the intimacy of your acquaintance with all of this. You need not have paused to consider the nature of the discernment through which you recognised that the offered word was wrong, or that the word which finally occurred to you was sufficient.
 
-You do not have to reaccomplish that history in order to drink from it.
+And there is something even more remarkable about the activity in which you were trying to find it.
 
-The intelligibility of other lives has become available within yours.
+When you began to speak, you might have known quite well what you wished to accomplish without knowing exactly what you were going to say.
 
-Every day you participate in the consequences of accomplishments you did not have to undertake. And every day you undertake accomplishments whose consequences may become available to someone else. The apparently modest circumstances of an ordinary morning are the meeting place of histories whose magnitude is difficult to comprehend.
+You may even have been surprised by something you heard yourself saying.
 
-*The ordinary world is astonishingly rich in what has been made intelligible.*
+There are things that become intelligible to us through the activity in which we articulate them.
 
-But there is a further matter to which I would like to draw your attention.
+Much of what we will discover on our journey is this close to your experience.
 
-Imagine two people discovering a difference. One is distinguishing two colours; another has discovered a distinction between two explanations. The meanings are quite different. Yet something of the constitution of the achievement is recognisably shared.
+There is another wealth of intelligibility to which I would like to draw your attention.
 
-There are likewise extraordinary differences between the innumerable ways in which we open possibilities, establish relationships, correct what is amiss, bring things together and settle matters.
+Think of the cup you last drank from.
 
-We recognise these achievements with remarkable fluency. We can recognise them without knowing their names. We can exercise them through meanings that have never occurred before.
+You could pick it up without knowing how to make it. You do not need to be acquainted with the people who first discovered a suitable material, or the temperatures at which it could be made to retain its shape, or how something could be attached to its side so that you could hold it when it contained a hot drink.
 
-What if we were to give our attention to the forms of these accomplishments themselves?
+An astonishing succession of human accomplishments has acquired a place in your life.
 
-The inquiry from which this book arises articulates an architecture of fifty-four forms of completed intelligibility. These are not fifty-four subjects, meanings, kinds of word or ways of arranging a sentence. They concern what has been accomplished when something becomes sufficiently clear, possible, related, right, organised or settled, and the manner in which that achievement remains available.
+You had only to take hold of the handle.
 
-We will come to their constitution in due course. There is no need to acquire the vocabulary before we encounter the phenomenon.
+The people whose activity made this possible could not have anticipated the particular circumstances in which you might now be using the cup.
 
-Indeed, I would prefer that you encounter much of it before we begin to name it.
+Their understanding has entered your life without prescribing what you will do with it.
 
-From time to time we will leave the continuity of these words and attend to something differently. It may be a small visual arrangement, a triangle, a sentence that remains unfinished, an ordinary object or a moment in which nothing further needs to be said. These need not be departures from our subject. They may disclose something which our ongoing articulation would otherwise have passed over.
+Think how often the same thing occurs when you hear a sentence.
 
-And when we return to the words, we can continue from what has become available in the meantime.
+The words were available before you were born. Yet the relationship you have just recognised between a person's need and a particular circumstance may never previously have been articulated by anybody.
 
-You need not accept every observation in this book. You need not make your experience conform to a description of it. Your ability to recognise a difficulty with something I have said belongs to the very capacity we are investigating.
+An inheritance extends to you a possibility of originality.
 
-What matters is that we come into increasingly adequate acquaintance with this extraordinarily familiar aspect of our lives.
+Now consider the relation between these two very different expressions:
 
-The book is not intended to furnish you with an intelligibility you did not possess.
+'These are not the same colour.'
 
-It is an invitation to become more intimately acquainted with the intelligibility through which so much of your life has already become possible.
+'These are not the same explanation.'
+
+Something becomes distinguishable in each encounter. The particular things between which the distinction obtains are considerably different.
+
+What is familiar to you in both?
+
+You did not have to study the constitution of a distinction before recognising that one had been made.
+
+And it is not only the making of distinctions which has this character. A child discovers a way of reaching something. A friend brings an unresolved matter to rest. A person corrects an account in which a particular detail has been misunderstood.
+
+What is it that we recognise so fluently across these differences of meaning?
+
+Are there recognisable forms to all these accomplishments?
+
+The inquiry which has given rise to this book articulates an architecture of fifty-four such forms. What has been accomplished when something becomes sufficiently distinct, available, related, right, organised or settled has a constitution distinguishable from the particular meanings through which it became so.
+
+The Fifty-Four are not an inventory of what life can mean to you.
+
+They concern the constitution of the accomplishments through which a world of meaning becomes available.
+
+We will come to them in the course of our discoveries.
+
+There will be occasions when we leave the continuity of these words for a little while to look at an arrangement, or to consider something of your own experience. I hope that something will become available to you on such occasions which I would have no means of anticipating.
+
+Your ability to recognise a difficulty with something I have said belongs to the very capacity we are investigating.
+
+What you discover will become material for what you can subsequently discover, here or quite elsewhere.
+
+We are making an unusual journey. The activity through which every part of it will become intelligible to you is the activity with which we are becoming acquainted.
+
+And the territory is already extraordinarily rich.
+
+You were in the midst of this wealth long before you began to read.
+
+Let us go back to this morning.
 
 ## Chapter One — The Astonishing Ordinary
 
 There is a pair of socks somewhere in your life.
 
-Perhaps you are wearing them. Perhaps you put them on this morning without giving them a thought. Perhaps you are in a country where the warmth of the day has made them an unnecessary article of clothing.
+Perhaps you are wearing them. Perhaps you put them on this morning without giving them a thought.
 
-In any event, I would like to spend a little time with them.
-
-Consider the peculiar shape of a human foot. It widens, narrows, bends and bears weight. Its heel projects in one direction while its toes project in another. The distances between these features alter as a person walks. The same garment must be able to accommodate a foot in motion and a foot at rest. It must yield sufficiently to be put on, yet remain in place once it has been put on.
+Consider the peculiar shape of a human foot. It widens, narrows, bends and bears weight. Its heel projects in one direction while its toes project in another. The distances between these features alter as a person walks. The same garment must accommodate a foot in motion and a foot at rest. It must yield sufficiently to be put on, yet remain in place once it has been put on.
 
 And all you had to do this morning was find a pair.
 
-Imagine encountering the requirements of a sock before anybody had ever made one. You would need to discover what could be made to take the shape of the foot without becoming an impediment to its movement. You would need to discover what materials were available, how they could be prepared, how they might become sufficiently fine and flexible, how they could be joined, and how the resulting arrangement could tolerate repeated use.
+Imagine encountering the requirements of a sock before anybody had ever made one. What could you make of the materials available to you that would conform to the shape of the foot without impeding its movement?
 
-Someone would need to work out how to make another one.
+You would need something sufficiently fine, flexible and durable. You would need to discover how to join fibres into a thread, and how to arrange threads so that the resulting fabric could accommodate the heel without being too loose around the ankle. You might set about discovering how to make the fabric stretch, and how to make it recover its shape.
 
-And somebody else might discover that they could be made in substantial numbers, without requiring the same expenditure of human time on each individual garment.
+Now make another sock.
 
-Already our little undertaking has become unexpectedly large.
+And another thousand.
 
-The availability of a fibre presupposes a history of its own. So does the means of producing a thread. So does the means of obtaining a dye, and the understanding of how to apply it without spoiling the material. The construction of machinery capable of producing a precisely ordered fabric opens another vast territory. Even the ability to specify the thickness of a thread or the dimensions of a finished article has its antecedents.
+Someone has acquired an extraordinary acquaintance with a particular fibre; someone else is becoming acquainted with the means of producing a thread of a consistent thickness. Their accomplishments furnish the circumstances for the person who attempts to devise a machine. In that machine the discoveries of other people, concerned with quite different matters, have become capable of working together.
+
+The machine itself has a history: materials that can be shaped to adequate precision; the possibility of regulating movement; ways of producing and transmitting power. The materials from which the socks are made have their own histories of cultivation, preparation and transport. Even the ability to specify the thickness of a thread or the dimensions of a finished article has its antecedents.
 
 Each of these territories has been inhabited by human lives.
 
-There have been individuals who gave a working lifetime to matters that you and I might pass over within a single sentence. One person's extraordinary acquaintance with a particular material has become the means of another person's extraordinary acquaintance with a particular machine. Their lives need never have overlapped.
+Some people have given a working lifetime to matters that we have passed over in a single sentence. One person's acquaintance with a material has furnished the circumstances of another person's acquaintance with a machine. Their lives need never have overlapped.
 
 The resulting sock may have arrived in your possession for a very modest sum of money.
 
+You might have found it in a drawer.
+
+Try to recover as much as you can of the intelligible activity whose consequences are present in that ordinary encounter.
+
+A place had been made in the circumstances of your life for the accomplishments of people from whom you would never have occasion to receive a single spoken word.
+
 *The ease with which something becomes available to us can conceal the magnitude of the accomplishments through which it became available.*
 
-We can recognise the value of the sock without being acquainted with any particular person who participated in its manufacture. We can wear it without being able to explain its construction. We can even complain about its quality, and in doing so exercise a discernment that its makers might employ in a further improvement.
+And in finding the socks you were furnishing the occasion with intelligibility of your own.
 
-How interesting it is that an object can enter a person's life in so many ways.
+You knew where they had been put. You knew which ones belonged together. You could distinguish a sock that might reach halfway up your leg from one that would scarcely reach your ankle. Perhaps you recognised an inadequacy and returned one pair to the drawer.
 
-There is the sockmaker's sock, the merchant's sock, the child's sock and the sock you are going to put on a cold foot. We need not imagine that there are four materially different objects. Nor should we assume that one meaning is all the object can possess.
+A great deal was happening.
 
-Let us leave the sock where we found it.
+And you haven't even left the bedroom.
 
 ### A very small journey
 
-Suppose you get out of bed one morning and walk towards a window.
+Walk, in your imagination, towards a window.
 
 Perhaps you make this little journey in ten seconds.
 
-Underneath the carpet are arrangements that permit you to place your weight upon that part of the world without falling through it. The carpet itself has an interesting relationship to the floor. It must be sufficiently secure to be walked upon, yet it may have been laid in such a way that it can eventually be replaced.
+The floor has been furnished with an arrangement through which you can place your weight upon that part of the world without falling through it. The carpet has been made sufficiently secure to be walked upon, yet it may have been laid in such a way that it can eventually be replaced.
 
-The wall does not have to be solid everywhere in order to fulfil its purpose. An opening has been made in it. The building will continue to stand notwithstanding the absence of material where that opening is.
+The wall does not have to be solid everywhere in order to fulfil its purpose. An opening has been made in it. The building continues to stand notwithstanding the absence of material where that opening is.
 
-The window makes an unusual arrangement of possibilities available to you. You can receive light without having to receive the wind. You can acquaint yourself with the condition of the weather without being exposed to it. You may be able to alter the relationship between the interior and exterior of the building by moving a small handle.
+And there is the glass.
+
+You can receive light without having to receive the wind. You can acquaint yourself with the condition of the weather without being exposed to it. You may be able to alter the relationship between the interior and exterior of the building by moving a small handle.
 
 Pause at the glass.
 
 There is a difference between making an opening in a wall and making it possible to see through the wall while preserving the circumstances of an enclosed room.
 
-What an extraordinary distinction to have made operative in the world.
-
 An entire architectural undertaking can be altered by the availability of that distinction. Where a person sits to work, how a room is illuminated, the arrangements of a street and the appearance of a city can all become different.
 
-There is nothing in the composition of glass that specifies what you are going to look at through it.
+Look out of the window.
+
+There is nothing in the composition of glass that specifies what you are going to see.
 
 You might see a neighbour leaving for work. You might notice that a plant needs watering. You might recognise the approach of somebody whose arrival you have been anticipating.
 
@@ -148,11 +188,9 @@ Or you might see something wholly unexpected.
 
 All that earlier activity, upon which the existence of the window depends, has arrived at an arrangement through which you can encounter something that none of the people responsible for it could have anticipated.
 
-You are looking out of your window.
-
 *An accomplishment can furnish the circumstances of an experience without determining the experience that will occur.*
 
-We are only beginning to appreciate what this means.
+You are looking out of your window.
 
 ### What the room does not contain
 
