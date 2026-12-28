@@ -8,111 +8,57 @@ Something rather extraordinary is happening as you read these words.
 
 You are making them intelligible.
 
-By the time you reached the second sentence, you had already done precisely what it describes.
+We can go quite a long way together from here.
 
-The first sentence had made something available to you while leaving something else to be discovered. You knew that I was referring to something happening as you read. You had yet to be told what it was.
+We may have come to these words from very different places and through very different lives. I may know nothing of the place where you are reading, or of what has been happening to you today. The particulars of our lives need not become known to one another for something to become intelligible between us.
 
-There is a considerable difference between not understanding a sentence and understanding that it has left you with something to discover.
+One of the pleasures of a conversation is that we rarely know, when it begins, what it will eventually make available to us.
 
-You have been discerning such differences for most of your life.
+Two friends go for a walk. There is something one of them has been wanting to talk about. They begin to speak of it as they make their way along the road. Somewhere along the way a little remark acquires an importance neither of them could have anticipated. One of the friends becomes quiet for a while.
 
-I do not know what you believe, what you have studied, what language you first learned, or what circumstances brought you here.
+By the time they are on their way home, something about the circumstances has become clear that was not clear to either of them when they set out.
 
-We need not settle those matters before beginning. You have already furnished the undertaking with its indispensable resource.
+Their conversation might never have occurred in quite that way before.
 
-The very intelligibility through which you are encountering these observations is what we are going to examine together.
+Something quite familiar has furnished the circumstances of a discovery.
 
-We have already begun.
+Perhaps a few days later one of them returns to the matter in the course of another conversation. Something of the intelligibility of the earlier occasion becomes available to a person who was not there. The discovery may acquire a significance in this person's life which it would never have acquired in the lives of the two friends.
 
-Consider how much you can understand of a question whose speaker has not yet finished asking it.
+It is a little history of human understanding, of a kind that can occur over the course of an afternoon.
 
-You can sometimes recognise that a reply does not answer the question even though you do not know the answer yourself.
+There may be a cup at hand. It has had a considerably longer history.
 
-*You can recognise a requirement without yet possessing its fulfilment.*
+There was a time when no such arrangement of materials existed. Many things had to become intelligible to many people before the cup could be made: how clay could be prepared and shaped, how it might be made to retain its shape, how a handle could be joined to it. One discovery furnished the circumstances of another.
 
-Think of an occasion when you were looking for a word. Someone suggested one.
+The cup eventually had a morning in the life of someone who knew nothing of its manufacture.
 
-You immediately knew it was not the word you wanted.
+Perhaps a friend came by and tea was made.
 
-How could you recognise its inadequacy before you had found the adequate one?
+There is nothing in the history of the cup that could have determined what the friends would speak of.
 
-And then, a moment later, the word occurred to you.
+The wealth of what human beings have made intelligible is continually entering the wealth of what they are making intelligible. The past becomes available to us in circumstances that are still wonderfully open.
 
-That was it.
+This is true of the words which are passing between us, too.
 
-The activity you had just been engaged in had ceased to be necessary. You were free to continue with what you had been saying.
+They have had lives in the understanding of people whose names are unknown to us. And something that we make intelligible through them may furnish the circumstances of an understanding that none of those people could have anticipated.
 
-What interests me is the intimacy of your acquaintance with all of this. You need not have paused to consider the nature of the discernment through which you recognised that the offered word was wrong, or that the word which finally occurred to you was sufficient.
+There is enormous freedom in such an inheritance.
 
-And there is something even more remarkable about the activity in which you were trying to find it.
+Somewhere a person has distinguished two shades of a colour that had previously looked alike. Somewhere else two people have discovered that they had been offering entirely different explanations of an event. There is little in common between the particular meanings of these discoveries. Yet there is something recognisable in the nature of the accomplishment.
 
-When you began to speak, you might have known quite well what you wished to accomplish without knowing exactly what you were going to say.
+Such correspondences can be encountered throughout the extraordinary diversity of human understanding.
 
-You may even have been surprised by something you heard yourself saying.
+The inquiry from which this book has arisen concerns the possibility of becoming acquainted with their constitution. It brings into view fifty-four forms of completed intelligibility, each of which can be realised through an indefinite variety of meanings.
 
-There are things that become intelligible to us through the activity in which we articulate them.
+The Fifty-Four are not an inventory of what life can mean to us.
 
-Much of what we will discover on our journey is this close to your experience.
+A distinction made in the company of a child may have a significance which could never be found in a description of the constitution of a distinction. But an acquaintance with that constitution may open a great many possibilities of recognition in the years that follow.
 
-There is another wealth of intelligibility to which I would like to draw your attention.
+It is a journey of a rather unusual kind.
 
-Think of the cup you last drank from.
+We are making it through the very activity with which we will be becoming acquainted. From time to time we may find ourselves leaving the words for a little while, looking at something together or returning to an experience of our own. There is room in the journey for discoveries that neither of us could yet anticipate.
 
-You could pick it up without knowing how to make it. You do not need to be acquainted with the people who first discovered a suitable material, or the temperatures at which it could be made to retain its shape, or how something could be attached to its side so that you could hold it when it contained a hot drink.
-
-An astonishing succession of human accomplishments has acquired a place in your life.
-
-You had only to take hold of the handle.
-
-The people whose activity made this possible could not have anticipated the particular circumstances in which you might now be using the cup.
-
-Their understanding has entered your life without prescribing what you will do with it.
-
-Think how often the same thing occurs when you hear a sentence.
-
-The words were available before you were born. Yet the relationship you have just recognised between a person's need and a particular circumstance may never previously have been articulated by anybody.
-
-An inheritance extends to you a possibility of originality.
-
-Now consider the relation between these two very different expressions:
-
-'These are not the same colour.'
-
-'These are not the same explanation.'
-
-Something becomes distinguishable in each encounter. The particular things between which the distinction obtains are considerably different.
-
-What is familiar to you in both?
-
-You did not have to study the constitution of a distinction before recognising that one had been made.
-
-And it is not only the making of distinctions which has this character. A child discovers a way of reaching something. A friend brings an unresolved matter to rest. A person corrects an account in which a particular detail has been misunderstood.
-
-What is it that we recognise so fluently across these differences of meaning?
-
-Are there recognisable forms to all these accomplishments?
-
-The inquiry which has given rise to this book articulates an architecture of fifty-four such forms. What has been accomplished when something becomes sufficiently distinct, available, related, right, organised or settled has a constitution distinguishable from the particular meanings through which it became so.
-
-The Fifty-Four are not an inventory of what life can mean to you.
-
-They concern the constitution of the accomplishments through which a world of meaning becomes available.
-
-We will come to them in the course of our discoveries.
-
-There will be occasions when we leave the continuity of these words for a little while to look at an arrangement, or to consider something of your own experience. I hope that something will become available to you on such occasions which I would have no means of anticipating.
-
-Your ability to recognise a difficulty with something I have said belongs to the very capacity we are investigating.
-
-What you discover will become material for what you can subsequently discover, here or quite elsewhere.
-
-We are making an unusual journey. The activity through which every part of it will become intelligible to you is the activity with which we are becoming acquainted.
-
-And the territory is already extraordinarily rich.
-
-You were in the midst of this wealth long before you began to read.
-
-Let us go back to this morning.
+And for now we need go no farther than an ordinary morning.
 
 ## Chapter One — The Astonishing Ordinary
 
@@ -124,13 +70,9 @@ Consider the peculiar shape of a human foot. It widens, narrows, bends and bears
 
 And all you had to do this morning was find a pair.
 
-Imagine encountering the requirements of a sock before anybody had ever made one. What could you make of the materials available to you that would conform to the shape of the foot without impeding its movement?
+There was a time when this arrangement of material had yet to become possible. Something fine, flexible and durable would have to be made of what was available. Fibres could be joined into a thread, and threads arranged so that the resulting fabric would accommodate the heel without being too loose around the ankle. One could discover how to make the fabric stretch, and how to make it recover its shape.
 
-You would need something sufficiently fine, flexible and durable. You would need to discover how to join fibres into a thread, and how to arrange threads so that the resulting fabric could accommodate the heel without being too loose around the ankle. You might set about discovering how to make the fabric stretch, and how to make it recover its shape.
-
-Now make another sock.
-
-And another thousand.
+The making of one satisfactory garment would be the beginning of another adventure. There might be a way of making a thousand.
 
 Someone has acquired an extraordinary acquaintance with a particular fibre; someone else is becoming acquainted with the means of producing a thread of a consistent thickness. Their accomplishments furnish the circumstances for the person who attempts to devise a machine. In that machine the discoveries of other people, concerned with quite different matters, have become capable of working together.
 
@@ -144,25 +86,17 @@ The resulting sock may have arrived in your possession for a very modest sum of 
 
 You might have found it in a drawer.
 
-Try to recover as much as you can of the intelligible activity whose consequences are present in that ordinary encounter.
-
-A place had been made in the circumstances of your life for the accomplishments of people from whom you would never have occasion to receive a single spoken word.
+A place had been made in the circumstances of your life for the accomplishments of people from whom you might never have occasion to receive a single spoken word.
 
 *The ease with which something becomes available to us can conceal the magnitude of the accomplishments through which it became available.*
 
-And in finding the socks you were furnishing the occasion with intelligibility of your own.
+The person standing at the drawer has a wealth of their own to bring to the occasion. The socks are distinguishable from the other garments. Some belong together. One pair is more suitable than another for the day that lies ahead. In the space of a few seconds a pair has been found and the drawer is closed.
 
-You knew where they had been put. You knew which ones belonged together. You could distinguish a sock that might reach halfway up your leg from one that would scarcely reach your ankle. Perhaps you recognised an inadequacy and returned one pair to the drawer.
-
-A great deal was happening.
-
-And you haven't even left the bedroom.
+And we have scarcely left the bedroom.
 
 ### A very small journey
 
-Walk, in your imagination, towards a window.
-
-Perhaps you make this little journey in ten seconds.
+From bed to window is a little journey of perhaps ten seconds.
 
 The floor has been furnished with an arrangement through which you can place your weight upon that part of the world without falling through it. The carpet has been made sufficiently secure to be walked upon, yet it may have been laid in such a way that it can eventually be replaced.
 
@@ -172,15 +106,11 @@ And there is the glass.
 
 You can receive light without having to receive the wind. You can acquaint yourself with the condition of the weather without being exposed to it. You may be able to alter the relationship between the interior and exterior of the building by moving a small handle.
 
-Pause at the glass.
-
 There is a difference between making an opening in a wall and making it possible to see through the wall while preserving the circumstances of an enclosed room.
 
 An entire architectural undertaking can be altered by the availability of that distinction. Where a person sits to work, how a room is illuminated, the arrangements of a street and the appearance of a city can all become different.
 
-Look out of the window.
-
-There is nothing in the composition of glass that specifies what you are going to see.
+There is nothing in the composition of glass that specifies what we will see through it.
 
 You might see a neighbour leaving for work. You might notice that a plant needs watering. You might recognise the approach of somebody whose arrival you have been anticipating.
 
