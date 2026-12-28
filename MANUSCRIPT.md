@@ -2751,6 +2751,922 @@ We are going to begin doing that in the pleasure of our ordinary reading.
 
 We need not wait for a separate subject.
 
+## Chapter Ten — Recognising an Identity
+
+A man brings a little piece of paper into the office of a museum.
+
+'I found this in one of my father's books.'
+
+The woman at the desk unfolds it. There are several lines of writing on it and a little drawing in the corner.
+
+'Is the writing of interest to you?' she asks.
+
+'No, it's the drawing. I have seen it somewhere else.'
+
+She turns the paper towards the light.
+
+For several minutes they become quite absorbed in the little drawing.
+
+We do not know what they will discover. The significance of the drawing may eventually be of little interest to anybody else. It may make a substantial difference to an inquiry into the history of the town.
+
+Let us leave the two of them with it for a while.
+
+Our interest is in a little accomplishment that has already occurred.
+
+The man was able to distinguish the matter to which he wanted to draw the woman's attention. She recognised which matter it was. The writing could be of enormous interest in its own right without being what he was asking her to examine.
+
+The little drawing has acquired a place of its own in their intelligible activity.
+
+Consider how often, in the course of a day, we furnish one another with this possibility.
+
+### A form in many lives
+
+A photograph has been taken of a large group of people. Somebody asks which of them is your grandmother.
+
+You point.
+
+A visitor has been trying to find the building in which a particular event took place. They recognise a distinguishing feature in an old photograph and can now identify the building.
+
+A mathematician has been examining a page of calculations. The decisive difference becomes apparent at one little mark on the page.
+
+Two children are looking for a particular stone on a beach. One finds it.
+
+A reader returns to a passage whose significance has only just occurred to them. Amongst all the passages they have been reading, this is the one which concerns their present undertaking.
+
+Let the several occasions become familiar before we look for a name.
+
+They are making very different worlds available to us. We could become interested in every one of them for very different reasons. Yet a particular kind of achievement has been occurring.
+
+A distinction has attained a determinate standing at the very locus at which the distinction matters.
+
+*This.*
+
+Cell 01 — Focal mark.
+
+We might become so enchanted by the simplicity of its companion utterance that we begin to imagine every instance of the word 'this' is an instance of Focal mark.
+
+But somebody may point to a particularly large piece of fruit and say, 'This one is bigger.'
+
+Somebody else may point to a rope which holds a little boat in place and say, 'This makes it possible for the boat to remain here.'
+
+Our recognition of a designated particular may be involved in both encounters. It need not constitute the governing achievement of either utterance.
+
+And it is the governing achievement of an expression that we set out to recognise.
+
+Notice one of the ways in which the first cell can contribute to the realisation of another. The distinction of a particular can supply the circumstance of the subsequently established comparison. The particular rope can become the subject of an explanation.
+
+An extraordinary profusion of determinate meanings is available through such little accomplishments.
+
+### The two pictures
+
+Here are three separate occasions.
+
+In the first, you have been asked to identify the particular picture a child has painted. After examining several pictures, you recognise the little mark that identifies it.
+
+In the second, you are shown two extremely similar pictures. The child is trying to explain the particular difference between them. The sky in this one is darker than the sky in the other. The difference is made intelligible through the contrast.
+
+In the third, there are a number of pictures on a table. Only those that bear a particular identifying mark are to be sent to a different room. The decisive mark establishes which side of that distinction the picture belongs to and how it is to be treated.
+
+Now try putting into words what each encounter has accomplished.
+
+You may find that your first articulation of any of them appears to apply to the others as well.
+
+Consider what each of the following expressions would preserve.
+
+*This.*
+
+*This, not that.*
+
+*This far.*
+
+They correspond to Cells 01, 02 and 03: Focal mark, Binary bearing and Boundary act.
+
+All three belong to the same interaxial identity, Demarcation. Differentiation becomes sufficient at a decisive locus. But their modes of achieved differentiation are different.
+
+In the first encounter the distinguishing mark stands as the determination.
+
+In the second, the particular distinction is constituted through its contrast with a counterpart.
+
+In the third, the distinction is itself effective as the limit that determines the treatment of the pictures.
+
+We could say of each that something has been distinguished. We could say of each that something in particular is of interest. Both observations are appropriate, and neither is sufficiently precise to distinguish the three.
+
+It is rather interesting that a question concerning something which we have already understood can become the means of a further understanding of it.
+
+### What changes the answer?
+
+Let us suppose the person sorting the pictures suddenly notices that one of them has a little mark in its corner.
+
+They recognise it as the work of a particular child.
+
+There has been a quite adequate distinction. What they have discovered may be very helpful to their undertaking.
+
+But suppose the mark has not established how the picture is to be treated.
+
+There would be nothing outstanding in the identification of the child's picture merely because an appropriate destination for it had yet to be established.
+
+Nor would the fact that the person eventually decided to put the picture in another room make its earlier identification an instance of Boundary act.
+
+If the criterion for admitting the picture to a particular collection were the very distinction accomplished by the mark, and what the mark established were the operative boundary governing the treatment of the picture, our inquiry would be quite different.
+
+The difference is between a consequence which can arise from an accomplishment and a consequence which constitutes the accomplishment itself.
+
+This distinction is extraordinarily useful throughout the architecture.
+
+A person who has recognised a particular thing can often subsequently do something that was not previously possible. But we should not conclude that every achieved distinction is constituted as Efficacy.
+
+The possibility of further intelligibility is an accompaniment to almost every intelligible encounter. It is not, on its own, a sufficient means of identifying a cell.
+
+One of the pleasures of becoming acquainted with neighbouring cells is that their differences can furnish a means of recognising what we had previously taken for granted.
+
+### The little word 'now'
+
+Consider the following three expressions, each in its own little world.
+
+The committee has reached its final decision; the proposal is accepted.
+
+A woman has finally reached the house she was trying to find, and can begin the work for which she came.
+
+A question which had long prevented a person from taking any further steps has been satisfactorily discharged, and they are free to continue with their life without reopening it.
+
+All three might be expressed with the word 'now'.
+
+The first person might say, 'It's decided now.'
+
+The second might say, 'I'm here now.'
+
+The third might say, 'I can get on with things now.'
+
+The finality of a little portion of activity is particularly interesting in each.
+
+Yet the nature of the accomplishment changes.
+
+For the committee the particular determination stands as the choice. This is Cell 46, Settled alternative, in the stated circumstances.
+
+The woman has attained the decisive endpoint for the sake of which the journey was undertaken. The arrival itself achieves the intended continuation. This is Cell 48, Path completion.
+
+The third person's freedom consists in the loss of the outstanding demand which had been governing the continuation. This is Cell 54, Continuation discharge.
+
+Notice something particularly beautiful about the last two.
+
+The possibility of proceeding can appear to be a common characteristic of both. But in the first of these two encounters the effective sufficiency is constituted at the decisive endpoint; in the other, it consists in being no longer governed by a former outstanding requirement.
+
+One has arrived.
+
+For the other, nothing further is owed.
+
+The two may occur on one occasion. A person may arrive at a place and in doing so cease to be bound by the requirement to reach it.
+
+But that does not make the two aspects of intelligible completion indistinguishable.
+
+We can make either the governing achievement of a particular articulation.
+
+### A small experience of structural cadence
+
+In the following little sequence, we are concerned with one particular form.
+
+Read it for the pleasure of discovering what recurs.
+
+The need to obtain another signature fell away once the existing permission was confirmed; they could begin.
+
+After the final objection was resolved, the group could act without returning to the dispute.
+
+She had paid the outstanding amount; the obligation no longer directed what she could do next.
+
+The agreement has fulfilled every condition which had been holding up the work, and the work can proceed without seeking another approval.
+
+Once the last outstanding demand was discharged, he was able to attend to a matter he had been postponing for weeks.
+
+*What became available through each of these accomplishments?*
+
+It is possible to imagine a wide variety of experiences accompanying them. Some of the people might have felt profound relief. Others might barely have noticed the occasion.
+
+The structural identity need not vary with the experience of relief.
+
+The former demand no longer governs the continuation, and the freedom to continue is the achieved efficacy of its discharge.
+
+Cell 54 — Continuation discharge.
+
+A person can begin to recognise the cadence of the cell through the diversity of the expressions, as we began to recognise Pattern alignment in Chapter Five.
+
+We now have a means of examining the recognition.
+
+Settlement concerns the outstanding demand. Release concerns its loss of governing force. Efficacy concerns the changed continuation which is itself the achieved settlement.
+
+These conditions constrain one another in this form.
+
+Suppose one of the expressions had merely announced the availability of a new route. It might be wonderfully intelligible, and a quite appropriate contribution to the circumstances. But if it had not discharged an outstanding demand, it would not have realised this particular identity.
+
+The nearest likeness of an expression can be the means of a particularly valuable acquaintance with what it is not.
+
+### Something ordinary to try
+
+Find an expression that interests you. It need not be a particularly beautiful expression.
+
+A little sentence spoken on the radio.
+
+An instruction you gave to somebody yesterday.
+
+A remark your child made.
+
+There are three questions through which you can begin to investigate it.
+
+What has become intelligible?
+
+What would have to remain outstanding for that accomplishment not to have taken place?
+
+What is constitutive of its having become sufficient and of its remaining achieved?
+
+The second of these can be extraordinarily useful. You may discover that a number of the things mentioned in the expression are not of the decisive character you had first supposed. You may also discover that you had brought some circumstances to the expression which it had not actually furnished.
+
+Give the governing achievement an articulation of its own before seeking a cell.
+
+It need not be an elaborate articulation.
+
+A previously conflicting pair of requirements has come to hold through a balance.
+
+A decisive feature now establishes what may proceed.
+
+The fault in the former limit has been overcome, and a better determination stands.
+
+If the accomplishment is sufficiently clear, returning to the architecture may now furnish a great deal of assistance. Perhaps the Transformation Pattern is quite familiar and the Completion Topology less so. Perhaps the Topology and Persistence Mode suggest an interaxial identity while the precise transformation remains in question.
+
+You can examine neighbouring possibilities without abandoning the underlying accomplishment.
+
+If you cannot distinguish between a few possibilities, it may also be that there is something missing from your acquaintance with the particular occasion.
+
+There is nothing to be gained from furnishing a precise-looking answer to a question whose conditions have not been made sufficiently determinate.
+
+You might even discover that your chosen expression was offering something which had not yet become a completed achievement.
+
+A question may be beautifully articulated while the matter it asks about remains open.
+
+The articulation of the question can itself accomplish something, but that is a different undertaking from accomplishing its answer.
+
+The difficulty is an interesting part of the phenomenon.
+
+### The richness of a small acquaintance
+
+What would become possible if a person came into very intimate acquaintance with only one of these identities?
+
+Imagine somebody spending a little time with Cell 54.
+
+They discover something of the difference between the absence of an outstanding demand and the discharge of a demand which had formerly been operative. They discover the difference between a purely verbal announcement that a difficulty is over and an accomplishment through which its governance of the future has genuinely ceased.
+
+They begin to notice occasions in their own life which they had previously understood only as experiences of relief. They may become interested in conditions through which that relief can be a genuine freedom rather than a temporary distraction.
+
+The same acquaintance might furnish the circumstances of a more interesting investigation into how institutions become free to proceed, how a historical undertaking ceases to be outstanding, or how the completion of a mathematical inquiry permits attention to move elsewhere.
+
+And this is merely one cell.
+
+There is no need to have an equal acquaintance with all fifty-four at every point in our lives.
+
+Our particular interests can become the circumstances of acquiring an acquaintance whose value extends considerably beyond those interests.
+
+Something which enters our life through a very particular meaning can become a resource for the discovery of meanings that we could not yet imagine.
+
+We are beginning to encounter the generative character of the architecture.
+
+In the next chapter we will consider the rather astonishing relationship between the finitude of what we have been examining and the wealth of what it can accommodate.
+
+## Chapter Eleven — The Finite and the Inexhaustible
+
+In a kitchen there is a small weighing scale. Somebody places a bowl on it, adds some flour and waits for the quantity shown to reach a particular number.
+
+The person is making a cake.
+
+They are participating in an extraordinary intellectual undertaking which has occupied humanity for a very long time, without being particularly occupied by it themselves.
+
+It is possible for somebody in another kitchen to employ the same quantity without entering into any relationship with the first person. And it is possible for people manufacturing a very delicate piece of equipment, or conducting a particular scientific inquiry, to employ the same system of measurement for purposes which neither of our two cooks could have anticipated.
+
+The particular means of weighing may vary considerably.
+
+The unit is available to all these undertakings.
+
+There is an interesting event in the history of the kilogram which I would like us to consider.
+
+For a very long time the mass of a particular metal cylinder kept in France had the distinction of defining the kilogram. If the cylinder were to change in mass, its defining status would make the nature of that change particularly difficult to establish in terms of the unit it defined.
+
+In 2018 the General Conference on Weights and Measures adopted a new definition, which took effect on 20 May 2019. The numerical value of a fundamental physical constant, the Planck constant, was fixed in the relevant units. The kilogram no longer received its definition from the cylinder.
+
+The cylinder did not cease to exist.
+
+It did not cease to be of interest to the people concerned with measurement.
+
+It could now be weighed in a particularly interesting sense.
+
+Its mass would be determined experimentally in terms of the unit which it had formerly been entitled to define.
+
+There is a wonderful little reversal here.
+
+Something which was once able to determine what was to count as a kilogram became one of the things to which a determination of mass could be applied.
+
+A new relationship has become available to an inquiry whose subject has remained very familiar.
+
+### What did the cylinder lose?
+
+Let us consider some of the extraordinary circumstances of this achievement.
+
+The kilogram is indebted for its history to the previous arrangements for maintaining and communicating the unit of mass. The establishment of the new definition depended upon a great quantity of acquired understanding, practical proficiency and experimental work undertaken within those arrangements.
+
+Yet the earlier defining relationship did not have to survive for the achievements which furnished the circumstances of its replacement to remain available.
+
+Indeed, something of their success consisted in the possibility of their bringing about a future which would no longer be governed entirely by the conditions of their origin.
+
+*Historical indebtedness is not identical to continuing constitutive dependence.*
+
+We could have become acquainted with this distinction in quite different circumstances.
+
+Think of a person who has learned how to play a particular passage of music through receiving guidance from a teacher. They can eventually perform without receiving that particular guidance at the moment of performance.
+
+Their proficiency is not thereby deprived of its history.
+
+Something else might make the distinction particularly interesting.
+
+The former teacher could be absent, and the person could continue to perform by relying upon a series of cues recorded by the teacher. The guidance would have acquired a different carrier. The relevant dependence would not yet have been overcome.
+
+We need to know what governs the undertaking before deciding that its governance has changed.
+
+Something of the discursive economy of the Fifty-Four now becomes available to us.
+
+We can ask whether a relevant opening has occurred; whether a former faulty governing condition has been overcome; whether an established relationship has acquired a new ground; or whether an undertaking which was previously outstanding no longer governs the relevant continuation.
+
+The distinctions we have acquired permit us to ask more exact questions of the circumstances.
+
+They are not a substitute for finding out what those circumstances actually are.
+
+The history of the kilogram is much richer than the singular change of definition. A laboratory must be able to realise the unit in practice. Independently obtained measurements must be compared. A means of establishing and maintaining sufficient agreement in the dissemination of the unit is a further accomplishment.
+
+A new foundation can be genuinely established without every undertaking it makes possible already having been accomplished.
+
+It would be rather unfortunate if our enthusiasm for the reversal of its defining relationship were to prevent us from recognising the distinct character of these further achievements.
+
+### A form can furnish a question
+
+Suppose two little weights are being employed in a hypothetical arrangement for comparing masses.
+
+They have been compared regularly, and the difference between them has been recorded.
+
+On this particular occasion they both acquire an exactly equal additional mass.
+
+What will happen to the recorded difference between them if they are compared again?
+
+Nothing.
+
+The same measured relationship would also be consistent with neither weight having changed.
+
+We can now recognise something that remains outstanding in our acquaintance with the circumstances.
+
+The failure of the comparison to establish whether a common change has occurred is intelligible to us before we have discovered whether either weight has actually changed.
+
+A further comparison, with a suitably independent reference, might enable us to distinguish the two possibilities.
+
+What interests me here is not the magnitude of the change in either weight. It is the rather interesting fact that we can discover a requirement for a new intelligible achievement through an examination of the constitution of the achievement we already possess.
+
+If we had been concerned only with whether the weights agreed with one another, our earlier comparison might have been quite adequate to that particular concern.
+
+The further question concerns whether the standard which we are attempting to maintain has remained adequately stable. The earlier comparison does not, by itself, settle that matter.
+
+Our recognition of the difference can now direct an inquiry beyond the available understanding.
+
+This is something of the generative character of intelligible structure.
+
+It does not supply the particular measurements.
+
+It enables the outstandingness of a particular undertaking to become more clearly recognisable.
+
+There is a further discovery available in our little hypothetical circumstances.
+
+If we were endeavouring to preserve the adequacy of a maintained mass reference, and discovered through appropriate comparisons that a weight had changed, the number written on its certificate might need to be changed.
+
+The preservation of the old number could become an infidelity to the very undertaking it had been intended to serve.
+
+The change of the number could be the means of preserving that undertaking.
+
+Consider the rather extraordinary variety of meanings through which a corresponding distinction could become available.
+
+A person faithfully preserving the significance of a passage of writing in a new language might need to alter every word.
+
+A person making a work of art available in an unfamiliar medium might discover that an exact reproduction of its physical arrangement does not preserve the character of the encounter they are attempting to furnish.
+
+A community may be obliged to alter an inherited practice precisely because the practice no longer adequately serves the purpose for which it was established.
+
+*Fidelity can require alteration.*
+
+These are particular meanings that can enter one another's inquiries. They are not additional dimensions of the Fifty-Four.
+
+The originality of an intellectual undertaking can consist in the establishment of a relationship between accomplishments whose earlier meanings furnished the circumstances of the discovery.
+
+The discovery did not have to occur previously in the architecture in the form of a particular meaning waiting to be found.
+
+### A library that cannot be finished
+
+Somewhere there is a library in which an extraordinarily large collection of human understanding has become available.
+
+The books differ in the character of their subject matter, the circumstances of their composition and the demands they make upon their readers.
+
+Some are concerned with the physical constitution of distant stars.
+
+Some are concerned with the experience of people who once lived in a very particular house.
+
+Some are concerned with questions which the people who established the library could not have formulated.
+
+Imagine becoming interested in the intelligible accomplishments embodied in them.
+
+There may be a book in which a distinction is made whose acquisition makes a considerable difference to a field of inquiry.
+
+Another may contain a new means of resolving a difficulty which had impeded human activity for a very long time.
+
+There may be a book whose significance consists not primarily in the novelty of its subject but in the organisation of earlier understandings through a relationship which had not previously been established.
+
+Perhaps we would become interested in the fundamental characteristics of such accomplishments.
+
+If the forms of their completion multiplied with every increase in the novelty of the contents, an intelligible architecture would itself have to be continually enlarged to accommodate the development of the library.
+
+But there is an alternative possibility.
+
+The relations between intelligible accomplishments could continue to develop, and the new meanings could continually furnish material for further accomplishment, while the fundamental forms of completed intelligibility did not need to multiply with them.
+
+A single cell can accommodate a distinction between two little measurements.
+
+It can accommodate a distinction between two extraordinarily extensive philosophical accounts, each itself the product of thousands of earlier intelligible accomplishments.
+
+It can accommodate a distinction between two ways of understanding the nature of a distinction.
+
+The scale of its employment need not determine the identity of the form.
+
+And the distinctions it accommodates can become the resources of entirely new activities.
+
+This is a very significant source of the economy we are investigating.
+
+The number of possible arrangements of intelligible accomplishments need not be limited by the number of their fundamental forms.
+
+But equally important, their particular material is not a finite stock of pieces with which the individual must become acquainted before undertaking something new.
+
+Human beings can discover something that nobody possessed before.
+
+That new intelligibility can become a part of the world which the next person encounters.
+
+A library can furnish the circumstances of a book it has never possessed.
+
+### The novelty is real
+
+It might be tempting to suppose that if a structural form has occurred previously, there is nothing particularly new about another instance of it.
+
+But that would be to fail to discern the significance of the particular meaning through which the form becomes actual.
+
+Imagine a person who has discovered a difference between two understandings which had previously been conflated by a great many people.
+
+They can articulate their discovery through the familiar constitution of a distinction.
+
+Suppose the distinction has never occurred to anybody before.
+
+The novelty is not diminished by the fact that humanity has been making distinctions throughout its history.
+
+Nor need it furnish us with a new structural form merely because the distinction is new.
+
+There is a beautiful incompatibility between reducing the richness of meaning to an inventory of structural identities and understanding the architecture as a means through which that richness can be examined.
+
+The very stability of the form can make the originality of a particular accomplishment more available to our attention.
+
+We can now ask what has genuinely become intelligible that was not previously available, rather than confusing the novelty of the subject with the novelty of the form.
+
+Something of a person's originality may be particularly remarkable in the relationships they establish between earlier accomplishments.
+
+Think of a person who has developed a very extensive acquaintance with a particular subject during the course of their working life.
+
+They encounter an observation in a book that may strike almost everybody else as rather unimportant.
+
+To them its bearing on something they have been quietly considering for many years becomes immediately interesting.
+
+The observation may be the beginning of a discovery which could not have become available independently of those years.
+
+The other participants in the discovery need not be present.
+
+The acquaintance furnished by the earlier lives has become a part of the circumstances through which this individual can accomplish something that none of those lives had accomplished.
+
+The arrangement of the future is not necessarily contained in the history of its possibility.
+
+### An inheritance the world has never yet had
+
+We have been examining something which is perhaps quite difficult to contemplate adequately.
+
+The architecture of accomplished intelligibility does not contain the adventure of intelligibility.
+
+It can become a means of examining the adventure without being an inventory of what will occur.
+
+Consider your own afternoon.
+
+You may conduct a conversation which has never been conducted before. You may employ something which has accumulated throughout the history of a language to make available a particular meaning which the language has never previously accommodated.
+
+And the meaning can subsequently become a resource for someone else.
+
+Think of the significance of this to the question of what you are capable of making intelligible.
+
+It may seem that the acquisition of some particular understanding would add only that understanding to the stock of things you know.
+
+But it can furnish you with a difference you had not formerly been able to discern.
+
+It can become the means of your recognising a difficulty with something which you had formerly considered quite adequate.
+
+It can make a new sort of question possible.
+
+You are not merely in possession of something you did not possess before. You may have acquired a facility through which your encounter with other things becomes different.
+
+The difference in what can happen need not have been available for examination before the acquisition.
+
+In this respect the future richness of intelligibility is continually being furnished through its own exercise.
+
+The wealth is not simply there, waiting to be distributed amongst the lives of those who will enjoy it.
+
+A portion of it has yet to become actual.
+
+And you are amongst the individuals through whose intelligible activity something of it can become actual.
+
+### A very small sentence
+
+Let us return to the expression we encountered a little earlier.
+
+Historical indebtedness is not identical to continuing constitutive dependence.
+
+Perhaps you recognise a familiar structural accomplishment in its articulation. A distinction holds through the contrast constituting it. In this reading it has the character of Binary bearing, Cell 02.
+
+There is another interesting matter to attend to.
+
+The particular meaning of the distinction came into focus through an effort to understand a change in the relationship between a unit of measurement and a material object.
+
+The sentence which articulated that meaning then became available as a resource for thinking about the continuation of an educational relationship, the preservation of a philosophical understanding, or the development of a cultural inheritance.
+
+The content of the distinction, the identity of its intelligible articulation and the ways in which we can subsequently employ it are intimately related.
+
+They are not the same consideration.
+
+The sentence can be structurally quite modest.
+
+Its intelligible future can be extraordinarily extensive.
+
+Your acquisition of something of its meaning may already have furnished you with an interest in an entirely different undertaking.
+
+You need not pursue the particular possibilities pursued in this chapter.
+
+That is part of the richness of what has been made available.
+
+We can now turn to the wonderful art through which one intelligible accomplishment is made the condition of another in our speaking, thinking and writing.
+
+## Chapter Twelve — The Art of Articulation
+
+A woman stood up in a crowded room.
+
+She had been asked to speak for a few minutes about the life of somebody everybody there remembered.
+
+She could have begun with a succession of facts.
+
+She began instead with a little occurrence.
+
+'I arrived home very late one evening when I was about seventeen. The kitchen light was still on.'
+
+She paused.
+
+'It wasn't on because my mother wanted to know where I had been. It was on so that I would not have to come home to a dark house.'
+
+The people in the room had already become acquainted with something of the woman's understanding of her mother.
+
+She spoke for some time.
+
+I would like to stay with the two little circumstances of her beginning.
+
+The kitchen light has become a particular not only in her own attention but in the attention of the people listening to her. Its significance is then made intelligible through the contrast between two understandings of why it had been left on.
+
+She has not yet given the people in the room a great deal of information about the life of her mother.
+
+She has furnished them with a means of receiving something of the significance of what follows.
+
+The light can become interesting to them on another occasion, when she tells them of something her mother did many years later.
+
+They can bring something to the later encounter which they did not possess before her speech began.
+
+The art of her articulation consists partly in the intelligible arrangements through which she has enabled this to occur.
+
+### Why there was no need for another sentence
+
+There are occasions on which a wonderful speaker says something that many of the people listening could have said if they had been in possession of the particular understanding.
+
+They may even have been in possession of it.
+
+What is remarkable about the speaker's contribution is the manner in which that particular articulation has become available in the developing circumstances of the occasion.
+
+It can be exactly what is required.
+
+It can gather a considerable wealth of understanding into a little expression.
+
+It can permit the people listening to the speaker to make something intelligible that the speaker has not actually said.
+
+There is an interesting delicacy to this.
+
+Imagine the woman from the earlier scene having continued immediately with a prolonged explanation of the significance of the light, followed by a list of the philosophical implications of the contrast she had made.
+
+Some of her listeners may already have discovered enough.
+
+The force of her articulation may have consisted partly in the availability of the intelligibility she need not have further articulated.
+
+The expression had furnished the circumstances of an achievement in the lives of the people listening.
+
+*An articulation can be sufficient without containing a description of everything it makes possible.*
+
+One of the arts of speaking is an acquaintance with what becomes outstanding through our articulation.
+
+Another is the recognition of what does not become outstanding.
+
+We can furnish a person with a means of arriving somewhere without accompanying them through every movement of the undertaking.
+
+### What the second sentence receives
+
+Let us make a little beginning of our own.
+
+There are two roads into the town.
+
+One is no longer open to traffic.
+
+The other can still be reached from the village.
+
+It would be quite possible to examine the intelligible accomplishment of each of these expressions separately, given sufficiently determinate circumstances.
+
+But something of considerable interest is available to us when they are considered in their succession.
+
+The first gives us some material. Two things have become available to our attention as the things to be considered in what follows.
+
+The second makes a determination concerning one of them.
+
+The third has something to which the expression 'the other' can refer. It can employ what the first two have made available without having to reconstruct it.
+
+The relevance of its particular articulation owes something to the two earlier accomplishments.
+
+Suppose we move the second sentence to the end of the sequence.
+
+There are two roads into the town.
+
+One can still be reached from the village.
+
+The other is no longer open to traffic.
+
+The particular determinations that become available to us are similar. The experience of their unfolding may be rather different.
+
+And suppose now that the following is what concerns us.
+
+There were two roads into the town; for the purposes of the delivery, only one is usable.
+
+The two earlier alternatives have been gathered into a different intelligible whole. A particular requirement may now be sufficiently determinate to furnish the driver with the circumstances of a decision.
+
+Much of the material is what we have already encountered. The manner in which it has become available to the undertaking has altered.
+
+In an earlier chapter we noticed that the expression 'This is the result I want you to remember' can gather the accomplishments of an extremely complicated explanation under a little focal mark.
+
+Here we are beginning to encounter the range of this possibility.
+
+One accomplishment can become material.
+
+It can also become a criterion, a condition, a point of departure, a constituent of a whole, a means of correcting something else, or the thing whose governing influence no longer needs to continue.
+
+Some of the sophistication of a wonderful speaker consists in what they become capable of doing with intelligibility that has already become available.
+
+### An argument with one small alteration
+
+A person is giving an account of why an earlier arrangement failed.
+
+'The work had to be considered by three committees. Each was occupied with a different part of the task. None was responsible for the relationship between the parts.'
+
+Perhaps you have heard accounts of difficulties of this nature.
+
+The preceding expressions have furnished an audience with much of the material out of which further observations can become intelligible.
+
+Consider two possible continuations.
+
+'This was the difficulty.'
+
+'It was the absence of responsibility for the relationship between the parts that made the whole arrangement inadequate.'
+
+The first, if it gathers the described situation as the particular difficulty now distinguished, may offer us the familiar Focal mark of Cell 01.
+
+The second establishes an explanatory bearing. The relationship between the organisation described and the inadequacy of the whole becomes intelligibly determinate.
+
+There is something in the character of the accomplishment in the second expression which the brevity of the first does not itself supply.
+
+And yet the first might be considerably more effective in the actual circumstances of certain conversations.
+
+The audience may already recognise the explanatory relationship. The speaker may wish merely to gather the earlier material as the particular matter to be addressed by the subsequent deliberation.
+
+What is wanting here?
+
+What has already become enough?
+
+Think of the sensitivity of somebody who can notice the difference while they speak.
+
+The Fifty-Four articulate differences in the forms of their possible contribution. They do not determine their purposes for them.
+
+A speaker can become increasingly acquainted with the ways their voice might accomplish something without having to be in possession of the particular shape of every future conversation.
+
+### A correspondence between two undertakings
+
+I would like to take advantage of a possibility which has become available to us through our acquaintance with the architecture.
+
+Consider how different the following beginnings are.
+
+There is something which we have overlooked.
+
+There is something which we have not yet been able to reach.
+
+There is a relationship we have yet to establish.
+
+There is something which is not working as it should.
+
+There are things here which could be made to belong together.
+
+There is a matter we needn't leave outstanding.
+
+Perhaps in every instance we have the prospect of a different sort of intellectual adventure.
+
+A beginning which invites a distinction need not contain the particular distinction that will eventually arise. A beginning which concerns a fault need not determine the character of its eventual correction.
+
+In Chapter Two we became acquainted with the wonderful relationship between purpose and spontaneity in the activity of voice.
+
+A person can know what they wish to accomplish before knowing the precise means of accomplishing it.
+
+We can now furnish ourselves with a much more interesting inquiry into that relationship.
+
+A speaker may be working towards a particular kind of determination without having quite decided what the governing locus of its sufficiency will become. Perhaps an accomplishment they make along the way will disclose that what seemed to require one kind of completion actually requires another.
+
+Precisely how the speaker proceeds may have considerable consequences for the meaning that eventually becomes available.
+
+The architecture describes the forms of completed achievement. It can also furnish a direction for an unfolding articulation, without supplying the activity with a compulsory itinerary.
+
+This is why acquaintance with the forms can participate in creativity rather than replace it.
+
+The speaker is not restricted to the employment of expressions whose character they can identify before speaking.
+
+An accomplishment that they did not anticipate can itself become a condition of the originality with which they proceed.
+
+### A passage made of several accomplishments
+
+There is perhaps no better means of examining this than to try something together.
+
+Imagine somebody is undertaking to reconsider their relationship with a friend whose opinions have become very different from their own.
+
+They are attempting to distinguish the inadequacy of an argument from the inadequacy of the person who makes it.
+
+That is already a promising distinction.
+
+We could articulate something of the inquiry in several different ways.
+
+The following passage develops one possibility.
+
+> I can recognise a difficulty with something you have said without losing my recognition of you. There are assumptions which have entered our disagreement that neither of us has yet examined. We each possess something of the understanding through which the other's difficulty could become intelligible. If those understandings become available to one another, the disagreement need no longer govern everything that occurs between us. We could become much more acquainted with what we presently disagree about, without having to begin by agreeing.
+
+What has happened through this succession of expressions?
+
+The initial distinction furnishes a means of considering an earlier difficulty.
+
+The attention is then directed towards something not yet examined. A possible mutual contribution becomes apparent. A future is contemplated in which a former relationship need no longer govern the encounter in the same manner.
+
+The last expression permits a particular undertaking to be considered which does not presuppose the accomplishment of another undertaking.
+
+There is a distinction of some importance to the possible relationship between the two people.
+
+They need not have acquired all these particular understandings before the little passage began.
+
+Some of its meanings become particularly available through the circumstances furnished by the earlier expressions.
+
+We might alter the order of the passage and discover that a particular articulation no longer has the bearing it formerly had.
+
+We might alter its governing purpose and find that some of its sentences are no longer appropriate contributions.
+
+Or perhaps a person will have received enough from its first sentence to permit a quite different inquiry to begin.
+
+The art of articulation can consist in the discernment of these possibilities.
+
+It need not consist in assigning a cell number to each expression during the activity of speaking.
+
+### A deliberate use of the architecture
+
+Let us now attempt something rather more conscious.
+
+Among the nine Topology × Persistence identities, three share the Focal topology: Anchor, Pivot and Actuation.
+
+One of the possibilities of a writer's activity is to furnish a particular focal determination, to articulate a constitutive bearing at a decisive locus, or to make a focal accomplishment operative.
+
+They need not be undertaken in that order. Nor do the interaxial identities, by themselves, specify particular completed forms.
+
+But suppose our purpose is to make the earlier distinction concerning disagreement increasingly intelligible.
+
+We might begin:
+
+*There is a difference between the person and the opinion.*
+
+In a particular encounter that distinction may stand as the decisive thing we had not previously distinguished.
+
+Then:
+
+*It is the bearing of the opinion on a particular question, rather than the identity of the person, that concerns the argument.*
+
+The distinction becomes available through a particular contrast. Different considerations now have different bearings upon the undertaking.
+
+And then, under circumstances in which it constitutes an operative distinction:
+
+*That is the distinction by which we will decide what needs to be examined.*
+
+We have made three discernibly different contributions towards a single larger purpose. If the last expression effectively establishes the boundary governing what enters the inquiry, a Boundary act may have become intelligible. It is not simply a third form of words for the original observation.
+
+There is something of the expressive economy of an interaxial family in this little arrangement.
+
+We can consciously vary something we are accomplishing while retaining something else.
+
+A writer could investigate the same purpose through quite different structural resources. The correction of an inadequate criterion might become a decisive achievement. A standing correspondence between quite different experiences might bring something to light. A new jointly operative relation might become available.
+
+What the architecture furnishes is not a ready-made paragraph concerning the subject.
+
+It furnishes an opportunity to examine what a paragraph might achieve.
+
+A person who has acquired a much richer structural vocabulary may become interested in forms of contribution they had previously exercised only occasionally or without awareness of the differences between them.
+
+That interest concerns the possibilities of their voice.
+
+### A lovely kind of economy
+
+There is a considerable difference between the richness of a speaker's intelligible activity and the quantity of verbal material through which that activity is articulated.
+
+Imagine a long and interesting conversation which comes to the following little exchange.
+
+'So we haven't been disagreeing about the same thing.'
+
+'No.'
+
+The second contribution is very brief.
+
+Nevertheless, depending on the circumstances, an extraordinarily rich achievement might now be reciprocally available to the participants.
+
+A relationship which had governed much of the earlier conversation could become differently understood. Some of its apparently conflicting contributions might acquire a new and entirely unexpected bearing.
+
+Nothing requires the participant to reproduce the whole history of the conversation in order to participate in what has now become intelligible.
+
+It is available.
+
+The further intelligible accomplishments can draw upon it.
+
+In a philosophical undertaking, one little distinction can sometimes furnish a means of investigating an enormous amount of earlier work.
+
+The magnitude of what becomes available cannot be estimated from the number of words in the expression.
+
+And an account of the intelligibility of the expression must preserve the particular role it has acquired in the developing undertaking.
+
+There is something delightful about the way a sentence can become sufficient in precisely the circumstances which the sentences preceding it have established.
+
+And there is something equally delightful about an expression whose arrival changes what becomes possible in the subsequent activity of the reader.
+
+### In the company of another voice
+
+Perhaps you would like to try a small experiment before we continue.
+
+Recall something you have been wishing to explain to someone.
+
+Do not attempt to formulate the entire explanation.
+
+Begin with whatever little intelligible accomplishment appears appropriate.
+
+Maybe you need to bring a particular matter into view.
+
+Maybe something has been conflated in the person's earlier acquaintance with the circumstances.
+
+Perhaps the particular relationship through which the difficulty becomes intelligible has not been available to them.
+
+You may even wish to begin by asking a question whose answer you do not know.
+
+Allow the first contribution to furnish something of the circumstances of the next.
+
+Notice what you find yourself discerning as you proceed.
+
+What is fitting may be recognisable before you can articulate why it is fitting. Something which has just become intelligible may alter what you had expected to say.
+
+You may discover that a little gesture or a picture would be a more adequate further contribution than another sentence.
+
+And there may be a point at which no further contribution from you is required.
+
+The other person has a wealth of their own to bring to the occasion.
+
+They may articulate something you were not in a position to anticipate.
+
+You will then have the opportunity of participating in a developing intelligibility which neither of you possessed when you began.
+
+There are occasions in the reading of a book on which something of that opportunity can become available, despite the apparent absence of the person whose voice you are encountering.
+
+The writer does not have to be present in order for the reader to become capable of a responsive contribution. The activity of receiving intelligibility can itself furnish the circumstances of an inquiry which goes beyond the articulation received.
+
+It is one of the wonderful privileges of writing that an achievement can enter a conversation whose future the writer will never witness.
+
+I would like the writing of this book to be a contribution of that character.
+
+Our acquaintance with structure can become wonderfully rich without precluding the particularity of our lives. It can participate in a conversation which is genuinely ours.
+
+That conversation is the subject to which we will now turn.
+
 ## Conclusion — The world is still here
 
 There is something delightful about reaching the end of a book on intelligibility.
