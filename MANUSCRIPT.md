@@ -3667,6 +3667,680 @@ Our acquaintance with structure can become wonderfully rich without precluding t
 
 That conversation is the subject to which we will now turn.
 
+## Chapter Thirteen — The Intelligibility Between Us
+
+A child is attempting to close the catch of a small wooden box.
+
+An adult notices the difficulty and says something.
+
+'Lift it a little first.'
+
+The child lifts the catch, closes the box and looks up.
+
+There is a smile.
+
+I have a particular reason for beginning here rather than with the conversation of two accomplished speakers.
+
+The intelligibility that has passed between these people has become available in rather different circumstances from the ones in which their respective capacities were acquired.
+
+The adult may have understood a thousand mechanisms more complicated than this one. The child may have encountered a catch for the first time. Yet something of the adult's intelligibility is now participating in the child's activity.
+
+The adult has not closed the box.
+
+The child has.
+
+*It is possible to contribute to the accomplishment of another without accomplishing it on their behalf.*
+
+Consider how much of our life together depends upon this possibility.
+
+### A contribution sufficient for another
+
+The instruction concerning the catch is little more than an identification of a direction of movement.
+
+If the child had not known how to move the catch, a more extensive contribution might have been appropriate. If the difficulty had concerned the child's inability to reach it, the instruction might have been of very little assistance. If the child had already discovered what to do, the instruction might have been unnecessary.
+
+A contribution has a peculiar economy when it is offered to someone's actual intelligible circumstances.
+
+Much can be left unsaid because it is already available in the person being addressed.
+
+The child recognises the object of the instruction, the direction of movement, the particular occasion of its relevance and the possibility of acting upon it.
+
+These are not all accomplishments of the adult.
+
+We have been enjoying a similar arrangement throughout this book.
+
+There have been occasions when I have offered you a few words and trusted you to accomplish a considerable amount through them. Occasionally I have asked you to recall an experience that is yours alone. The examples have depended upon an enormous variety of intelligible resources which I do not have to supply because you bring them with you.
+
+You are not the location at which my intelligibility is being deposited.
+
+You are participating.
+
+Look again at the little wooden box. The child's successful movement furnishes the adult with something that was not available at the time of the instruction. The adult can now discern that the instruction sufficed on this occasion. Perhaps its sufficiency will inform how they help the child on another occasion.
+
+The adult has made something intelligible to the child. Through the child's accomplishment something further has become intelligible to the adult.
+
+This happens in ordinary conversations with extraordinary frequency.
+
+'I see what you mean.'
+
+'Yes, but not in this instance.'
+
+'Oh, I hadn't thought of that.'
+
+We can turn attention to what the other person has achieved, what has been made newly available to us through that achievement, and what it now makes appropriate for us to do.
+
+The circumstances of each contribution are partly constituted by the consequences of the earlier ones.
+
+### When a contribution belongs to a whole
+
+Imagine that several neighbours have undertaken to repair a section of a wall surrounding their garden.
+
+One discovers where the foundation has become unstable. Another establishes the relationship between the damage and the roots of a tree. Someone finds a means of obtaining the necessary materials. A further person notices an inadequacy in the proposed repair.
+
+Those are intelligible accomplishments. They are also contributions to a larger undertaking in which they acquire their particular significance.
+
+There is another accomplishment to be made.
+
+The neighbours must organise what they have discovered so that it can effectively participate in the repair.
+
+This is not a matter of collecting all their observations on one piece of paper. They need to establish how the observations bear upon one another, how the materials will be obtained, which activities depend upon earlier activities and who will be available to assist.
+
+An integration of the neighbours' accomplishments may furnish a jointly effective capacity which none of them possessed individually.
+
+Recall the interaxial identity we called Deployment: a completion across a constitutive plurality whose achievement is effective in the relevant field. The fifty-four forms do not stop being available when we cease to examine individual utterances.
+
+The constitution of something made possible by several people's activity can itself become a subject of structural examination.
+
+Knowledge of the foundation is important; knowledge of the roots is important. But the repair may depend on a further accomplishment concerning the organisation of these several intelligibilities.
+
+We can ask a lovely question about a well-conducted conversation.
+
+What has become possible between these people which was not possible for either of them when they began?
+
+### Neither agreement nor mere opposition
+
+There is a tendency to regard agreement as the most fortunate outcome of an encounter between two intelligible lives.
+
+It certainly can be.
+
+But think of a discussion in which two people have become acquainted with the actual difference between their positions and have recognised consequences of that difference which neither had previously appreciated.
+
+They may have arrived at a much more intelligible relationship without having arrived at the same conclusion.
+
+The difference has not been repaired as though it were a fault. It may have become a particularly valuable resource for their subsequent inquiry.
+
+Imagine one of the neighbours proposes a solution primarily concerned with the preservation of the garden. Another is particularly attentive to the longevity of the repaired wall.
+
+It is easy to treat their respective concerns as competing preferences.
+
+But once both purposes have become adequately available, a third person may discover a possibility in which the garden and the wall can be preserved together.
+
+The accomplishment of the third person does not consist in persuading the other two to have identical concerns. The earlier contributions have furnished the very conditions under which the new possibility could be recognised.
+
+*There are possibilities whose circumstances include the difference between us.*
+
+It is one of the more beautiful consequences of the impersonal character of structure. The relationship through which a possibility becomes intelligible need not have originated in one particular person. It is available for anyone capable of apprehending it. Yet the particular possibility might never have become available had these particular people not brought their respective histories, concerns and interests to the occasion.
+
+Commonality can participate in the fruitfulness of difference.
+
+We might become a little more interested in what the other person is doing with their intelligibility before becoming preoccupied with whether it agrees with our own.
+
+### The invitation of a question
+
+I wonder if you have ever been asked a question which immediately made available to you an aspect of a situation you had scarcely considered.
+
+It may have been a very simple question.
+
+'What would you have done if nobody had been there?'
+
+You begin to examine the circumstance differently.
+
+The person asking the question need not know what will become intelligible to you through your consideration of it.
+
+Their accomplishment involves the articulation of something outstanding. Yours may involve the discovery of a distinction, or the recognition of a bearing you had not previously appreciated. There might be quite a long sequence of achievements before the question ceases to have its claim upon your attention.
+
+It is possible, as we discovered in our consideration of voice, for a purpose to furnish the direction of an activity without predetermining its particular course.
+
+Something similar can happen between people.
+
+An open question may furnish a direction for an intelligible employment whose details remain wonderfully unanticipated by its originator.
+
+Think of a good teacher.
+
+Perhaps the most significant thing they have ever done for a particular pupil consisted in becoming aware of a question the pupil was in a position to encounter fruitfully. They have not necessarily supplied the answer. They might not even be present at the eventual discovery.
+
+What they supplied was a possibility of intellectual employment.
+
+The pupil acquired a history of accomplishments which remained their own.
+
+### Acquaintance
+
+We sometimes underestimate the consequence of allowing somebody to hear us speak at sufficient length to discover what we are attempting to make intelligible.
+
+It may take several expressions before a governing concern becomes apparent. Our first words might be exploratory. The other person, too, may have to become acquainted with what we are talking about before being in a position to discern what we are accomplishing.
+
+The delay can be difficult for both of us.
+
+We can become impatient with the inadequacy of our own articulation, or with the fact that the person listening has understood a particular expression but has not yet recognised why it matters.
+
+There is a difference between the intelligibility of what has been said and the intelligibility of the undertaking to which it is contributing.
+
+It is a difference worth becoming acquainted with, particularly when our lives are becoming more extensively available to one another.
+
+A person who has heard a thousand of our sentences need not have understood us better than a person who has heard fifty of them. The considerable advantage of the second might consist in having recognised the bearing of those sentences upon the concern we were endeavouring to articulate.
+
+This bearing cannot be derived from the mere quantity of words.
+
+It becomes intelligible through the encounter itself.
+
+And once it has become available, all sorts of earlier expressions may acquire a significance they did not possess when they were first received.
+
+There are circumstances in which rather intimate human relationships depend upon such retroactive riches.
+
+Something said this morning may make a year of conversation newly intelligible.
+
+### Two people and a game
+
+Let us return to the child who closed the wooden box.
+
+Some time later the child invites the adult to a game.
+
+The adult is required to hide a little object. The child must find it. On the next occasion the child will hide it.
+
+They need not speak very much.
+
+The rules establish a little intelligible world which they inhabit together, and within which each may furnish the other with circumstances of intelligible activity.
+
+The success of the game depends upon there being something that remains outstanding for one of them.
+
+The adult might know exactly where the object is.
+
+It would ordinarily be quite helpful to make that knowledge available to the child.
+
+Here it would spoil the game.
+
+In opening the little box, an obstacle to the child's activity supplied the occasion for assistance. In the game the adult preserves an outstandingness because of the opportunity it furnishes the child.
+
+There is a profound difference between the two purposes. The child who finds the hidden object can experience something quite wonderful which the adult would have deprived them of by supplying its location.
+
+We do not always wish intelligibility to be made available to us in its completed condition.
+
+Sometimes we wish to do the accomplishing.
+
+And sometimes we take the greatest delight in furnishing another person with an opportunity to do it.
+
+## Chapter Fourteen — The Freedom to Create
+
+You may have noticed a curious thing about a jigsaw puzzle.
+
+You pay somebody to break up a picture so that you can enjoy putting it back together.
+
+The picture is usually available on the outside of the box.
+
+You do not undertake the activity because you lack a means of seeing the picture.
+
+What has been furnished to you is a particular kind of outstandingness, together with the materials through which you can do something about it.
+
+It is quite a wonderful arrangement.
+
+Think of the care that goes into providing you with an intelligible difficulty. The pieces must possess certain relationships. The distinctions between them must be available to your sight and touch. Their organisation into a whole must be possible without being immediately obvious.
+
+The activity might occupy you for many hours.
+
+On the neighbouring table somebody may be reading a detective novel. They, too, have acquired a rather elaborate difficulty and are enjoying their encounter with it.
+
+A person who has had a very demanding day at work may arrive home, make a cup of tea, and voluntarily engage in another demanding intelligible undertaking.
+
+We are in the vicinity of something worth attending to.
+
+### The wonderful little worlds of childhood
+
+Consider a succession of the activities through which a child becomes acquainted with the world.
+
+They put objects into openings. They discover which things can support the weight of others. They search beneath furniture for something that has disappeared. They arrange their possessions in an order they can recognise. They make things which fall apart and discover how to make them stand.
+
+They sometimes do these things with an astonishing degree of persistence.
+
+Their arrangement of the objects might be entirely temporary. They may take apart a whole they have spent most of the morning constructing and begin another one.
+
+An adult watching the activity might be delighted that the child has made something rather beautiful.
+
+The child might be more interested in making something else.
+
+We are accustomed to noticing the products of children's play. But we have acquired a vocabulary through which we can become interested in the child's intelligible activity independently of the particular product.
+
+A difference becomes available. A possibility opens. A relation is discovered. A misfit is corrected. A whole emerges. An outstandingness ceases to have its claim.
+
+Each of these achievements changes the circumstances of what the child can do next.
+
+The child need not have chosen to become proficient in any of them.
+
+They have entered an environment in which what they accomplish is continually furnishing fresh circumstances of accomplishment.
+
+It is an extraordinary education.
+
+And its wonderful economy consists in the fact that nobody has to organise all the possible meanings the child will live through in advance.
+
+A single set of wooden blocks has been sufficient for the discovery of an indefinable variety of little worlds.
+
+### The child is not left behind
+
+A child arranges several objects so that they support one another in his construction. An engineer discovers how to distribute a load through the several members of a much larger structure.
+
+These activities are enormously different in their acquired knowledge, consequences and circumstances.
+
+Yet a consideration of the intelligible accomplishment at a particular scale might bring a correspondence into view.
+
+There is an arrangement of several parts whose fitness cannot be secured through any one of them independently.
+
+The whole acquires a capacity through their organisation.
+
+What became intelligible to the child might not have included a general proposition concerning the distribution of loads. Nevertheless the child could have been thoroughly acquainted with the local sufficiency of this arrangement of his blocks.
+
+The adult's theoretical understanding makes all kinds of further achievements possible. It does not need to be regarded as the first occasion on which the structural phenomenon became available to that person.
+
+A similar continuity can be encountered between the child sorting shells and the adult examining specimens; the child discovering a path through an unfamiliar place and the adult developing a network of routes; the child trying to recognise why the toy no longer functions and the adult investigating a particularly elusive fault.
+
+There is a substantial investigation available here into what has been acquired across a life and what kinds of accomplishment were already familiar long before the vocabulary of a particular profession entered it.
+
+But let us not hurry into regarding childhood as preparation for employment.
+
+There was something worth experiencing in the child's activity while it was taking place.
+
+The child does not have to become an engineer to have had a valuable acquaintance with the possibilities of a few wooden blocks.
+
+### Making something for the sake of making it
+
+Imagine somebody with a free evening who decides to write a short story.
+
+They might begin with a character, the recollection of a room or the memory of an interesting little exchange between two people.
+
+They do not yet know what the story will contain.
+
+They will have to establish particular relationships, discover significances in things they have already written, recognise what might become possible and attend to the requirements which their emerging story makes apparent.
+
+Their earlier decisions will furnish circumstances in which a later decision becomes wonderfully appropriate.
+
+They might become quite absorbed in finding a relation between two events whose bearing upon each other was previously unavailable.
+
+Notice what has happened.
+
+They have acquired an intelligible difficulty which would not have existed had they not begun writing the story.
+
+And they are delighted with it.
+
+In our acquaintance with the architecture of completion we repeatedly examined situations in which something outstanding was eventually made sufficient.
+
+There is no requirement that all the outstandingness we encounter should have arisen independently of ourselves.
+
+We can make something which furnishes us with a difficulty. We can make something which furnishes others with one. They may even pay for the opportunity of encountering it.
+
+A riddle, a puzzle, a musical arrangement, a design problem and a work of fiction may each furnish environments in which an enormous variety of intelligible achievements can be enjoyed.
+
+No individual's pleasure in these activities need be limited to the particular moment of their completion.
+
+There can be considerable delight in the activity of discovering what will suffice.
+
+There can be delight in the exercise of one's proficiency, in the unanticipated enlargement of an undertaking, and even in the discovery that what one has already accomplished has made an entirely new difficulty possible.
+
+The mere elimination of outstandingness would be a very inadequate description of the richness of such a life.
+
+*We can create the circumstances of our own wonder.*
+
+### A small experience of humour
+
+I would like you to encounter a little exchange.
+
+'Has the new exercise equipment improved your fitness?'
+
+'Yes. I've become rather proficient at walking around it.'
+
+Something has been offered to your intelligibility, and a rather different continuation from the one ordinarily anticipated has been made available.
+
+You might have been surprised by where the second sentence landed.
+
+Consider what was available before you received the answer. You did not know exactly what sort of improvement would be mentioned, but you had considerable reason to expect the answer to concern the intended use of the equipment.
+
+The response preserves enough of that intelligible setting to remain relevant. It furnishes a different way of understanding the improvement. The very equipment which was intended to provide exercise supplies the object around which the movement takes place.
+
+Your earlier anticipation and the new intelligible arrangement are available together.
+
+There is an economy to this kind of humour.
+
+The speaker need not explain very much because you contribute a substantial portion of the arrangement to which the little alteration matters. If you did not recognise the normal significance of exercise equipment, the answer might have very little to offer you.
+
+Now imagine somebody attempting to explain the joke.
+
+The explanation may be perfectly intelligible and entirely unamusing.
+
+The relationship can become explicit without furnishing the same experience through which it was originally encountered.
+
+We have become acquainted with two distinguishable things: a structural accomplishment and something of the person's experience of encountering it.
+
+Not every discovery of an unforeseen bearing is humorous. Nor does humour always involve the same kind of accomplishment. Some humour depends upon rhythm, gesture, social familiarity or the beautifully executed repetition of something entirely foreseeable. It would be a pity to lose the variety of the phenomenon in the convenience of a structural formula.
+
+Nevertheless, we now have a way of investigating something quite interesting.
+
+What contribution does the initial arrangement make to the outstandingness of the occasion? What remains available to the listener as the joke unfolds? Which anticipation ceases to govern the reception? What becomes intelligible in its place? How does the new accomplishment depend upon the earlier ones?
+
+We can be interested in the architecture of the occasion without assuming that amusement itself is one of its coordinates.
+
+And we can compare the unfolding of particular jokes with quite different accomplishments in which a newly available determination alters the significance of what was previously received.
+
+Our acquaintance with the Fifty-Four has furnished a new kind of question about something as old and intimate as laughter.
+
+### Enjoyment and accomplishment
+
+A person may discover a beautiful correspondence and be delighted by it.
+
+Another person may encounter the correspondence and find it of very little interest.
+
+It need not be the constitution of the correspondence that distinguishes their experiences.
+
+This begins to bring the individual into quite extraordinary prominence.
+
+You can find something pleasurable in an intelligible accomplishment whose form is shared by a great many other accomplishments you have never particularly enjoyed.
+
+There may be a kind of accomplishment which you spontaneously seek throughout a great variety of interests. There may be a particular subject about which nearly every discovery delights you. There may be people whose company makes particular intelligible possibilities available to you in a way that you find especially enriching.
+
+These possibilities invite examination without needing to be conflated.
+
+The structural identity of a completed intelligibility does not contain a determination of what your relationship to it must be.
+
+One cannot derive the delight of a particular individual by reading off the coordinates of the achievement.
+
+Which is an interesting thing to have discovered in the company of a finite architecture.
+
+There are investigations of human life which become possible precisely when the constitution of the accomplishment and the experience of the person accomplishing it become available to us as distinguishable.
+
+We need not locate the person's pleasure in the architecture itself. We need not locate their interests in the semantic material alone. We have acquired a way of making their relationship to a great diversity of intelligible activities the subject of our inquiry.
+
+### The possibilities of a form
+
+I would like to bring you into a little creative undertaking.
+
+Recall Cell 37, the Focal whole.
+
+Imagine three things you already possess which have never occurred to you as belonging to one undertaking.
+
+They might be an experience from a conversation, a photograph and something you know how to do.
+
+What kind of centre could furnish a genuinely intelligible wholeness to these three things?
+
+Do not simply establish that they might be related. See whether something could emerge to which each might make a contribution not available through the others.
+
+You might not discover anything.
+
+You might find that a fourth element is necessary.
+
+You might become considerably more interested in one of the three things than in the proposed whole. An entirely different structural accomplishment might make itself available during the activity.
+
+In that case you need not force your investigation back into the original form.
+
+The interest of the exercise is the availability of a structural possibility before the particular meaning through which you will realise it has become available.
+
+You may recognise something of the nature of the accomplishment desired without knowing its particular material.
+
+Notice the rather lovely resemblance to the activity of speaking with a purpose.
+
+The possibility furnishes direction. The route remains yours to discover.
+
+Our architecture can become a resource for creation without becoming a set of instructions for what we must create.
+
+And there is nothing in the fifty-fourth form which could tell us that we have now come to the end of what human beings can make intelligible.
+
+We are at liberty to begin again.
+
+## Chapter Fifteen — What You Are and What You Acquire
+
+There may be somebody whose proficiency in a particular occupation has surprised you.
+
+Perhaps they entered the occupation fairly late in life. Their earlier employment appears to have very little in common with what they now do. They have acquired a quite different vocabulary and become acquainted with an entirely different body of knowledge.
+
+Nevertheless, something about their new activity seems extraordinarily natural to them.
+
+They appear to have brought a considerable advantage into circumstances which are new to them.
+
+What have they brought?
+
+The answer might concern particular capacities of their body, the breadth of their experience, the habits they have developed, the quality of their attention, an interest they have long nourished or the circumstances in which they have been learning.
+
+But we have acquired another possibility of investigation.
+
+Is there something about the constitution of the intelligible accomplishments on which their new activity depends that was already wonderfully familiar to them?
+
+### A child and two adults
+
+Imagine a child to whom two adults have given rather different presents.
+
+One has provided a set of small mechanical puzzles. The other has given the child a collection of illustrated stories accompanied by a number of questions.
+
+The child seems to enjoy one present much more than the other.
+
+It would be quite natural for the adults to infer something about the child's preferences.
+
+But suppose something else becomes apparent as we observe the child's activity over a longer period.
+
+The child becomes absorbed when there is a difficulty whose source has not yet been established. It might be the location of something that is preventing the movement of a little mechanism, or the significance of an apparently unimportant detail in a story.
+
+A considerable variety of material can furnish the child with an interesting circumstance of this kind.
+
+Perhaps the child is beginning to have a particularly rich acquaintance with the intelligible achievement which consists in establishing what is actually responsible for a misfit.
+
+The apparent preference for the material of the first present may have concealed a more interesting affinity.
+
+On another occasion the child discovers that an earlier arrangement has to be altered. They may take particular pleasure in the restoration of adequacy once the nature of the misfit is known.
+
+There are two accomplishments here.
+
+The first makes the nature or source of the difficulty intelligible. The second rectifies it.
+
+A person who immensely enjoys the first may not derive the same pleasure from the second. Another may have much less interest in discovering the cause of the difficulty than in making the necessary alteration once the cause has become apparent.
+
+Both might have been described by the adults as children who enjoyed solving puzzles.
+
+Consider how much more interesting their aptitudes have become when we are able to distinguish the accomplishments through which they are manifested.
+
+### The wealth of an occupation
+
+One person becomes a carpenter, another a nurse, another a gardener and another a historian.
+
+It is difficult to discover what their lives have in common by studying a list of the objects with which they work.
+
+But imagine we become acquainted with little portions of their respective activities.
+
+The carpenter is discerning a misfit in an existing arrangement of materials. The nurse is distinguishing a consequential change from a number of familiar variations in a person's condition. The gardener is investigating the bearing of a particular set of circumstances upon the growth of a plant. The historian is making an intelligible whole of several accounts of something that occurred.
+
+Some days the historian is doing the distinguishing, the gardener the rectifying, the carpenter the integrating and the nurse the relating.
+
+Of course, each has an entirely particular wealth of knowledge and belongs to a world of intelligible responsibilities which deserves to be appreciated on its own terms.
+
+What we can nevertheless recognise is that an occupation is composed of a great variety of structural accomplishments, and that those accomplishments need not belong exclusively to that occupation.
+
+This matters when we turn our attention to the people pursuing them.
+
+Two people who practise the same occupation may be exercising rather different distributions of acquired proficiency. One may find considerable delight in a dimension of its activity to which the other gives comparatively little voluntary attention.
+
+The same occupation can furnish very different intelligible lives.
+
+And two people who appear to be following quite unrelated occupations may be making particularly rich employments of a common region of the architecture.
+
+Notice how much has been hidden in an ordinary answer to the question, 'What are you good at?'
+
+'I am a gardener.'
+
+It is a perfectly reasonable answer.
+
+But a great subject of inquiry has scarcely been touched.
+
+### A finer instrument
+
+You may remember that every one of the Fifty-Four has three immediate structural families of belonging. The interaxial identities allow us to retain two aspects of an accomplishment while allowing the third to vary.
+
+We discovered that all six Transformations may take a Focal and Efficacious form: the ninefold field calls this common identity Actuation.
+
+Imagine a person who has developed a remarkable proficiency in recognising the decisive point at which a change becomes directly effective.
+
+Their interests might concern the elimination of a particular ambiguity, the opening of a route, the correction of a fault, or the organisation of several resources around one enabling centre.
+
+It is conceivable that the commonality here is not a particular Transformation.
+
+It may concern a shared structural constitution running across several Transformations.
+
+Imagine now a person who is particularly sensitive to accomplishments whose adequacy depends upon maintaining a whole field of relations. The identity we call Nexus might give us something of interest to investigate in their varied undertakings. We could consider how effectively they recognise such a field, articulate it or proceed towards its achievement.
+
+These are not names for types of person.
+
+They are names of shared structural identities through which we can examine particular accomplishments.
+
+There is a very significant difference.
+
+You need not suppose that the discovery of a person's proficiency in one such identity tells you what kind of person they are. It might tell you something about the history of what they have become proficient at doing. It might furnish a question concerning the other activities in which the proficiency could potentially participate.
+
+The forty-five shared identities are especially interesting here because we need not undertake the study exclusively through the six Transformations or through fifty-four separate cell identities.
+
+We can investigate an apparent commonality at an intermediate scale.
+
+Consider someone who works with many kinds of problem but repeatedly recognises when a particular assumption has lost its authority. There is a larger field of recognitions to consider within Release. There are distinctions between a result which subsequently stands, a result which holds through another bearing, and a result which becomes operative in a changed activity.
+
+A person might have developed a wonderfully precise acquaintance with one of these possibilities over many decades of intellectual experience.
+
+We do not know that by becoming acquainted with their profession. We would have to become acquainted with their accomplishments.
+
+What a different kind of biographical inquiry might become possible.
+
+### A little study of your own
+
+Let me invite you to consider three fairly distinct activities you have enjoyed at different times in your life.
+
+Perhaps you remember an occasion when you fixed something that had puzzled you. Perhaps you recall a conversation in which you suddenly recognised what the other person was attempting to convey. Perhaps there was an occasion when you devised an arrangement of several things which worked far better than you had anticipated.
+
+The particular experiences are yours to select.
+
+Select an occasion whose enjoyment you can still recognise. Try to recover the activity rather than only the gratification of its successful outcome.
+
+What were you doing at a moment when you were particularly absorbed?
+
+What had become sufficient? What remained outstanding? How did the consequence of an earlier achievement furnish the circumstances of a later one?
+
+Go back to the other two occasions.
+
+There may be an interesting correspondence. There may be a difference which is much more consequential than you would have expected.
+
+You could bring a little notebook to this investigation. An acquaintance with the architecture might allow you to record what was occurring with a precision that goes beyond the description of the subject.
+
+You might find that the three occasions share a common kind of outstandingness, but that it became sufficient in structurally different ways.
+
+You might notice a common manner in which a result became available for further activity.
+
+You might discover that what you recall most fondly was the exchange between several people rather than the constitution of the particular result; or the feeling of having had time to concern yourself with something in which you were genuinely interested.
+
+Do not deprive these discoveries of their significance merely because they do not have a place as an individual cell.
+
+Our acquaintance with structure offers us a way to ask more discriminating questions about them.
+
+I can imagine a person keeping such a record for many years, not with the intention of discovering which kind of person they are supposed to be, but with a developing curiosity concerning the extraordinary variety of things in which they have found themselves at home.
+
+And I can imagine them discovering new possibilities of intellectual employment by virtue of the correspondences which have become available to them.
+
+### Proficiency is not preference
+
+It may be that there are things you have become wonderfully good at because the circumstances of your life have required a great deal of practice.
+
+There are quite possibly things which you enjoy enormously and in which your present proficiency is comparatively modest.
+
+Some of the things you are capable of doing scarcely interest you.
+
+Some of the things in which you are interested have scarcely become available to your activity.
+
+We should be able to accommodate all of these human circumstances in our understanding of aptitude.
+
+Aptitude, as an avenue of inquiry, need not be exhausted in the measurement of a person's present accomplishments. Enjoyment need not be taken as evidence that they possess a corresponding proficiency. Even something that seems natural may be the consequence of acquisitions that have receded from the person's attention.
+
+Think of two people whose respective lives have furnished them with very different opportunities for discovering the same kind of accomplishment.
+
+One may have had a thousand occasions to exercise a particular facility. The other may have had only three.
+
+The second person's history may tell us considerably more about the circumstances available to them than about the possibilities of their endowment.
+
+The person who has never had a garden has not failed to display the aptitudes which gardening might make available to our attention.
+
+And there is a danger in the premature satisfaction of having found an appropriate name for somebody's abilities.
+
+The name can become a circumstance governing which opportunities are subsequently offered to them.
+
+We have seen how something that is at first an intelligible accomplishment can become constitutive of a later intelligible situation. There can be consequences when the accomplishment concerns what somebody else is thought capable of doing.
+
+A determination concerning a person might be made sufficient on evidence that was really only sufficient for a much more modest determination concerning a particular performance.
+
+The difference matters.
+
+We have not inherited the architecture in order to restrict each other's development to what has already become visible.
+
+### What can become a vocation
+
+There is a rather beautiful possibility of discovering that several interests which have accompanied you independently for much of your life can enter into the constitution of one undertaking.
+
+It may never have occurred to you to regard them as belonging together.
+
+Think of somebody who has always enjoyed understanding the design of objects, listening to people's accounts of the difficulties they encounter, and finding economical ways of making things work better.
+
+They could pursue each interest independently.
+
+But something of a new wholeness might become available when they discover a form of activity in which all three interests become mutually contributive.
+
+Their acquired wealth has acquired a new organisation.
+
+The organisation itself has opened possibilities that were not available simply through the presence of the several interests.
+
+We have encountered something structurally familiar in a profoundly personal circumstance.
+
+A vocation can emerge not only through the discovery of a subject, but through the discovery of an intelligible undertaking in which things already loved become capable of working together.
+
+It need not become an occupation.
+
+Somebody might discover the undertaking late in their life. It could concern the preservation of the memories of people they have known, the education of a few children, or the patient development of a neglected garden.
+
+There may be no public occasion for naming it.
+
+The individual may nevertheless discover a wonderful coherence between what they have become capable of doing and what they wish to accomplish.
+
+No one else could have deduced the particular history of that coherence from the number of available structural forms.
+
+### An inheritance without a prescribed adventure
+
+We have returned to a distinction of considerable importance.
+
+You inherited an availability which you did not first have to acquire through a theoretical understanding of it.
+
+The wealth with which you have furnished your intelligible life has developed through experiences in which your interests, efforts, circumstances and relationships have participated.
+
+Your endowment did not prescribe that history.
+
+Nor does your present wealth prescribe the whole of what is still possible for you.
+
+Acquaintance with the forms of intelligible accomplishment may give you access to a new kind of consideration of what you have been doing, of what you might particularly enjoy doing, and of what circumstances would furnish you with opportunities to develop.
+
+It may help you recognise a possibility in an activity you had previously encountered only as somebody else's province.
+
+The discovery that you have repeatedly enjoyed a kind of intelligible accomplishment might furnish the beginning of a new inquiry; it need not furnish its conclusion.
+
+*We may possess the same fundamental architecture of intelligibility without finding our delight in the same regions of its possibilities.*
+
+There is something extraordinary about meeting another person in possession of that understanding.
+
+The unfamiliarity of their acquisitions need not conceal from you the commonality of your endowment. The commonality of your endowment need not conceal from you the originality of their acquisitions.
+
+And you can look upon their future with a degree of interest appropriate to something which neither of you has yet made intelligible.
+
+We have spoken of aptitude and delight principally in relation to the developing individual.
+
+But the very abundance of the occasions on which our capacities can become available to our attention depends on a world quite extensively furnished by others.
+
+There are circumstances in which the cultivation of a human endowment becomes extraordinarily difficult. And there are circumstances in which it can become a delight.
+
+Let us now turn from the wealth of one intelligible life to the environments in which such lives become possible.
+
 ## Conclusion — The world is still here
 
 There is something delightful about reaching the end of a book on intelligibility.
