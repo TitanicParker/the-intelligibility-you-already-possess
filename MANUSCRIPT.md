@@ -1852,6 +1852,905 @@ It is not a step towards an inventory of everything that can happen in a human l
 
 It is a step towards an acquaintance with the extraordinary economy of what makes a human life's accomplishments intelligible.
 
+## Chapter Seven — Six Fundamental Transformations
+
+The committee meets on a Thursday evening in a room at the back of the library.
+
+There is a large table, a kettle, a collection of rather different chairs, a noticeboard and a window which somebody has opened a little too far. The committee has been given the use of an old building for the purpose of establishing a local meeting place.
+
+It is not quite ready.
+
+Someone has brought a drawing of the building. A woman who used to work there recognises immediately that the drawing shows the wrong entrance. An alteration was made to the building some years ago.
+
+She points to a little rectangle on the drawing.
+
+'That's the old entrance. The entrance we use now is here.'
+
+A distinction has become available which was not available a moment earlier. The drawing remains on the table, and the people around it are now in a different position in relation to the undertaking.
+
+A man unfolds another sheet of paper. He has discovered that it is possible to reach the rear of the building from a lane behind the library. It might be possible to bring some of the larger pieces of furniture in that way.
+
+'We wouldn't have to carry everything through the narrow entrance.'
+
+A new possibility has become available to the undertaking.
+
+The committee has been wondering why the room on the upper floor is so cold. The woman explains that an old ventilation opening was left exposed when the adjoining building was demolished. She shows it on the drawing, and the others recognise how the two matters are related.
+
+The cold room can now be understood differently.
+
+One of the people has been repairing a large window in the building. The window had not been fitting properly into its frame. He has discovered the difficulty and altered the position of one of the fittings.
+
+'It closes properly now.'
+
+Somebody else has brought a little arrangement of their proposals for the furniture, the equipment, the volunteers and the opening hours. There has been considerable discussion of these matters over the last few weeks. On this occasion the proposals have been brought together in such a way that each can contribute to one workable arrangement.
+
+Now the question of when the building will open is raised.
+
+There is a short discussion.
+
+'The first Saturday in May, then.'
+
+The question is settled.
+
+There is much to be done before that Saturday comes, but the committee is no longer occupied with deciding which Saturday it will be.
+
+The kettle has boiled. Somebody gets up to make tea.
+
+### What did the evening contain?
+
+We could write quite an extensive report on the evening. We might investigate the history of the building, the relationships between the people, their particular purposes in undertaking the work, or the implications of the committee's decisions.
+
+But let us consider another possibility.
+
+What has become intelligible in the course of these six little episodes?
+
+Perhaps you would like to give each of them a name of your own.
+
+The first distinction was made on a drawing. A previously unconsidered route was brought into view. A relationship was established between the cold room and a circumstance at the side of the building. A faulty arrangement was corrected. Several proposals were organised into one workable whole. A date was settled.
+
+Notice the differences between the achievements of these episodes. The woman who distinguished the entrances did not thereby establish a date. The man who discovered a route did not thereby organise all the equipment into a functioning meeting place.
+
+Even when the same object is the subject of several contributions, their accomplishments can be quite different.
+
+The following names are available to us.
+
+- **Differentiation**
+- **Opening**
+- **Relating**
+- **Repair**
+- **Integration**
+- **Settlement**
+
+We can recognise something of the character of each without attaching any particular significance to the names themselves.
+
+They are the six Transformation Patterns of the Fifty-Four.
+
+Each concerns the kind of unresolvedness that is altered in an intelligible accomplishment. The nature of that alteration gives us a remarkably economical means of beginning to examine the extraordinary diversity of what human beings accomplish.
+
+Let us acquaint ourselves a little further with each.
+
+### Differentiation
+
+A student brings two explanations to a teacher.
+
+The student has been having difficulty understanding why they cannot be employed interchangeably. The teacher provides an example of a circumstance in which one is adequate and the other inadequate.
+
+The student is now able to recognise a difference that has been of little consequence in their previous understanding.
+
+The two explanations may have been available for some time.
+
+Both may have been the subjects of the student's attention.
+
+The difference was not available in the way in which it is now available.
+
+Differentiation is that kind of transformation. A difference that was indistinct, conflated, unavailable or unable to matter becomes sufficiently determinate.
+
+There is an interesting possibility of making an earlier distinction more intelligible without discovering an entirely new subject.
+
+Think of a person who has previously considered the words 'alone' and 'lonely' to concern much the same thing.
+
+Something can happen in the course of their life through which that rather profound distinction becomes apparent.
+
+The experience can furnish a means of considering an enormous quantity of earlier experience differently.
+
+The wealth of what we can distinguish does not reside solely in the quantity of objects we can name. It includes the richness of the differences that can become intelligible amongst things that have already occupied our attention.
+
+### Opening
+
+Somebody has been attempting to find a way of visiting a friend who lives in a town not served by a direct bus route.
+
+They discover a train service which connects with a bus that stops very near the friend's house.
+
+They have not visited their friend.
+
+But they can.
+
+The important alteration concerns the availability of the visit, rather than the identification of the train or the subsequent completion of a journey.
+
+The possibility was not simply a pleasant addition to what had already been understood. Something which had been unavailable to the undertaking has become available.
+
+We call this transformation Opening.
+
+A distinction can open a possibility, as can an invention, an explanation or the permission someone receives to do something. But it is possible to distinguish the earlier accomplishment from the opening it subsequently furnishes.
+
+A person may discover what distinguishes one variety of wood from another. Later, through that discovery, a means of manufacturing something previously very difficult to manufacture may become available.
+
+There are two intelligible accomplishments here.
+
+Sometimes years lie between them.
+
+Sometimes the distinction and the opening occur in the same conversation.
+
+### Relating
+
+It rains on an afternoon when a woman is working in a room on the top floor of a house. A small stain develops on the wall.
+
+Later she discovers that a gutter outside has been overflowing. The rain, the gutter and the stain can all occupy her attention independently.
+
+She traces the little route by which the water has reached the wall.
+
+There is now a bearing which was not previously established in her understanding of the situation.
+
+The achievement is not the mere availability of two or more things together. It is the intelligible establishment of the relationship through which they become relevant to one another in this particular respect.
+
+There are many ways in which something can bear upon another thing.
+
+A price can bear upon a decision. A reason can bear upon a conclusion. A change at one end of a little mechanism can become intelligibly related to a movement at the other.
+
+The relation can become quite extraordinary in its complexity.
+
+The fundamental character of the accomplishment is not determined by the quantity or the kind of things related.
+
+We call this transformation Relating.
+
+### Repair
+
+'I can hear you, but I can't understand what you are saying.'
+
+A person speaking over a telephone hears these words. They move away from a noisy window and discover that their voice is now quite intelligible to the person at the other end.
+
+There was a difficulty in the arrangements through which the conversation was being conducted. Some alteration has made it possible for the conversation to be conducted adequately in the relevant respect.
+
+The fault no longer governs the result.
+
+The repair of a piece of machinery can have this character. So can the repair of an understanding or the correction of a calculation.
+
+But notice something of the significance of the condition of adequacy. If the person had moved to a quieter room simply because they preferred its atmosphere, that would not of itself establish that a fault in the conversation had been corrected.
+
+Repair concerns a misfit relative to a criterion.
+
+We can discover that a criterion is inadequate, too. In Chapter Four, the people putting up the shelf discovered the inadequacy of the surface from which they were taking their bearings. Their undertaking required something more than the further adjustment of the shelf according to the old criterion.
+
+A correction can concern what we once considered correct.
+
+This richness within Repair will become particularly apparent as we examine the ways in which it can be constituted.
+
+### Integration
+
+There are five people in a kitchen, all of whom would like to be helpful.
+
+For a little while they manage remarkably well to impede one another's activity.
+
+Eventually one of them begins preparing the vegetables. Another attends to the oven. Someone makes room on the table. The other two arrange what will be required for serving the meal.
+
+Their activities acquire a place within an organisation they have established.
+
+Something is available to the group which was not available merely through the good intentions and individual capabilities of its members.
+
+Integration concerns that kind of achievement. Parts acquire determinate roles through the organisation of a whole. It may be the establishment of a whole as something recognisable, a whole whose parts sustain one another, or a whole capable of an activity that was not previously available.
+
+We can relate a number of people without organising them into such a whole. We can discover how the work of one person affects the work of another without establishing an arrangement in which their respective activities belong to a common undertaking.
+
+When such an arrangement becomes sufficient, however, the relations have a particular significance: the parts have a place in a whole.
+
+The wonderful diversity of the parts need not disappear in their participation in it.
+
+Indeed, something of the wealth of the whole may consist precisely in the possibility of their doing different things.
+
+### Settlement
+
+A person has been awaiting the answer to an application.
+
+Every few days they find themselves wondering what will happen. Several possibilities remain open. Other matters in their life are affected by the outstanding character of the question.
+
+Eventually the answer arrives.
+
+Perhaps the application was successful. Perhaps it was not.
+
+In either case there is a particular kind of change in what is outstanding in the person's life. Something that required a determination has received one.
+
+Settlement concerns the discharge of a demand for further uptake, choice, adjudication, explanation or continuation.
+
+We have encountered something of this phenomenon in the little arrivals of the previous chapter.
+
+A decision can be genuinely settled without our subsequently doing what we have decided to do.
+
+A journey can be completed even while another journey is being contemplated.
+
+A question can cease to be outstanding without our having exhausted the possibilities of its subject.
+
+The manner in which a demand no longer remains live can be of extraordinary importance to a person's freedom to give their attention to something else.
+
+### The same little workshop
+
+Let us try a somewhat different approach.
+
+The shelf in Chapter Four was not level. Two people were attempting to make it level.
+
+'That's the end that's too high.'
+
+'We can reach the fitting from underneath.'
+
+'This bracket determines the height of that end.'
+
+'The bracket is now in the correct position.'
+
+'The two brackets and the shelf now form one secure arrangement.'
+
+'That's the last one finished.'
+
+The subject of these expressions need not have changed very much. Their character as intelligible accomplishments has.
+
+We can also imagine three people issuing the same expression about the shelf.
+
+'It is level now.'
+
+In one encounter a lecturer points out which of several demonstration shelves is level. In another, a person reports the correction of the faulty position of a shelf on which they have been working. In a third, a pair of organisers had been waiting for confirmation that their work on the final shelf was finished; the utterance announces the arrival for which they were waiting.
+
+The same language can contribute to different governing achievements. The difference is not furnished by the expression alone.
+
+Sometimes an expression is offered without its earlier circumstances, and more than one reading of its accomplishment is possible.
+
+This is not a reason to assign it several identities indiscriminately.
+
+It is a reason to become interested in the achievement before assigning it an identity.
+
+### The centre
+
+In the workshop there is a sentence we can examine rather closely.
+
+'The shelf holds weight because its parts brace one another.'
+
+What would have to be lost for the accomplishment of the sentence not to have taken place?
+
+Let us change a little of the wording.
+
+'The shelf holds weight, and its parts brace one another.'
+
+Much of what we originally encountered remains. The shelf holds weight. Its parts brace one another.
+
+But there is something that the second sentence has not made explicitly available.
+
+The weight-bearing capacity was intelligibly established as dependent upon the bracing of the parts. In the first expression the bearing of one circumstance upon the other furnished the explanation. The second no longer asserts that explanatory relation.
+
+Notice that the central accomplishment was not simply the identification of the shelf, or the information that it can hold weight, or the fact that its parts brace each other.
+
+What we have discerned is the governing determination through which those matters became one intelligible achievement.
+
+We call it the **Operative Centre**.
+
+It is not necessarily a particular word. It may be made available through the whole arrangement of an expression. And a subsequent alteration in a word can disclose it by showing us what the altered expression no longer accomplishes.
+
+The ability to recognise an Operative Centre does not begin with our learning its name.
+
+You can recognise that an explanation has disappeared without first being educated in the general forms of intelligible completion. The name gives us a means of making that extraordinary ordinary discernment the subject of a more sustained inquiry.
+
+Try the little exercise on something you heard today.
+
+What was achieved through the expression?
+
+What would have had to remain outstanding for that achievement not to have occurred?
+
+If you can alter the expression while preserving much of its subject and meaning, yet remove what made its particular achievement sufficient, something of the Operative Centre may become especially clear.
+
+There is no need to have a number for it just yet.
+
+We have six fundamental transformations available to our examination. But if we were to try to proceed with these six alone, we would rather quickly encounter difficulties.
+
+Recall the several clocks in Chapter Six.
+
+One correction became sufficient when a particular time was accurately displayed. Another would have to hold across several clocks. A third would have to free the clocks from the governance of an inadequate reference.
+
+The transformation was Repair in all three undertakings.
+
+What constitutes the completion of the transformation is extraordinarily interesting in its own right.
+
+We have reached the next dimension of our architecture.
+
+## Chapter Eight — The Architecture of Completion
+
+On a table in a workshop there is an old weighing scale.
+
+At first sight there may not be very much to distinguish it from another scale on another table. Quite a number of people could look at the same instrument and find something different to interest them.
+
+Today the person working with it is interested in making it right.
+
+The pointer is standing slightly to one side of zero when nothing is being weighed. A small adjustment is made.
+
+The pointer now stands at zero.
+
+For the purposes of that adjustment there is something that has become quite sufficient. The person could point to a particular position of the pointer and say that it is right.
+
+But suppose the scale had been giving inaccurate readings at various weights. A correction at zero would not necessarily be a sufficient correction of the difficulty. The person would need to establish that the corrected scale reads adequately at the different points in its range relevant to its intended use.
+
+The zero could be right and the undertaking remain outstanding.
+
+Suppose finally that a workshop has been accepting readings within a particular margin of error. The margin was originally established for a different use of the instrument. As its use has changed, results previously accepted as adequate have repeatedly proved inadequate for the work. The allowable error itself is investigated and a better limit established in place of it.
+
+The scale and the workshop need not be altogether unfamiliar to us at this point.
+
+There is a kind of transformation common to these several scenes. A fault or inadequacy is at issue; the endeavour is to establish something that is right relative to the operative requirements.
+
+But what constitutes the arrival of that rightness?
+
+The first concerns the decisive position of the pointer.
+
+The second concerns correctness across the relevant range.
+
+The third concerns a corrected standard which has freed the undertaking from the governance of its former inadequate limit.
+
+These are not merely three different amounts of repair.
+
+We have become acquainted with three different ways in which something can be enough.
+
+### Three shapes of completion
+
+The names given to these ways of sufficiency are **Focal**, **Distributed** and **Release**.
+
+We call this dimension Completion Topology.
+
+The word topology might suggest that we are going to investigate the shapes of the various physical objects considered in this book. Our interest is quite different. We are concerned with the shape of the intelligible completion of an undertaking.
+
+What makes the particular transformation complete?
+
+We have just seen that a correction can be sufficient at one locus, that it can require a plurality of positions for its sufficiency, and that it can be sufficient through the loss of the authority of a former faulty limit.
+
+Consider the following little situations independently of the scale.
+
+A person who has been trying to find a particular word discovers it.
+
+A person who has been trying to find a means of accommodating the requirements of several different people establishes an arrangement in which all the relevant requirements are met.
+
+A person who has been trying to find a way of doing something discovers that a restriction which had prevented them doing it need no longer govern their endeavour.
+
+There is no need to identify the precise transformation of each of these encounters before attending to something of the difference between their conditions of sufficiency.
+
+However, if we wish ultimately to identify the form of a particular accomplished intelligibility, both questions must concern that same accomplishment.
+
+The discovery of the word and the correction of a particular position of the pointer could take place at quite different scales of human involvement. The word might be the decisive missing contribution to an extraordinarily extensive philosophical inquiry. The adjustment might belong to the simplest of domestic tasks.
+
+The quantity of intellectual activity does not distinguish the completion concentrated at a decisive locus from one that is sufficient only across a field.
+
+Let us extend our acquaintance with each of these three possibilities.
+
+### Focal
+
+A group of people has arranged to meet in a city square. There has been considerable confusion as to where they should wait for one another. Eventually one person sends everybody a little photograph, designating a particular clock on the side of a building.
+
+Something of the difficulty has become resolved around a single privileged locus.
+
+This matters even if the group contains a very large number of people. The number of recipients does not make the governing accomplishment distributed. Their shared point of reference is what makes the particular arrangement sufficient.
+
+A doctor may distinguish one decisive feature of an enormously complicated record. A reader may find the particular sentence which answers a question about a long book. A musician may discover that a particular note needs to be changed.
+
+Focal completion can concern a great field of material.
+
+What matters is not that the material is small or that the process of discovery was brief. What matters is that the sufficiency of the transformation is constituted around a particular locus.
+
+This is why we should not simply look for the word 'one' in an expression.
+
+The unity of a thing and the focal constitution of an intelligible achievement are different considerations.
+
+### Distributed
+
+Imagine you are arranging the seating for a wedding.
+
+You have discovered a very congenial place for one of the guests. You have discovered another place which would be quite appropriate for another.
+
+But there are other guests, and there are relationships between their requirements. Altering the arrangements at one table may affect what makes the arrangements at another table adequate.
+
+Your undertaking becomes sufficient through the field of placements. The adequacy of the places needs to hold across the people whose arrangements are constitutive of its accomplishment.
+
+It cannot be replaced by the recognition that one person has been given a particularly agreeable place.
+
+The same shape of sufficiency can be found through the consideration of quite different materials.
+
+A bridge can be examined for its adequacy at all the positions necessary to its load-bearing function. A rule can be examined for its applicability across a series of cases. An understanding of a development can require the recognition of several interdependent circumstances.
+
+Distributed does not merely mean there are many things in a sentence or scene.
+
+A person can speak of a million stars while distinguishing one star from the rest.
+
+A person can speak of two things whose mutual bearing is constitutive of an accomplishment in which neither thing alone suffices.
+
+The shape of the achievement, rather than the number of things encountered, concerns us.
+
+### Release
+
+There is perhaps something particularly interesting about the third possibility.
+
+A person has been unable to attend a course because of a condition which excludes people of their age.
+
+They discover that the condition has been withdrawn. They are now eligible to attend.
+
+They have not grown younger.
+
+The person who established the earlier condition may even continue to hold the same view about the matter.
+
+But the condition no longer determines the possibilities available to this person's undertaking.
+
+Release concerns such a loss of governing force. The particular transformation becomes sufficient through the fact that the former constraint no longer determines the situation in the relevant respect.
+
+We need to distinguish this from the disappearance of a thing.
+
+If a person takes a book away from a table, the book was present and is now absent. We have not yet been told that the book had been governing the intelligibility of the situation in a way that was constitutively altered by its removal.
+
+Indeed, Release may be accomplished while the thing that formerly governed the situation remains exactly where it was.
+
+The two rows of marks in Chapter Five did not have to change. What ceased to govern the recognition was the requirement of a particular orientation and a particular material likeness. A correspondence became intelligible in the very fact that the former frame had lost its determining force.
+
+Similarly, the earlier standard in the workshop may remain written in a book somewhere. The corrected standard can nevertheless stand without being governed by it.
+
+There is something of the character of freedom in this possibility of sufficiency.
+
+A former circumstance need not disappear from the history of an undertaking in order to cease determining its future.
+
+### A different question
+
+At the end of Chapter Six we asked not only what had changed and what made the change complete, but how the achievement remained achieved.
+
+Let us return to a workshop.
+
+There are some pieces of timber, a number of tools and some people who are capable of doing very interesting things with them.
+
+A particular fault is being corrected on three occasions. We shall consider each occasion independently rather than imagine that they constitute successive stages of one repair.
+
+First, the workshop's scale reads incorrectly when empty, and a particular adjustment establishes the correct zero. The corrected indication stands.
+
+Secondly, an old balance is giving an improper reading because its two arms no longer have the required proportion. The position of its pivot is adjusted, restoring the proportion through which the balance is right. It is not the position taken by itself but the proportional bearing at that locus which constitutes the correction.
+
+Thirdly, a particular mounting has been bearing a load for which it is inadequate. The workshop's carpenter alters the mounting so that the load is transferred to a suitable support. The effective shift in where the burden is borne constitutes the repair.
+
+We have been fairly consistent in the kind of unresolvedness and the decisive character of the completion of these little undertakings.
+
+There is still an interesting difference between the ways in which the achievements hold.
+
+On the first occasion, the corrected determination stands. On the second, the correction is constituted through a bearing that makes the organisation right. On the third, there is an accomplished efficacy in the changed operation.
+
+The names we have for these three ways of remaining achieved are **Standing**, **Bearing** and **Efficacy**.
+
+This dimension is called Persistence Mode.
+
+You may recognise these three ways of achievement in a great variety of undertakings. It will take a little more attention to discover what they do not mean.
+
+### Standing
+
+A long argument ends with a determination of which of two measurements is correct.
+
+There may be a considerable quantity of complex mathematical work in the argument. There may be other relationships in the matters considered. But what is of interest for the particular achievement is the corrected determination which now stands.
+
+The mode of the achievement is not the amount of time for which we will remember the determination.
+
+The determination might never again be the subject of the participants' conversation. It could have an extraordinary history of subsequent use. In either case it stands as the achieved result.
+
+Imagine somebody discovering which of several envelopes was intended for them.
+
+Upon recognising the decisive mark, the distinction stands.
+
+That is different from the question of what the person eventually does with the envelope.
+
+### Bearing
+
+Two participants in a little undertaking have come to recognise that a particular measurement is inadequate because it is not in the required proportion to another measurement. They correct that proportion.
+
+Suppose the first measurement were to remain unchanged while the second became different. Their achievement would not necessarily hold.
+
+It is through the relation that the corrected determination obtains.
+
+Bearing concerns the constitution of the achievement through such a condition, relation, contrast or mutual determination. The difference is not that we can additionally find a relation somewhere in the circumstances of an otherwise complete achievement. It is that the achieved intelligibility remains what it is through its bearing.
+
+How interesting this can become in our acquaintance with the intelligibility of an explanation.
+
+There may be two circumstances about which a person has adequate knowledge, and an explanation can make the bearing of one upon the other available. Their being two known circumstances is not enough to preserve the explanation if the relevant bearing is lost.
+
+We need not lose either circumstance for the explanation to cease to stand in that explanatory relation.
+
+### Efficacy
+
+A group of people discovers a way of arranging the activities required to move a heavy object.
+
+One particular arrangement makes it possible for the group to move the object in a way that none of them could manage independently. They have not yet decided precisely when to move it. But the joint capacity has been established.
+
+There is already an accomplished efficacy.
+
+It is not the promise of a future accomplishment whose conditions have yet to be established.
+
+Nor is it simply the eventual usefulness of something established on another basis.
+
+A great many intelligible achievements can subsequently have useful consequences. That fact does not make their identities Efficacy.
+
+In the little encounter with the carpenter, the effective transfer of the load was the very character of the correction. If the load continued to be borne by the unsuitable mounting, the correction would not have been accomplished in this respect.
+
+The efficacy is constitutive.
+
+There is a very significant difference between something achieved as an operative capacity and the employment of that capacity on a subsequent occasion. The piano is repaired, and somebody may play it later. The exercise of an availability can become yet another intelligible undertaking.
+
+The distinction can furnish an extraordinarily fruitful inquiry into education, where the establishment of a proficiency and the adventures its exercise makes possible both deserve our attention.
+
+### Three questions about one thing
+
+We have been introducing the dimensions in a succession.
+
+The dimensions themselves are not successive operations.
+
+Here is a little statement about the balance from the workshop.
+
+'The balance is right now: its arms are in the required proportion.'
+
+The Operative Centre of this account, understood as a report of the particular correction, is the corrected proportional bearing.
+
+We cannot meaningfully first accomplish a generic Repair, then make it Focal by adding a point, and finally make it Bearing by adding a relationship.
+
+If the balance is not right in the required proportion at its decisive locus, this particular repair has not occurred.
+
+The central relationship is not an incidental embellishment of an otherwise finished correction.
+
+The accomplishment is already one.
+
+The three questions are ways of discerning its constitution.
+
+The kind of unresolvedness is a misfit. What makes that misfit no longer govern the result is concentrated at the decisive locus of the balance. And the accomplished rightness obtains through the proportion which is decisive at that locus.
+
+Try removing any one of these conditions and preserving the same achievement.
+
+Perhaps the resulting description would be quite intelligible.
+
+It would not have established the same thing.
+
+We have already exercised much of the discernment these questions invite in the foregoing chapters. We have now brought that discernment into a rather economical vocabulary.
+
+There are six values in the Transformation Pattern dimension.
+
+There are three in Completion Topology.
+
+There are three in Persistence Mode.
+
+Each intelligible form is the simultaneous determination of one value in each dimension through the others. In the formal inquiry this is called Dimensional Conjunction.
+
+It is not a fourth dimension. It is the unity of the three.
+
+### What these distinctions afford
+
+Suppose we knew only the names of the six transformations.
+
+We might consider two corrections to be different merely in subject matter although their forms of sufficiency differ. We might group together corrections whose achieved character is entirely different because both concern timepieces.
+
+Suppose instead that we had established a vocabulary containing a very large number of particular achievements without discovering these dimensions.
+
+We might be obliged to acquire a new and apparently unrelated expression for every different structural accomplishment.
+
+We would find it difficult to discover what relations between the forms themselves are available to us.
+
+What becomes possible through the three dimensions is an opportunity to examine the particular constitution of any one form while remaining in acquaintance with the dimensions it shares with other forms.
+
+The correction at zero and the correction of the proportional bearing are not unrelated simply because they are distinguishable.
+
+Nor are they interchangeable simply because we can recognise their affinity.
+
+There is a rather beautiful order becoming available.
+
+The dimensions afford us a finite field of structural possibilities without requiring us to furnish those possibilities with meanings in advance.
+
+In the next chapter we will look at that field together.
+
+## Chapter Nine — The Fifty-Four
+
+We have arrived somewhere rather interesting.
+
+If you were to examine what you have made intelligible in the course of a single afternoon, the variety might be very considerable. Some of it might call for a substantial description. Some of it could concern difficulties with which humanity has been occupied for centuries.
+
+And yet we have been acquiring a small vocabulary through which we can begin to examine the constitution of the accomplishments involved.
+
+There is quite a lovely disproportion between the two wealths.
+
+The number of possible subjects of an intelligible undertaking seems to be of no consequence to the number of the fundamental distinctions we have been making concerning its completion.
+
+A person who has made a correction in a mathematical argument and a person who has made a correction in the working of a clock need not have very much in common as a consequence of their particular knowledge.
+
+What they have accomplished may nevertheless bring the same structural identity into view.
+
+And another person, who is engaged in something quite unlike either of those endeavours, may furnish the circumstances of a more precise acquaintance with that identity.
+
+There is a way in which the wealth of one field of human activity can become available to the investigation of what we do in another field, without requiring us to be educated in the whole of either.
+
+Something of what we share is becoming extraordinarily interesting to us.
+
+### The number
+
+Six transformations.
+
+Three ways in which each can be complete.
+
+Three ways in which its completion can hold as achieved.
+
+**6 × 3 × 3 = 54**
+
+Take a moment with that little expression.
+
+We have not assembled fifty-four independent principles. We have distinguished three dimensions and their values, through whose conjunction the identities of fifty-four forms become available for examination.
+
+The calculation is an exact account of the number of possible conjunctions of those specified values. The further claim of the inquiry is that these are the fundamental forms of completed intelligibility. That claim concerns the accomplishments we can actually discern, rather than a property of multiplication. It invites us to examine whether an accomplishment escapes the architecture, and whether two seemingly interchangeable forms can be distinguished.
+
+There is a great deal of pleasure to be had in exploring a field in which the structural possibilities are determinate and the meanings are not prescribed.
+
+Let us look at the whole field.
+
+### The field
+
+The following six arrangements are six views of one architecture. In each, a Transformation Pattern is held constant. The rows vary Completion Topology, and the columns vary Persistence Mode.
+
+Each numbered place is called a cell.
+
+The labels can assist our recognition. They need not be committed to memory. Look at the relations between the places before attempting to become acquainted with all their names.
+
+#### Differentiation
+
+| Completion | Standing | Bearing | Efficacy |
+| --- | --- | --- | --- |
+| Focal | 01 — Focal mark | 02 — Binary bearing | 03 — Boundary act |
+| Distributed | 04 — Scope standing | 05 — Context-bound mark | 06 — Field separation |
+| Release | 07 — Opposed standing | 08 — Graded contrast | 09 — Exclusive cut |
+
+#### Opening
+
+| Completion | Standing | Bearing | Efficacy |
+| --- | --- | --- | --- |
+| Focal | 10 — Source field | 11 — Source-carried divergence | 12 — Branching output |
+| Distributed | 13 — Alternate passage | 14 — Span-carried reach | 15 — Field distribution |
+| Release | 16 — Released option | 17 — Continual passage | 18 — Edge opening |
+
+#### Relating
+
+| Completion | Standing | Bearing | Efficacy |
+| --- | --- | --- | --- |
+| Focal | 19 — Direct bearing | 20 — Pivoted balance | 21 — Responsive return |
+| Distributed | 22 — Sequential link | 23 — Reciprocal shift | 24 — Relational cycle |
+| Release | 25 — Pattern alignment | 26 — Role correspondence | 27 — Emergent coordination |
+
+#### Repair
+
+| Completion | Standing | Bearing | Efficacy |
+| --- | --- | --- | --- |
+| Focal | 28 — Focal adjustment | 29 — Proportional correction | 30 — Load transfer |
+| Distributed | 31 — Cross-position validation | 32 — Joint-bound repair | 33 — In-course correction |
+| Release | 34 — Limit reset | 35 — Condition reversal | 36 — Disorder released |
+
+#### Integration
+
+| Completion | Standing | Bearing | Efficacy |
+| --- | --- | --- | --- |
+| Focal | 37 — Focal whole | 38 — Frame-held whole | 39 — Joint capacity |
+| Distributed | 40 — Role array | 41 — Mutual-support structure | 42 — Role activation |
+| Release | 43 — Self-maintaining equilibrium | 44 — Sustained equilibrium | 45 — Convergent whole |
+
+#### Settlement
+
+| Completion | Standing | Bearing | Efficacy |
+| --- | --- | --- | --- |
+| Focal | 46 — Settled alternative | 47 — Unified settlement | 48 — Path completion |
+| Distributed | 49 — Recurrence settlement | 50 — Condition-bound settlement | 51 — Case settlement |
+| Release | 52 — Transformation release | 53 — Retrospective settlement | 54 — Continuation discharge |
+
+You have all fifty-four before you.
+
+The tables display an order that is easier to write down than it is to encounter in the extraordinary abundance of a human life.
+
+Our earlier acquaintance with the architecture was quite different. We encountered the effects of its exercise while considering a window, speaking inwardly, looking at some marks, and reading about people who had come to understand something.
+
+Here, in looking at the field, we can make the constitution itself the subject of our attention.
+
+And then we can return to our familiar world.
+
+### A name that is worth very little by itself
+
+Let us select one of the places.
+
+Cell 28.
+
+Its name is Focal adjustment.
+
+Imagine a person who is learning these names as rapidly as possible. They have soon acquired the ability to say that Cell 28 is Focal adjustment.
+
+There is something they have accomplished in their reading.
+
+But it is possible for them to be quite deficient in their ability to recognise Focal adjustment when they encounter it in the conduct of their life.
+
+The name is not the identity.
+
+The name gives us a convenient means of returning to the identity through whatever acquaintance with it we have acquired.
+
+Let us return to the little correction in the workshop. The pointer of the scale has been showing the wrong zero. The decisive adjustment has been made, and the correct indication now stands.
+
+*Set right.*
+
+That is the companion utterance of Cell 28.
+
+But there are a great many circumstances in which somebody might say 'set right' which are rather different from the one we have been considering.
+
+If a person has spent an afternoon correcting the readings of the scale across its entire relevant range and can now affirm the corrected determination across that range, we would be interested in Cell 31.
+
+If the problem had lain with the very limit through which readings were accepted, and a better standard now stood independently of that former limit, our attention would turn to Cell 34.
+
+We have changed the shape of the completion while retaining the kind of transformation and the manner of its achieved standing.
+
+To someone who is already acquainted with the forms, the companion utterances may occasion a remarkably immediate recognition. They are rather like the little piece of a tune which can make an entire melody available to our attention.
+
+It is not the tune which exists in miniature within those few notes. It is the recognition which the notes can furnish.
+
+The companion utterance is born of an acquaintance with the identity. The identity can be encountered through an expression that does not resemble the companion utterance at all.
+
+### An exercise in proximity
+
+You might find it interesting to spend a little time with these three positions.
+
+| Cell | Companion utterance |
+| --- | --- |
+| 28 — Focal adjustment | *Set right.* |
+| 29 — Proportional correction | *Rightly balanced.* |
+| 30 — Load transfer | *The burden shifts.* |
+
+What would we lose by treating all three as simply instances of something being put right?
+
+Bring back to mind the little arrangements of the workshop.
+
+There was a corrected position which stood as the achieved determination. There was a corrected organisation which obtained through its decisive proportion. There was an effective correction whose achievement lay in the transfer of a burden from an inadequate support.
+
+Their closeness is not an inconvenience for our examination.
+
+It is a resource.
+
+We can hold our interest in the particular kind of correction quite steadily while examining the character of the three ways in which its accomplishment holds.
+
+There are other kinds of proximity at Cell 28. We can retain its Standing and its Focal constitution while permitting its Transformation Pattern to vary.
+
+We would encounter six positions rather than three.
+
+We could begin with a decisive distinction that stands. We could consider an opening which stands recognisably available from a decisive source. We could consider an established relation at a focal locus. Then our corrected determination. Then the establishment of a whole through its constitutive locus. Then the settlement of a choice.
+
+There is something that each accomplishment shares with the others.
+
+Yet we cannot make a correction into a settlement while keeping the very same accomplishment.
+
+We are now in a position to become acquainted with a particularly beautiful feature of the architecture.
+
+### The nine interaxial identities
+
+Look at this more compact arrangement.
+
+| Completion | Standing | Bearing | Efficacy |
+| --- | --- | --- | --- |
+| Focal | Anchor | Pivot | Actuation |
+| Distributed | Configuration | Nexus | Deployment |
+| Release | Independence | Regrounding | Displacement |
+
+There is no Transformation Pattern specified in this table.
+
+It concerns something structurally significant which can be shared by six distinct completed forms.
+
+Look at Anchor, for example.
+
+The six positions to which it belongs are 01, 10, 19, 28, 37 and 46. There is a characteristic of each that we can recognise across all six without disposing of the differences between them.
+
+Each achievement is focal in its sufficiency and standing in the manner in which it remains achieved.
+
+If we were interested in what it means for an intelligible determination to gather around a decisive locus and stand in this way, the architecture furnishes us with six distinct forms through which we can pursue the inquiry.
+
+We could become particularly interested in the difference between selecting a decisive distinction and settling a choice. There is a recognisable structural affinity between the accomplishments which permits their difference to become even more interesting to us.
+
+The shared identity is Anchor.
+
+It is not a fifty-fifth cell.
+
+Now consider Independence.
+
+We have already encountered several different accomplishments in which an earlier condition ceased to govern the result. A new correspondence could stand. A newly available option could stand. A corrected standard could stand.
+
+We could examine Cell 25, Cell 16 and Cell 34 in relation to this one structural affinity while preserving their very considerable differences.
+
+Independence is not a generic word for everything that becomes free in the course of human life. It identifies Release × Standing. It is therefore an interaxial identity that also belongs to three other cells, 07, 43 and 52.
+
+The nine names in the table give us an economy of recognition.
+
+They enable us to investigate what certain accomplishments share without deciding in advance what particular transformation they constitute.
+
+In the course of a conversation we may even become interested in this common structural characteristic before the precise identity of a particular completion is apparent.
+
+This was amongst the possibilities brought into view through our investigation of voice.
+
+### Forty-five shared identities
+
+We have just held two dimensions constant and allowed the third to vary.
+
+We can do so in two further ways.
+
+For instance, hold Repair and Standing constant. The three topologies remain open. Cells 28, 31 and 34 share the identity called Recalibration.
+
+Or hold Repair and Focal constant. The modes of persistence remain open. Cells 28, 29 and 30 share the identity called Redress.
+
+Cell 28 belongs to Anchor, Recalibration and Redress.
+
+None of these identities, taken by itself, is the full identity of Cell 28. Nor would it be appropriate to conceive of the cell as the product of three independent partial achievements.
+
+They are different ways of examining something of what the one cell shares with its neighbours.
+
+The nine identities we first encountered hold Topology and Persistence constant, each across six transformations.
+
+There are eighteen identities that hold Transformation and Persistence constant, each across three topologies.
+
+There are eighteen identities that hold Transformation and Topology constant, each across three persistence modes.
+
+Together they furnish forty-five shared interaxial identities.
+
+Their names and the cells that participate in each are available in Appendix I.
+
+I do not propose that we acquire them all before continuing.
+
+There is an interesting possibility of allowing the inquiry we are engaged in to determine which of these affinities becomes most interesting to us.
+
+Perhaps you are interested in the relation between freedom and intellectual growth. You might find Independence, Regrounding and Displacement particularly rewarding because each concerns the Release topology without conflating the different manners in which an achievement holds.
+
+Perhaps you have become interested in integration and would like to distinguish the recognisable existence of a whole, its constitutive cohesion and its capacity for activity. The interaxial relationships can provide a direction for the inquiry.
+
+There is a further economy here.
+
+Every cell has nine immediate neighbours, each differing from it in precisely one dimension: five through variation in Transformation, two through variation in Topology, and two through variation in Persistence.
+
+One can become increasingly acquainted with the identity of a particular form through finding out what it shares with its neighbours and what it cannot share without ceasing to be the form it is.
+
+We have not merely reduced the number of names we have to remember.
+
+We have acquired a means of investigating relations between intelligible identities.
+
+### Back to the world
+
+It may be an excellent time to leave the tables for a few minutes.
+
+Look around you.
+
+Perhaps a door is open. Perhaps a glass is sitting on a table. Perhaps someone is speaking nearby.
+
+Choose something that has come to your attention, and let it become the occasion of a little intelligible undertaking.
+
+You need not be concerned with assigning an address to the thing itself.
+
+If you discover a distinction, or find something which has made a particular relationship intelligible, or recognise that there is no further need for an undertaking which earlier occupied your attention, you will have something of quite a different nature to investigate.
+
+*The object of our attention and the intelligible accomplishment of attending to it are distinguishable.*
+
+You can be very interested in both.
+
+When you have become acquainted with the character of that accomplishment, you might find it interesting to return to the tables.
+
+Perhaps there are two identities between which your discernment is not yet sufficiently precise.
+
+That is a very congenial beginning to an investigation.
+
+You can consider what would have to be different for the accomplishment to possess the other identity. You can produce other expressions, or find other circumstances, through which the difference becomes more intelligible. You can make your earlier inadequacy the means of a further acquisition.
+
+The architecture is not asking you to abandon your acquaintance with the world in order to become acquainted with it.
+
+It offers a way of attending to the extraordinary quantity of intelligible accomplishment through which your world is already rich.
+
+So far we have acquainted ourselves with the dimensions, the numbered places and something of their relations.
+
+But an address is not an acquaintance.
+
+We now have fifty-four particularly interesting identities available for recognition. We can discover something of the richness of each through the many quite different meanings that can realise it.
+
+We are going to begin doing that in the pleasure of our ordinary reading.
+
+We need not wait for a separate subject.
+
 ## Conclusion — The world is still here
 
 There is something delightful about reaching the end of a book on intelligibility.
