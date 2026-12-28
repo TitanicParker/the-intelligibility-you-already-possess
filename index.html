@@ -107,6 +107,21 @@
       html { scroll-padding-top:8.5rem; }
     }
     @media print { .quote-dialog,#stencil-frame,.quote-help { display:none!important; } }
+    .reflection-heading { margin-top:3rem; padding-top:1.55rem; border-top:1px solid var(--line); }
+    .reflection-panel { margin:1.5rem 0 2.5rem; border-left:2px solid var(--accent); padding:.15rem 0 .15rem 1.15rem; }
+    .reflection-panel .reflection-question { font-style:italic; color:var(--ink); margin:.35rem 0 .8rem; }
+    .reflection-label { font:600 12px/1.5 var(--sans); color:var(--muted); margin:0 0 .35rem; }
+    .reflection-links { display:flex; flex-wrap:wrap; gap:.3rem .9rem; font:13px/1.55 var(--sans); margin:.45rem 0 .75rem; }
+    .reflection-panel details, .chapter-reflections { font:14px/1.5 var(--sans); color:var(--muted); }
+    .reflection-panel summary, .chapter-reflections summary { cursor:pointer; color:var(--accent); }
+    .reflection-panel textarea { display:block; width:100%; min-height:8rem; resize:vertical; margin:.65rem 0 .35rem; padding:.75rem; font:17px/1.6 var(--serif); color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:4px; }
+    .reflection-save { font:12px/1.5 var(--sans); color:var(--muted); min-height:1.1rem; }
+    .reflection-tools { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem 1rem; margin:1rem 0 2rem; }
+    .reflection-tools button { font:600 13px/1.4 var(--sans); color:var(--accent); border:1px solid var(--line); border-radius:4px; background:var(--panel); padding:.55rem .8rem; cursor:pointer; }
+    .reflection-tools .reflection-save { flex:1; min-width:12rem; }
+    .chapter-reflections { border-top:1px solid var(--line); margin:2rem 0 .5rem; padding:.8rem 0; }
+    .chapter-reflections .reflection-links { margin:.6rem 0 0; }
+    @media print { .reflection-tools,.chapter-reflections,.reflection-panel details { display:none!important; } }
 
     /* Chapter navigation stays within reach during long-form reading. */
     :root { --reader-offset: 9rem; }
@@ -131,6 +146,7 @@
       <nav class="tabs" aria-label="Reading sections">
         <button type="button" data-view="manuscript" aria-current="page">Manuscript</button>
         <button type="button" data-view="appendices">Appendices</button>
+        <button type="button" data-view="reflections">Reflections</button>
       </nav>
       <button id="quote-toggle" class="quote-button" type="button" aria-pressed="false" title="Select a sentence or highlight a passage to make a shareable image">Quote image</button>
     </div>
@@ -151,7 +167,7 @@
     <main id="reader" tabindex="-1">
       <div class="status" id="status" role="status">Opening the manuscript…</div>
       <article id="text" class="manuscript" aria-label="Manuscript"></article>
-      <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> or the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a>.</p></noscript>
+      <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a> or the <a href="Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md">twenty-eight imagined readings</a>.</p></noscript>
     </main>
   </div>
   <dialog class="quote-dialog" id="quote-dialog" aria-labelledby="quote-title">
@@ -163,7 +179,648 @@
   <iframe id="stencil-frame" src="theorem-zero-stencil.html" title="Theorem Zero quote background" aria-hidden="true" tabindex="-1"></iframe>
   <script>
     "use strict";
-    const files = { manuscript: "MANUSCRIPT.md", appendices: "THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md" };
+    const files = { manuscript: "MANUSCRIPT.md", appendices: "THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md", reflections: "Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md" };
+    const viewInfo = {
+      manuscript:{name:"Manuscript",unit:"chapter",start:"Start of book",opening:"Opening the manuscript…"},
+      appendices:{name:"Appendices",unit:"appendix",start:"Start of appendices",opening:"Opening the appendices…"},
+      reflections:{name:"Reflections",unit:"reading",start:"Twenty-eight possible readings",opening:"Opening the reflections…"}
+    };
+    const reflectionGuide = [
+  {
+    "title": "1. An encounter with oneself",
+    "id": "1-an-encounter-with-oneself",
+    "chapters": [
+      {
+        "title": "Introduction — We have already begun",
+        "id": "introduction-we-have-already-begun"
+      },
+      {
+        "title": "Chapter Four — What You Already Know How to Do",
+        "id": "chapter-four-what-you-already-know-how-to-do"
+      },
+      {
+        "title": "Chapter Eighteen — Becoming Intelligible to Yourself",
+        "id": "chapter-eighteen-becoming-intelligible-to-yourself"
+      }
+    ],
+    "prompt": "Recall a moment today when you understood something effortlessly. What did you accomplish in the moment of understanding it?"
+  },
+  {
+    "title": "2. An intellectual autobiography",
+    "id": "2-an-intellectual-autobiography",
+    "chapters": [
+      {
+        "title": "Chapter Three — The World You Inherited",
+        "id": "chapter-three-the-world-you-inherited"
+      },
+      {
+        "title": "Chapter Fifteen — What You Are and What You Acquire",
+        "id": "chapter-fifteen-what-you-are-and-what-you-acquire"
+      },
+      {
+        "title": "Chapter Eighteen — Becoming Intelligible to Yourself",
+        "id": "chapter-eighteen-becoming-intelligible-to-yourself"
+      }
+    ],
+    "prompt": "Choose three moments in your life when understanding something mattered deeply to you. What, if anything, connects them beyond their subject matter?"
+  },
+  {
+    "title": "3. An education in attention",
+    "id": "3-an-education-in-attention",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Four — What You Already Know How to Do",
+        "id": "chapter-four-what-you-already-know-how-to-do"
+      },
+      {
+        "title": "Chapter Six — The Nature of Enough",
+        "id": "chapter-six-the-nature-of-enough"
+      },
+      {
+        "title": "Chapter Seventeen — The Gift and Its Exercise",
+        "id": "chapter-seventeen-the-gift-and-its-exercise"
+      }
+    ],
+    "prompt": "Pause over one passage, then look away from the words. What remains available to your attention, and what no longer needs it?"
+  },
+  {
+    "title": "4. A rediscovery of aptitude",
+    "id": "4-a-rediscovery-of-aptitude",
+    "chapters": [
+      {
+        "title": "Chapter Nine — The Fifty-Four",
+        "id": "chapter-nine-the-fifty-four"
+      },
+      {
+        "title": "Chapter Fourteen — The Freedom to Create",
+        "id": "chapter-fourteen-the-freedom-to-create"
+      },
+      {
+        "title": "Chapter Fifteen — What You Are and What You Acquire",
+        "id": "chapter-fifteen-what-you-are-and-what-you-acquire"
+      }
+    ],
+    "prompt": "Think of two quite unrelated activities in which you feel at home. What do you actually enjoy accomplishing in each?"
+  },
+  {
+    "title": "5. A new acquaintance with individuality",
+    "id": "5-a-new-acquaintance-with-individuality",
+    "chapters": [
+      {
+        "title": "Chapter Five — On the Other Side of Meaning",
+        "id": "chapter-five-on-the-other-side-of-meaning"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      },
+      {
+        "title": "Chapter Fifteen — What You Are and What You Acquire",
+        "id": "chapter-fifteen-what-you-are-and-what-you-acquire"
+      }
+    ],
+    "prompt": "Recall someone whose understanding differs from yours. What do you share that makes those differences intelligible, without eliminating them?"
+  },
+  {
+    "title": "6. An exploration of freedom",
+    "id": "6-an-exploration-of-freedom",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Fourteen — The Freedom to Create",
+        "id": "chapter-fourteen-the-freedom-to-create"
+      },
+      {
+        "title": "Chapter Seventeen — The Gift and Its Exercise",
+        "id": "chapter-seventeen-the-gift-and-its-exercise"
+      }
+    ],
+    "prompt": "Begin articulating a thought with a definite purpose but without a prepared ending. What governs the unfolding, and what becomes available unexpectedly?"
+  },
+  {
+    "title": "7. A new perspective on consciousness",
+    "id": "7-a-new-perspective-on-consciousness",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Six — The Nature of Enough",
+        "id": "chapter-six-the-nature-of-enough"
+      },
+      {
+        "title": "Chapter Eighteen — Becoming Intelligible to Yourself",
+        "id": "chapter-eighteen-becoming-intelligible-to-yourself"
+      }
+    ],
+    "prompt": "Attend to something becoming intelligible in your present experience. What can you discern directly, before deciding what that tells you about consciousness?"
+  },
+  {
+    "title": "8. An encounter with the inner voice",
+    "id": "8-an-encounter-with-the-inner-voice",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Twelve — The Art of Articulation",
+        "id": "chapter-twelve-the-art-of-articulation"
+      },
+      {
+        "title": "Chapter Eighteen — Becoming Intelligible to Yourself",
+        "id": "chapter-eighteen-becoming-intelligible-to-yourself"
+      }
+    ],
+    "prompt": "Ask yourself a question whose answer you do not yet know. Notice how you receive and respond to whatever becomes available."
+  },
+  {
+    "title": "9. A rediscovery of linguistic fluency",
+    "id": "9-a-rediscovery-of-linguistic-fluency",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Four — What You Already Know How to Do",
+        "id": "chapter-four-what-you-already-know-how-to-do"
+      },
+      {
+        "title": "Chapter Seven — Six Fundamental Transformations",
+        "id": "chapter-seven-six-fundamental-transformations"
+      }
+    ],
+    "prompt": "Listen to an incomplete expression in conversation or recall one. What kind of continuation do you recognise before knowing its content?"
+  },
+  {
+    "title": "10. An account of creativity",
+    "id": "10-an-account-of-creativity",
+    "chapters": [
+      {
+        "title": "Chapter Eleven — The Finite and the Inexhaustible",
+        "id": "chapter-eleven-the-finite-and-the-inexhaustible"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      },
+      {
+        "title": "Chapter Fourteen — The Freedom to Create",
+        "id": "chapter-fourteen-the-freedom-to-create"
+      }
+    ],
+    "prompt": "Make a small difficulty for yourself that you would enjoy resolving. What is the value of the difficulty before its completion?"
+  },
+  {
+    "title": "11. An encounter with silence",
+    "id": "11-an-encounter-with-silence",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Six — The Nature of Enough",
+        "id": "chapter-six-the-nature-of-enough"
+      },
+      {
+        "title": "Chapter Twelve — The Art of Articulation",
+        "id": "chapter-twelve-the-art-of-articulation"
+      },
+      {
+        "title": "Chapter Eighteen — Becoming Intelligible to Yourself",
+        "id": "chapter-eighteen-becoming-intelligible-to-yourself"
+      }
+    ],
+    "prompt": "Return to a line that has become sufficient for you. Leave it alone for a moment. What remains available without further articulation?"
+  },
+  {
+    "title": "12. A celebration of the pleasure of thinking",
+    "id": "12-a-celebration-of-the-pleasure-of-thinking",
+    "chapters": [
+      {
+        "title": "Chapter Six — The Nature of Enough",
+        "id": "chapter-six-the-nature-of-enough"
+      },
+      {
+        "title": "Chapter Fourteen — The Freedom to Create",
+        "id": "chapter-fourteen-the-freedom-to-create"
+      },
+      {
+        "title": "Chapter Fifteen — What You Are and What You Acquire",
+        "id": "chapter-fifteen-what-you-are-and-what-you-acquire"
+      },
+      {
+        "title": "Chapter Seventeen — The Gift and Its Exercise",
+        "id": "chapter-seventeen-the-gift-and-its-exercise"
+      }
+    ],
+    "prompt": "Remember something you have worked out purely for pleasure. Was the delight in arriving, the unfolding, or something else?"
+  },
+  {
+    "title": "13. A discovery about eloquence",
+    "id": "13-a-discovery-about-eloquence",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Twelve — The Art of Articulation",
+        "id": "chapter-twelve-the-art-of-articulation"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      }
+    ],
+    "prompt": "Recall a speaker you admire. What did a particular contribution make available to the listeners that an account of its subject alone would miss?"
+  },
+  {
+    "title": "14. A new perspective on language acquisition",
+    "id": "14-a-new-perspective-on-language-acquisition",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Five — On the Other Side of Meaning",
+        "id": "chapter-five-on-the-other-side-of-meaning"
+      },
+      {
+        "title": "Chapter Ten — Recognising an Identity",
+        "id": "chapter-ten-recognising-an-identity"
+      }
+    ],
+    "prompt": "Consider an expression in a language you know well and one you are learning. What intelligible work do you already recognise, despite differences in your fluency?"
+  },
+  {
+    "title": "15. A philosophy of translation",
+    "id": "15-a-philosophy-of-translation",
+    "chapters": [
+      {
+        "title": "Chapter Five — On the Other Side of Meaning",
+        "id": "chapter-five-on-the-other-side-of-meaning"
+      },
+      {
+        "title": "Chapter Ten — Recognising an Identity",
+        "id": "chapter-ten-recognising-an-identity"
+      },
+      {
+        "title": "Chapter Eleven — The Finite and the Inexhaustible",
+        "id": "chapter-eleven-the-finite-and-the-inexhaustible"
+      }
+    ],
+    "prompt": "Take an expression you could formulate in another language or medium. What would have to remain achieved for your new articulation to be faithful?"
+  },
+  {
+    "title": "16. An experiment in literary method",
+    "id": "16-an-experiment-in-literary-method",
+    "chapters": [
+      {
+        "title": "Introduction — We have already begun",
+        "id": "introduction-we-have-already-begun"
+      },
+      {
+        "title": "Chapter Four — What You Already Know How to Do",
+        "id": "chapter-four-what-you-already-know-how-to-do"
+      },
+      {
+        "title": "Chapter Five — On the Other Side of Meaning",
+        "id": "chapter-five-on-the-other-side-of-meaning"
+      },
+      {
+        "title": "Chapter Twelve — The Art of Articulation",
+        "id": "chapter-twelve-the-art-of-articulation"
+      }
+    ],
+    "prompt": "Recall a passage where the manner of presentation mattered. What did the spacing, image, question or pause enable you to recognise for yourself?"
+  },
+  {
+    "title": "17. A bridge between disciplines",
+    "id": "17-a-bridge-between-disciplines",
+    "chapters": [
+      {
+        "title": "Chapter Nine — The Fifty-Four",
+        "id": "chapter-nine-the-fifty-four"
+      },
+      {
+        "title": "Chapter Eleven — The Finite and the Inexhaustible",
+        "id": "chapter-eleven-the-finite-and-the-inexhaustible"
+      },
+      {
+        "title": "Chapter Sixteen — The Ecology of Intelligibility",
+        "id": "chapter-sixteen-the-ecology-of-intelligibility"
+      }
+    ],
+    "prompt": "Choose passages from two different intellectual traditions. What work does each perform? Where does the comparison hold, and where must you leave a difference intact?"
+  },
+  {
+    "title": "18. A conversation with our intellectual inheritance",
+    "id": "18-a-conversation-with-our-intellectual-inheritance",
+    "chapters": [
+      {
+        "title": "Chapter One — The Astonishing Ordinary",
+        "id": "chapter-one-the-astonishing-ordinary"
+      },
+      {
+        "title": "Chapter Three — The World You Inherited",
+        "id": "chapter-three-the-world-you-inherited"
+      },
+      {
+        "title": "Chapter Eleven — The Finite and the Inexhaustible",
+        "id": "chapter-eleven-the-finite-and-the-inexhaustible"
+      },
+      {
+        "title": "Chapter Sixteen — The Ecology of Intelligibility",
+        "id": "chapter-sixteen-the-ecology-of-intelligibility"
+      }
+    ],
+    "prompt": "Choose an ordinary object or practice. What have others made available to you through it, and what can you now accomplish that they could not have anticipated?"
+  },
+  {
+    "title": "19. A philosophy of education",
+    "id": "19-a-philosophy-of-education",
+    "chapters": [
+      {
+        "title": "Chapter Three — The World You Inherited",
+        "id": "chapter-three-the-world-you-inherited"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      },
+      {
+        "title": "Chapter Fourteen — The Freedom to Create",
+        "id": "chapter-fourteen-the-freedom-to-create"
+      }
+    ],
+    "prompt": "Recall an occasion when somebody helped you learn. What did they supply, and what did they leave for you to accomplish?"
+  },
+  {
+    "title": "20. An ecology of intelligibility",
+    "id": "20-an-ecology-of-intelligibility",
+    "chapters": [
+      {
+        "title": "Chapter One — The Astonishing Ordinary",
+        "id": "chapter-one-the-astonishing-ordinary"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      },
+      {
+        "title": "Chapter Sixteen — The Ecology of Intelligibility",
+        "id": "chapter-sixteen-the-ecology-of-intelligibility"
+      }
+    ],
+    "prompt": "What in your surroundings furnishes opportunities for intelligible activity? What small alteration might make a new opportunity available to somebody?"
+  },
+  {
+    "title": "21. A philosophy of generosity",
+    "id": "21-a-philosophy-of-generosity",
+    "chapters": [
+      {
+        "title": "Chapter Twelve — The Art of Articulation",
+        "id": "chapter-twelve-the-art-of-articulation"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      },
+      {
+        "title": "Chapter Seventeen — The Gift and Its Exercise",
+        "id": "chapter-seventeen-the-gift-and-its-exercise"
+      }
+    ],
+    "prompt": "Think of an occasion when you helped another person understand. What could you make available without claiming the direction of their next accomplishment?"
+  },
+  {
+    "title": "22. An exploration of human commonality",
+    "id": "22-an-exploration-of-human-commonality",
+    "chapters": [
+      {
+        "title": "Chapter Three — The World You Inherited",
+        "id": "chapter-three-the-world-you-inherited"
+      },
+      {
+        "title": "Chapter Five — On the Other Side of Meaning",
+        "id": "chapter-five-on-the-other-side-of-meaning"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      },
+      {
+        "title": "Chapter Sixteen — The Ecology of Intelligibility",
+        "id": "chapter-sixteen-the-ecology-of-intelligibility"
+      }
+    ],
+    "prompt": "Think of a meaningful exchange across a difference of culture, belief or experience. What became intelligible between you without requiring agreement?"
+  },
+  {
+    "title": "23. A philosophy of form",
+    "id": "23-a-philosophy-of-form",
+    "chapters": [
+      {
+        "title": "Chapter Five — On the Other Side of Meaning",
+        "id": "chapter-five-on-the-other-side-of-meaning"
+      },
+      {
+        "title": "Chapter Eight — The Architecture of Completion",
+        "id": "chapter-eight-the-architecture-of-completion"
+      },
+      {
+        "title": "Chapter Nine — The Fifty-Four",
+        "id": "chapter-nine-the-fifty-four"
+      },
+      {
+        "title": "Chapter Ten — Recognising an Identity",
+        "id": "chapter-ten-recognising-an-identity"
+      }
+    ],
+    "prompt": "Choose two accomplishments with quite different meanings. What would need to remain the same for you to recognise a shared structural identity?"
+  },
+  {
+    "title": "24. A philosophy of becoming",
+    "id": "24-a-philosophy-of-becoming",
+    "chapters": [
+      {
+        "title": "Chapter Two — The Voice Within",
+        "id": "chapter-two-the-voice-within"
+      },
+      {
+        "title": "Chapter Six — The Nature of Enough",
+        "id": "chapter-six-the-nature-of-enough"
+      },
+      {
+        "title": "Chapter Eleven — The Finite and the Inexhaustible",
+        "id": "chapter-eleven-the-finite-and-the-inexhaustible"
+      },
+      {
+        "title": "Chapter Eighteen — Becoming Intelligible to Yourself",
+        "id": "chapter-eighteen-becoming-intelligible-to-yourself"
+      }
+    ],
+    "prompt": "Return to an unfinished undertaking of your own. What has already become sufficient within it, and what new outstandingness has that achievement made available?"
+  },
+  {
+    "title": "25. An exploration of unity and diversity",
+    "id": "25-an-exploration-of-unity-and-diversity",
+    "chapters": [
+      {
+        "title": "Chapter Five — On the Other Side of Meaning",
+        "id": "chapter-five-on-the-other-side-of-meaning"
+      },
+      {
+        "title": "Chapter Nine — The Fifty-Four",
+        "id": "chapter-nine-the-fifty-four"
+      },
+      {
+        "title": "Chapter Eleven — The Finite and the Inexhaustible",
+        "id": "chapter-eleven-the-finite-and-the-inexhaustible"
+      },
+      {
+        "title": "Chapter Thirteen — The Intelligibility Between Us",
+        "id": "chapter-thirteen-the-intelligibility-between-us"
+      }
+    ],
+    "prompt": "Consider a whole in which the differences between its elements matter. What kind of unity is achieved, and what would be lost if the differences disappeared?"
+  },
+  {
+    "title": "26. A meditation on divine endowment",
+    "id": "26-a-meditation-on-divine-endowment",
+    "chapters": [
+      {
+        "title": "Chapter Three — The World You Inherited",
+        "id": "chapter-three-the-world-you-inherited"
+      },
+      {
+        "title": "Chapter Seventeen — The Gift and Its Exercise",
+        "id": "chapter-seventeen-the-gift-and-its-exercise"
+      }
+    ],
+    "prompt": "Consider a capacity you did not first have to acquire through knowing its constitution. What has become yours through its subsequent exercise?"
+  },
+  {
+    "title": "27. A contribution to human wellbeing",
+    "id": "27-a-contribution-to-human-wellbeing",
+    "chapters": [
+      {
+        "title": "Chapter Fourteen — The Freedom to Create",
+        "id": "chapter-fourteen-the-freedom-to-create"
+      },
+      {
+        "title": "Chapter Fifteen — What You Are and What You Acquire",
+        "id": "chapter-fifteen-what-you-are-and-what-you-acquire"
+      },
+      {
+        "title": "Chapter Seventeen — The Gift and Its Exercise",
+        "id": "chapter-seventeen-the-gift-and-its-exercise"
+      }
+    ],
+    "prompt": "Bring to mind an activity you repeatedly return to. What does it furnish to your intelligibility, and what might you wish to cultivate or relinquish?"
+  },
+  {
+    "title": "28. An invitation to wonder",
+    "id": "28-an-invitation-to-wonder",
+    "chapters": [
+      {
+        "title": "Chapter One — The Astonishing Ordinary",
+        "id": "chapter-one-the-astonishing-ordinary"
+      },
+      {
+        "title": "Chapter Eighteen — Becoming Intelligible to Yourself",
+        "id": "chapter-eighteen-becoming-intelligible-to-yourself"
+      },
+      {
+        "title": "Conclusion — The world is still here",
+        "id": "conclusion-the-world-is-still-here"
+      }
+    ],
+    "prompt": "Choose something familiar which you ordinarily pass over. Attend to it again, without requiring the encounter to produce a further conclusion. What becomes visible?"
+  }
+];
+    const notesKey="intelligibility-reader-reflections-v1";
+    let reflectionNotes={}, notesPersistent=true;
+    try {
+      const saved=JSON.parse(localStorage.getItem(notesKey)||"{}");
+      if(saved&&typeof saved==="object"&&!Array.isArray(saved)) reflectionNotes=saved;
+    } catch { notesPersistent=false; }
+    function saveReflection(id,value) {
+      if(value.trim()) reflectionNotes[id]=value; else delete reflectionNotes[id];
+      try { localStorage.setItem(notesKey,JSON.stringify(reflectionNotes)); notesPersistent=true; }
+      catch { notesPersistent=false; }
+      return notesPersistent;
+    }
+    function reflectionLink(view,item,label) {
+      const a=document.createElement("a");a.href="#"+view+"/"+item.id;a.textContent=label||item.title;return a;
+    }
+    function exportReflections(statusNode) {
+      const lines=["The Intelligibility You Already Possess — My reflections"];
+      for(const entry of reflectionGuide) {
+        const value=reflectionNotes[entry.id];
+        if(typeof value==="string"&&value.trim()) lines.push("",entry.title,"",value);
+      }
+      if(lines.length===1) {statusNode.textContent="There are no notes to download yet.";return;}
+      const url=URL.createObjectURL(new Blob([lines.join("\n")+"\n"],{type:"text/plain;charset=utf-8"}));
+      const a=document.createElement("a");a.href=url;a.download="my-intelligibility-reflections.txt";document.body.append(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),2000);
+      statusNode.textContent="A copy of your reflections has been prepared.";
+    }
+    function decorateReflections() {
+      const tools=document.createElement("div");tools.className="reflection-tools";
+      const guidance=document.createElement("span");guidance.className="reflection-save";guidance.textContent="Choose any reading. Follow its question into your own experience, or return to the book.";
+      const download=document.createElement("button");download.type="button";download.textContent="Download my reflections";
+      const feedback=document.createElement("span");feedback.className="reflection-save";feedback.setAttribute("role","status");
+      download.addEventListener("click",()=>exportReflections(feedback));
+      tools.append(guidance,download,feedback);
+      const first=text.querySelector("h3");if(first)first.before(tools);
+      for(const entry of reflectionGuide) {
+        const heading=document.getElementById(entry.id);if(!heading||!text.contains(heading))continue;
+        heading.classList.add("reflection-heading");
+        const panel=document.createElement("section");panel.className="reflection-panel";panel.setAttribute("aria-label","Reflect on "+entry.title);
+        const label=document.createElement("div");label.className="reflection-label";label.textContent="Your own inquiry";
+        const q=document.createElement("p");q.className="reflection-question";q.textContent=entry.prompt;
+        const links=document.createElement("div");links.className="reflection-links";links.setAttribute("aria-label","Return to the book");
+        for(const chapter of entry.chapters)links.append(reflectionLink("manuscript",chapter));
+        const note=document.createElement("details");
+        const summary=document.createElement("summary");summary.textContent="Keep a private note";
+        const field=document.createElement("textarea");field.setAttribute("aria-label","Your reflection on "+entry.title);field.placeholder="What became intelligible to you?";
+        field.value=typeof reflectionNotes[entry.id]==="string"?reflectionNotes[entry.id]:"";
+        const hint=document.createElement("div");hint.className="reflection-save";hint.setAttribute("role","status");
+        hint.textContent=notesPersistent?"Saved in this browser when you write. Notes are not sent anywhere.":"Browser storage is unavailable. Download your notes before leaving.";
+        field.addEventListener("input",()=>{const ok=saveReflection(entry.id,field.value);hint.textContent=ok?"Saved in this browser.":"Not saved to browser storage. Download your notes before leaving.";});
+        note.append(summary,field,hint);
+        panel.append(label,q,links,note);
+        let next=heading.nextElementSibling;
+        while(next&&next.tagName!=="H3")next=next.nextElementSibling;
+        if(next)next.before(panel);else text.append(panel);
+      }
+    }
+    function decorateChapters(items) {
+      const chapters=items.filter(h=>h.level===2);
+      for(let i=0;i<chapters.length;i++) {
+        const h=chapters[i];const related=reflectionGuide.filter(g=>g.chapters.some(c=>c.id===h.id));
+        if(!related.length)continue;
+        const details=document.createElement("details");details.className="chapter-reflections";const summary=document.createElement("summary");summary.textContent="Reflect on this "+(h.label.startsWith("Chapter")?"chapter":"section");
+        const links=document.createElement("nav");links.className="reflection-links";links.setAttribute("aria-label","Possible readings of "+h.label);
+        for(const g of related)links.append(reflectionLink("reflections",g,g.title.replace(/^\d+\.\s*/,"")));
+        details.append(summary,links);
+        const next=chapters[i+1]&&document.getElementById(chapters[i+1].id);
+        if(next)next.before(details);else text.append(details);
+      }
+    }
     const text = document.getElementById("text");
     const status = document.getElementById("status");
     const toc = document.getElementById("toc");
@@ -251,7 +908,7 @@
     }
     function route() {
       const [view,id] = location.hash.slice(1).split("/");
-      return { view:view==="appendices"?"appendices":"manuscript", id:id||"" };
+      return { view:Object.hasOwn(files,view)?view:"manuscript", id:id||"" };
     }
     function navigate(view,id="") {
       const hash="#"+view+(id?"/"+id:"");
@@ -262,7 +919,7 @@
       jump.value=index<0?"":id;
       chapterPrev.disabled=chapterHeadings.length===0||index<0;
       chapterNext.disabled=chapterHeadings.length===0||index>=chapterHeadings.length-1;
-      const unit=route().view==="appendices"?"appendix":"chapter";
+      const unit=viewInfo[route().view].unit;
       const prev=index>0?chapterHeadings[index-1].label:index===0?"Start of section":"Previous "+unit;
       const next=index+1<chapterHeadings.length?chapterHeadings[index+1].label:"Next "+unit;
       chapterPrev.title=prev; chapterPrev.setAttribute("aria-label",index>=0?"Go to "+prev:"Previous "+unit);
@@ -271,15 +928,15 @@
     }
     function clearChapterControl(view) {
       chapterHeadings=[]; chapterLinks=[];
-      const appendix=view==="appendices";
-      chapterLabel.textContent=appendix?"Appendix":"Chapter";
-      jump.setAttribute("aria-label",appendix?"Choose an appendix":"Choose a chapter");
-      jump.replaceChildren(new Option(appendix?"Start of appendices":"Start of book",""));
+      const info=viewInfo[view];
+      chapterLabel.textContent=info.unit.charAt(0).toUpperCase()+info.unit.slice(1);
+      jump.setAttribute("aria-label","Choose "+(info.unit==="appendix"?"an ":"a ")+info.unit);
+      jump.replaceChildren(new Option(info.start,""));
       jump.disabled=true; chapterPrev.disabled=true; chapterNext.disabled=true;
     }
     function showContents(items,view) {
       toc.replaceChildren(); clearChapterControl(view);
-      chapterHeadings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-Z]/.test(h.label):h.level===2);
+      chapterHeadings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-Z]/.test(h.label):view==="reflections"?h.level===3 && /^\d+\.\s/.test(h.label):h.level===2);
       for(const h of chapterHeadings) {
         const a=document.createElement("a"); a.href="#"+view+"/"+h.id; a.textContent=h.label; toc.append(a); chapterLinks.push(a);
         jump.append(new Option(h.label,h.id));
@@ -321,15 +978,18 @@
       if(current===view) { scrollToSection(id); return; }
       const ticket=++generation; current=null;
       buttons.forEach(b=>b.dataset.view===view?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
-      source.href=files[view]; text.className=view; text.setAttribute("aria-label",view==="manuscript"?"Manuscript":"Appendices");
+      source.href=files[view]; text.className=view; text.setAttribute("aria-label",viewInfo[view].name);
       text.replaceChildren(); toc.replaceChildren(); clearChapterControl(view);
-      status.textContent=view==="manuscript"?"Opening the manuscript…":"Opening the appendices…";
+      status.textContent=viewInfo[view].opening;
       try {
         const response=await fetch(files[view],{cache:"no-cache"});
         if(!response.ok) throw new Error("HTTP "+response.status);
         const parsed=markdown(await response.text());
         if(ticket!==generation) return;
-        text.innerHTML=parsed.html; selectedPassage=""; prepareSentences(); showContents(parsed.contents,view);
+        text.innerHTML=parsed.html; selectedPassage=""; prepareSentences();
+        if(view==="reflections") decorateReflections();
+        if(view==="manuscript") decorateChapters(parsed.contents);
+        showContents(parsed.contents,view);
         status.textContent=""; current=view;
         const latest=route(); scrollToSection(latest.view===view?latest.id:"");
       } catch(error) {
@@ -461,7 +1121,9 @@
       lines.forEach((line,i)=>ctx.fillText(line,W/2,top+(i+.5)*lineHeight));
       ctx.strokeStyle="#64ffd2";ctx.globalAlpha=.8;ctx.beginPath();ctx.moveTo(W/2-36,H-126);ctx.lineTo(W/2+36,H-126);ctx.stroke();ctx.globalAlpha=1;
       ctx.font="20px Arial, sans-serif";ctx.fillStyle="#eafff7";
-      ctx.fillText("THE INTELLIGIBILITY YOU ALREADY POSSESS",W/2,H-92,width);
+      if(route().view==="reflections") {
+        ctx.font="17px Arial, sans-serif";ctx.fillText("IMAGINED READING · THE INTELLIGIBILITY YOU ALREADY POSSESS",W/2,H-92,width);
+      } else ctx.fillText("THE INTELLIGIBILITY YOU ALREADY POSSESS",W/2,H-92,width);
       return new Promise((resolve,reject)=>quoteCanvas.toBlob(blob=>blob?resolve(blob):reject(new Error("The image could not be exported.")),"image/png"));
     }
     async function openQuote(value,trigger) {
