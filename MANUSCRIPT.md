@@ -4,33 +4,17 @@
 
 ## Introduction — We have already begun
 
-'Did you put the dog?'
+One of the pleasures of a good conversation is that you can come away from it with something that neither you nor the other person brought to it.
 
-Perhaps your first thought was to ask where.
+Two friends go for a walk. One of them has had something on their mind for a while and is glad of the opportunity to talk about it. Somewhere along the way a remark made by one of the friends causes the other to stop and think.
 
-If it was, there is something rather wonderful about that.
+By the time they are on their way home, something that neither of them had understood at the beginning of the afternoon has become clear to them.
 
-You don't know whose dog it is, or what we were doing with it. You have no way of knowing whether it was to be put out into the garden, into the car or somewhere else entirely. Yet you know what I have left out of the question.
+It may have been quite an ordinary conversation. They might have stopped somewhere for a cup of tea, talked about a neighbour and remarked on the fine weather. There need have been nothing particularly remarkable about anything either of them said.
 
-A little child might have asked me the same thing.
+But perhaps a few days later one of them passes on something they learnt that afternoon to somebody else. And in this person's life it may make a difference in a way that neither of the two friends could have anticipated.
 
-And you have probably exercised that ability a great many times without having had the slightest occasion to think about it.
-
-It works in the other direction, too. When we speak, we don't ordinarily have to make the entire sentence up in our heads before we begin saying it. We may know quite well what we wish to say without yet knowing exactly how to say it.
-
-Have you ever found yourself explaining something to a friend and discovered, while you were speaking, why the thing had mattered so much to you?
-
-You may have understood it at almost exactly the same moment as your friend.
-
-Imagine the two of you on your way home after an afternoon together. You had set out to talk about something that had been troubling you. What has become clear to you in the meantime may not have been clear to either of you when you left the house.
-
-Nobody had written the conversation in advance.
-
-And a few days later, the friend may tell somebody else something they learnt that afternoon. In this person's life it may make a difference in a way that neither of you could possibly have anticipated.
-
-So much of our understanding has a history of this kind.
-
-There is another history to which it belongs.
+How far a little understanding can travel.
 
 The words in which the friends spoke were being used by people long before either friend was born. People have been telling one another what troubles them, asking questions, making little discoveries and finding the words for things for a very long time.
 
@@ -38,19 +22,27 @@ There may be generations of work behind the cup they drank from afterwards, too.
 
 It is a wonderful thing to receive so much from people we have never met and still to have an adventure of our own.
 
-This book is about the part we play in that adventure.
+We are in much the same company here.
 
-We shall be looking at some surprisingly familiar ways in which we make sense of things. Two people can make quite different discoveries — one might notice a difference between two shades of blue, the other a difference between what two friends thought had happened — and there may be something we recognise in what they have done, although neither has learnt anything about the other's subject.
+My life may have been quite unlike yours. We need never have met, and I may know nothing of the place where you are reading. But without making any further acquaintance with one another we can talk about a great many things.
 
-We will see how far we can go with that observation. There are some beautiful patterns to discover, and we will come to their names in good time.
+We can talk about a child learning to read, or two people finding their way into an unfamiliar town. We can consider how a person becomes very good at doing something, and why they might take such delight in doing it.
 
-We can look at pictures together, leave a question unanswered for a moment, or return to an experience of our own. You can disagree with me. You can notice something that I have passed over.
+And we can talk about understanding itself.
 
-There is no need for me to know a great deal about your life, or for you to know a great deal about mine, for us to do this.
+There is an interesting thing about a book on this subject. We won't have to look very far for examples of it. Your reading is going to provide us with a great many of them.
 
-Already, in reading the question about the dog, you brought something to these pages that I could not have put there for you.
+For the most part, we give very little thought to how well we manage to make sense of the world. The interesting thing is usually what we are making sense of. A friend tells us some news. We recognise that a child is tired. We discover why the back door has been sticking.
 
-We have begun.
+We have lived much of our lives in this way.
+
+The invitation of this book is to become a little more acquainted with what we have been doing all this time, and with some of the extraordinary possibilities it offers us.
+
+There are some beautiful patterns to discover. Two people might have made quite different discoveries, yet there may be something we recognise in what each of them has done. We will come to that in good time.
+
+What I particularly hope is that some of our discoveries will become interesting to you in the course of your own day, quite independently of these pages.
+
+We can begin very near at hand.
 
 ## Chapter One — The Astonishing Ordinary
 
@@ -828,9 +820,15 @@ Ignorance of its geographical location is no impediment to recognising the inade
 
 This is a very congenial kind of intellectual resource.
 
-A child discovers that an adult has not answered their question.
+Imagine a little child being asked a question by someone who is learning English.
 
-The child may not know the answer. The adult may know a great deal more about the subject than the child. Yet the child may be perfectly capable of recognising that something remains outstanding in the encounter.
+'Did you put the dog?' the adult asks.
+
+'Where?' says the child.
+
+The child doesn't know where the adult meant. It might have been into the garden, into the car or somewhere else entirely. Yet the child has understood exactly what to ask.
+
+The adult may know a great deal more about the world than the child does. The child need not be able to explain a single rule of English grammar to help the adult finish the question.
 
 There is an interesting possibility of companionship between different histories of acquisition.
 
