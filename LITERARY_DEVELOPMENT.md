@@ -4,6 +4,18 @@
 
 The author has authorised literary development to begin. This branch is a protected workshop rather than a replacement of the published edition. The base manuscript at commit `9eb417bdc248d88c19290c9a047dc7c752bafc60` remains the reference for the substance of the book. The branch now contains a revised introduction and Chapter One in MANUSCRIPT.md. The title, chapter headings, and all text from Chapter Two to the end of the conclusion remain unchanged. The appendices and existing research records have not been revised.
 
+## Author's correction — the opening must not interrupt fluency
+
+The author rejected the dog question as the opening. It introduces a deliberately broken articulation before the reader has established a relationship with the voice. The author distinguished between inducing the break in the reader and telling the reader about somebody else's experience of the break. The latter is more effective at the appropriate stage.
+
+The revised manuscript now begins with the ordinary pleasure of a conversation and follows two friends on a walk. It establishes a fluent relationship, the history and freedom of what we understand, and the invitation to attend to our everyday intelligibility. It does not test the reader or announce a structural difficulty at the door.
+
+The dog question is now told as a little encounter in Chapter Four, after the reader has become familiar with the distinctions under examination. The reader can recognise the child's contribution without being required to repair the author's own first sentence.
+
+The first pilot's rationale is retained below as editorial history, not as the current decision. The alternative introduction remains an optional experiment, not part of the reading manuscript. The preservation table must now be read with this correction: the early experience of fluency is the developing encounter itself, not a deliberately induced interruption.
+
+**New governing literary rule:** A demonstration that is faithful to the phenomenon may nevertheless be inappropriate to the literary occasion. Establish the reader's trust and the continuity of the voice before deliberately exposing a break in structure. Recognition need not be elicited by testing or tricking the reader.
+
 ## Governing literary discipline
 
 We know what we wish to say. We are free to discover the loveliest way of saying it.
@@ -17,7 +29,7 @@ We know what we wish to say. We are free to discover the loveliest way of saying
 - Keep the question of what is true, what is structurally achieved, and what is good distinguishable. Do not silently convert active research into settled evidence.
 - These scenes are illustrative. Do not make up memories in the author's name.
 
-## The selected opening
+## First opening experiment — superseded
 
 The dog question begins the inquiry in the reader's own discernment. The reader need not be told that an expression is inadequate; they may recognise what sort of contribution is outstanding without knowing its particular answer. The next movement opens the difference between having a purpose and knowing the precise words that will serve it. A conversation that has never been had before makes the living history of understanding recognisable, and the cup discloses a second history of acquired work.
 
@@ -82,7 +94,7 @@ There is a whole morning, afternoon or evening beyond these pages in which to co
 For now, we can make a very small beginning together.
 
 
-## Why choose the dog question, provisionally?
+## Why the first pilot initially chose the dog question — historical note
 
 The letter is more lyrical and introduces inheritance with greater intimacy. It would make a lovely beginning to a book principally about the continuity of human understanding. But in the selected version the reader immediately does something whose structure can be noticed. It begins at the point where author, reader, medium and subject meet. It also leaves much of the richness of inheritance to Chapter One and Chapter Three. This is the editorial choice exercised for the pilot, open to the author's judgment.
 
@@ -127,7 +139,7 @@ The workshop's next task is to record the genuinely prospective readings and tes
 
 ## Continuation
 
-1. Read the selected opening and alternative aloud or silently in their own right. Do not decide on the basis of length.
+1. Read the revised continuous opening aloud or silently. Do not treat the superseded dog-question opening as the selected version.
 2. Read Chapter One continuously with the selected opening. Has the reader encountered the two wealths rather than merely been told about them?
 3. Preserve the existing Chapter Two and Chapter Three achievements while bringing their language into the same company. The current untouched chapter transitions give us a useful place to test the voice.
 4. Proceed through the manuscript only once the pilot has been accepted or adjusted. The rest of the workshop should continue to inform actual literary decisions, not postpone them.
