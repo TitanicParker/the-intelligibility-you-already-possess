@@ -4,303 +4,257 @@
 
 ## Introduction — We have already begun
 
-Something rather extraordinary is happening as you read these words.
+'Did you put the dog?'
 
-You are making them intelligible.
+Perhaps your first thought was to ask where.
 
-We can go quite a long way together from here.
+If it was, there is something rather wonderful about that.
 
-We may have come to these words from very different places and through very different lives. I may know nothing of the place where you are reading, or of what has been happening to you today. The particulars of our lives need not become known to one another for something to become intelligible between us.
+You don't know whose dog it is, or what we were doing with it. You have no way of knowing whether it was to be put out into the garden, into the car or somewhere else entirely. Yet you know what I have left out of the question.
 
-One of the pleasures of a conversation is that we rarely know, when it begins, what it will eventually make available to us.
+A little child might have asked me the same thing.
 
-Two friends go for a walk. There is something one of them has been wanting to talk about. They begin to speak of it as they make their way along the road. Somewhere along the way a little remark acquires an importance neither of them could have anticipated. One of the friends becomes quiet for a while.
+And you have probably exercised that ability a great many times without having had the slightest occasion to think about it.
 
-By the time they are on their way home, something about the circumstances has become clear that was not clear to either of them when they set out.
+It works in the other direction, too. When we speak, we don't ordinarily have to make the entire sentence up in our heads before we begin saying it. We may know quite well what we wish to say without yet knowing exactly how to say it.
 
-Their conversation might never have occurred in quite that way before.
+Have you ever found yourself explaining something to a friend and discovered, while you were speaking, why the thing had mattered so much to you?
 
-Something quite familiar has furnished the circumstances of a discovery.
+You may have understood it at almost exactly the same moment as your friend.
 
-Perhaps a few days later one of them returns to the matter in the course of another conversation. Something of the intelligibility of the earlier occasion becomes available to a person who was not there. The discovery may acquire a significance in this person's life which it would never have acquired in the lives of the two friends.
+Imagine the two of you on your way home after an afternoon together. You had set out to talk about something that had been troubling you. What has become clear to you in the meantime may not have been clear to either of you when you left the house.
 
-It is a little history of human understanding, of a kind that can occur over the course of an afternoon.
+Nobody had written the conversation in advance.
 
-There may be a cup at hand. It has had a considerably longer history.
+And a few days later, the friend may tell somebody else something they learnt that afternoon. In this person's life it may make a difference in a way that neither of you could possibly have anticipated.
 
-There was a time when no such arrangement of materials existed. Many things had to become intelligible to many people before the cup could be made: how clay could be prepared and shaped, how it might be made to retain its shape, how a handle could be joined to it. One discovery furnished the circumstances of another.
+So much of our understanding has a history of this kind.
 
-The cup eventually had a morning in the life of someone who knew nothing of its manufacture.
+There is another history to which it belongs.
 
-Perhaps a friend came by and tea was made.
+The words in which the friends spoke were being used by people long before either friend was born. People have been telling one another what troubles them, asking questions, making little discoveries and finding the words for things for a very long time.
 
-There is nothing in the history of the cup that could have determined what the friends would speak of.
+There may be generations of work behind the cup they drank from afterwards, too. Someone learnt how to shape the clay, someone how to fire it, someone how to make a handle stay on it. Yet for all that went into making the cup, nobody involved in its manufacture could have known what the friends would speak of over their tea.
 
-The wealth of what human beings have made intelligible is continually entering the wealth of what they are making intelligible. The past becomes available to us in circumstances that are still wonderfully open.
+It is a wonderful thing to receive so much from people we have never met and still to have an adventure of our own.
 
-This is true of the words which are passing between us, too.
+This book is about the part we play in that adventure.
 
-They have had lives in the understanding of people whose names are unknown to us. And something that we make intelligible through them may furnish the circumstances of an understanding that none of those people could have anticipated.
+We shall be looking at some surprisingly familiar ways in which we make sense of things. Two people can make quite different discoveries — one might notice a difference between two shades of blue, the other a difference between what two friends thought had happened — and there may be something we recognise in what they have done, although neither has learnt anything about the other's subject.
 
-There is enormous freedom in such an inheritance.
+We will see how far we can go with that observation. There are some beautiful patterns to discover, and we will come to their names in good time.
 
-Somewhere a person has distinguished two shades of a colour that had previously looked alike. Somewhere else two people have discovered that they had been offering entirely different explanations of an event. There is little in common between the particular meanings of these discoveries. Yet there is something recognisable in the nature of the accomplishment.
+We can look at pictures together, leave a question unanswered for a moment, or return to an experience of our own. You can disagree with me. You can notice something that I have passed over.
 
-Such correspondences can be encountered throughout the extraordinary diversity of human understanding.
+There is no need for me to know a great deal about your life, or for you to know a great deal about mine, for us to do this.
 
-The inquiry from which this book has arisen concerns the possibility of becoming acquainted with their constitution. It brings into view fifty-four forms of completed intelligibility, each of which can be realised through an indefinite variety of meanings.
+Already, in reading the question about the dog, you brought something to these pages that I could not have put there for you.
 
-The Fifty-Four are not an inventory of what life can mean to us.
-
-A distinction made in the company of a child may have a significance which could never be found in a description of the constitution of a distinction. But an acquaintance with that constitution may open a great many possibilities of recognition in the years that follow.
-
-It is a journey of a rather unusual kind.
-
-We are making it through the very activity with which we will be becoming acquainted. From time to time we may find ourselves leaving the words for a little while, looking at something together or returning to an experience of our own. There is room in the journey for discoveries that neither of us could yet anticipate.
-
-And for now we need go no farther than an ordinary morning.
+We have begun.
 
 ## Chapter One — The Astonishing Ordinary
 
-There is a pair of socks somewhere in your life.
+A sock is a surprisingly clever little thing.
 
-A pair on the feet, a pair folded in a drawer; such an ordinary presence in a day.
+A foot isn't the easiest shape to dress. The heel sticks out at one angle, the toes at another, the ankle narrows, and the whole thing changes shape as you walk. What you need is something soft enough to be comfortable, strong enough not to wear through at once, and stretchy enough to go over the heel without slipping off the foot again.
 
-The shape of a human foot is peculiar. It widens, narrows, bends and bears weight. Its heel projects in one direction while its toes project in another. The distances between these features alter as a person walks. The same garment must accommodate a foot in motion and a foot at rest. It must yield sufficiently to be put on, yet remain in place once it has been put on.
+A pair can be bought for very little.
 
-And in the morning there is a pair waiting to be put on.
+Think of some of the problems that had to be worked out before such a thing could be bought. How do you get a thread of a reasonably even thickness out of a material that is far from even to begin with? How can the threads be brought together in such a way that the cloth stretches and then comes back into shape? How do you make a thousand socks that are much the same size?
 
-There was a time when this arrangement of material had yet to become possible. Something fine, flexible and durable would have to be made of what was available. Fibres could be joined into a thread, and threads arranged so that the resulting fabric would accommodate the heel without being too loose around the ankle. One could discover how to make the fabric stretch, and how to make it recover its shape.
+Someone can spend their entire working life trying to make a machine a little better at one of these things.
 
-The making of one satisfactory garment would be the beginning of another adventure. There might be a way of making a thousand.
+The person designing the machine may know almost nothing about the growing of cotton. The person growing cotton may know very little about how a machine turns a thread into a sock. Each is able to do their work because so many things have been worked out by other people.
 
-Someone has acquired an extraordinary acquaintance with a particular fibre; someone else is becoming acquainted with the means of producing a thread of a consistent thickness. Their accomplishments furnish the circumstances for the person who attempts to devise a machine. In that machine the discoveries of other people, concerned with quite different matters, have become capable of working together.
+Consider the people who put all the machinery together, the people who made the tools they used, and the people who worked out how to get the finished socks from the factory into shops.
 
-The machine itself has a history: materials that can be shaped to adequate precision; the possibility of regulating movement; ways of producing and transmitting power. The materials from which the socks are made have their own histories of cultivation, preparation and transport. Even the ability to specify the thickness of a thread or the dimensions of a finished article has its antecedents.
+What a gathering of human effort there is in a little drawer at the side of a bed.
 
-Each of these territories has been inhabited by human lives.
+And all that work is there when you need a warm pair of socks.
 
-Some people have given a working lifetime to matters that we have passed over in a single sentence. One person's acquaintance with a material has furnished the circumstances of another person's acquaintance with a machine. Their lives need never have overlapped.
+Now consider your part in the morning.
 
-The resulting sock may have arrived in your possession for a very modest sum of money.
+You can distinguish a sock from virtually everything else in the drawer. You can find two that belong together, remember that you are going for a walk and decide to put on a warmer pair.
 
-Perhaps it was waiting in a drawer.
+It takes a few seconds.
 
-A place had been made in an ordinary morning for the accomplishments of people from whom its wearer might never receive a single spoken word.
-
-*The ease with which something becomes available to us can conceal the magnitude of the accomplishments through which it became available.*
-
-The person standing at the drawer has a wealth of their own to bring to the occasion. The socks are distinguishable from the other garments. Some belong together. One pair is more suitable than another for the day that lies ahead. In the space of a few seconds a pair has been found and the drawer is closed.
-
-And we have scarcely left the bedroom.
+And a whole history of human understanding has entered the history of the day you are about to have.
 
 ### A very small journey
 
-From bed to window is a little journey of perhaps ten seconds.
+From the bed to the window you may take only a few steps.
 
-The floor has been furnished with an arrangement through which you can place your weight upon that part of the world without falling through it. The carpet has been made sufficiently secure to be walked upon, yet it may have been laid in such a way that it can eventually be replaced.
+The floor has to carry your weight. It might also be the ceiling of the room beneath you. Somebody had to find a way of giving it the strength to do both jobs.
 
-The wall does not have to be solid everywhere in order to fulfil its purpose. An opening has been made in it. The building continues to stand notwithstanding the absence of material where that opening is.
+And somebody found a way of making a wall that does not have to be solid everywhere to keep the building standing.
 
-And there is the glass.
+We get to the window.
 
-You can receive light without having to receive the wind. You can acquaint yourself with the condition of the weather without being exposed to it. You may be able to alter the relationship between the interior and exterior of the building by moving a small handle.
+There is a beautiful thing about a window. The light can come in and the wind can stay out. You can watch the rain without being rained on. On a warmer afternoon, if you wish, you can have some of the air from outside.
 
-There is a difference between making an opening in a wall and making it possible to see through the wall while preserving the circumstances of an enclosed room.
+The little handle manages to make that decision very easy for you.
 
-An entire architectural undertaking can be altered by the availability of that distinction. Where a person sits to work, how a room is illuminated, the arrangements of a street and the appearance of a city can all become different.
+How differently people might have lived if nobody had worked out how to make a room light enough to sit and read in for much of the day, even when it was cold outside.
 
-There is nothing in the composition of glass that specifies what we will see through it.
+There is something else about the window worth a thought.
 
-You might see a neighbour leaving for work. You might notice that a plant needs watering. You might recognise the approach of somebody whose arrival you have been anticipating.
+The people who made it could not have known what you would see through it.
 
-Or you might see something wholly unexpected.
+Perhaps you are waiting for someone. A car pulls up outside and you recognise it. You may be quite pleased about the visit, or you might have had no wish for one at all.
 
-All that earlier activity, upon which the existence of the window depends, has arrived at an arrangement through which you can encounter something that none of the people responsible for it could have anticipated.
+It is the same piece of glass.
 
-*An accomplishment can furnish the circumstances of an experience without determining the experience that will occur.*
+It took an extraordinary number of discoveries to make it possible for you to stand here. Not one of them needed to determine what the view from the window would mean to you.
 
-And there is the world beyond the window.
+We shall come back to this little freedom.
 
 ### What the room does not contain
 
-A room sufficiently familiar now might once have been quite unfamiliar.
+At some time in your life there was a great deal about a familiar room that was new to you.
 
-In childhood a drawer is something we gradually become acquainted with. So is a tap. So is the possibility of opening a door by manipulating a relatively small part of it.
+Children can find a great deal of entertainment in a house which the rest of the family finds utterly unremarkable. There is a drawer that slides out when you pull a particular part of it. A tap can make water appear out of nowhere. If you press a little switch on the wall, the room fills with light.
 
-An adult who lives in a familiar house does not ordinarily have to consider the significance of every object before acting.
+We would hardly call any of these discoveries in the course of our own day. But what a pleasure it can be to be in the company of somebody making them for the first time.
 
-A handle turns, and an opening becomes available.
+And how much of the world's wealth a child will gradually come into possession of through occasions of that kind.
 
-A glance at a clock, and the time becomes intelligible.
+Years later, an adult can be in a great hurry. They can look at the clock, find the passport in a drawer, turn a handle and leave the room without giving any of these activities much thought.
 
-Something is found in a drawer, and a little investigation is over.
+Now suppose the clock says eight o'clock.
 
-What becomes intelligible in each encounter is not determined by the object alone. The drawer may look precisely as it looked yesterday, but this morning it is where the passport is, or where its owner hopes to find it.
+Why might this make you hurry?
 
-The clock displays a time which is not the time of anybody's appointment merely by virtue of being displayed. Yet a glance at it can make us aware that we will miss a bus, that a friend will soon arrive, or that someone in another part of the world has probably gone to sleep.
+It can't be entirely to do with the clock. It says eight o'clock to the person beside you, too. They haven't moved.
 
-We bring something to the clock.
+Perhaps you have a flight to catch. Or the person you were waiting for should have been here half an hour ago.
 
-A remarkable quantity of the intelligibility of the morning is furnished by relationships which do not have to announce themselves in order to become operative.
+The clock is innocent of all this. A great deal of the meaning it has for you on this occasion belongs to a life that you have been living.
 
-An alarm sounds.
+The same applies to the sound of the alarm that woke you this morning.
 
-There is the sound, an arrangement of events of an entirely physical character. There is also the significance it has acquired in the life of the person who set it. A visitor who heard the same sound might not know what was making it. Someone unfamiliar with the circumstances might recognise it as an alarm without knowing why it had been set.
+It may have been the same alarm that woke you yesterday, in the same room and at the same time. But yesterday you were going to work, and today you are going on holiday.
 
-Its occurrence may immediately make an entire day relevant.
+Quite a different thing has happened in the hearing of the same sound.
 
-Perhaps it is the morning of a long-awaited journey or an appointment one wishes were over. Perhaps it is an entirely unremarkable Tuesday.
-
-Three quite different worlds of significance can become available through the same sound.
-
-There is a wonderful intimacy between what the world makes available and what a person has become capable of encountering through it.
-
-The room may be almost identical to the room in which we stood yesterday.
-
-The significance of being there may have changed profoundly.
+The room contains a great deal. But a great deal of what goes on in it comes from you.
 
 ### The two wealths
 
-Let us imagine for a moment that we could remove from this room the consequences of human intelligibility.
+Let us try two little experiments in imagination.
 
-Not merely the books, electronic devices and other things we immediately associate with intellectual accomplishment.
+In the first, suppose we could take away everything from the room and everything about the room that owes its existence to what people have worked out.
 
-Remove the furniture.
+The lamp goes. The carpet goes. So do the walls and the roof. We can take away the glass, the paint, the electricity, the water supply and the bed itself.
 
-Remove the clothing.
+But we are not quite finished. We would have to take away the means of making the tools which made all these things possible, the discoveries by which materials can be measured, transported and joined together, and the ways people have learnt to organise such enormous undertakings among themselves.
 
-Remove the means of obtaining a comfortable temperature, the means of admitting light, the means of washing, and the arrangements through which the building is supported.
+Goodness knows where we would be standing when we had finished.
 
-Remove the understanding that makes a bedroom distinguishable from a kitchen, and the organisation through which several human beings can inhabit a building without continually interfering with one another's activities.
+Now put everything back.
 
-Remove the vocabulary through which people can make their needs known while the building is being constructed.
+Leave the shoes by the bed, the little clock on the table and the key on the hook beside the door. Have somebody come into the room who has never encountered any of these things before.
 
-Remove the understanding through which the materials can be measured, transported and assembled.
+The clock is telling the time. This person cannot tell the time from it.
 
-It becomes very difficult to know where to stop.
+The shoes are perfectly good shoes. They may have no idea what they are for.
 
-Now imagine the opposite difficulty.
+The door is unlocked. They have yet to discover how to open it.
 
-Leave the room exactly as it is. Leave every article of clothing, every electrical arrangement and every piece of furniture in its place. Imagine that the person who enters has no acquaintance whatever with their significance.
+The room is as rich as it was a moment ago. The person can make very little use of it yet.
 
-How differently that person would inhabit the room.
+Yet there is a wonderful wealth in the person who has come into it. They might notice something about the handle, try a movement and discover that the door opens. Perhaps somebody else comes in and shows them what to do with the shoes.
 
-Even the first little discovery that a particular movement of the handle makes the door open would be an event of considerable importance.
+A new little history of learning begins.
 
-The first imagined removal brought into view the intelligibility accumulated around the individual. The second brings into view the intelligibility through which the individual participates in the accumulation.
+There are two kinds of wealth that come together in the most ordinary day of a human life.
 
-These are two extraordinary wealths.
+There is the wealth of what human beings have worked out before us, and there is the ability we have to make sense of things, and all that we have learnt through exercising it.
 
-They have become so intimately related in the ordinary conduct of our lives that we rarely distinguish them.
+With the first, we do not have to invent the wheel whenever we want to go somewhere.
 
-*We live amidst the consequences of understanding, through an understanding that is continually acquiring consequences of its own.*
+With the second, we are not confined to going to the places other people have been.
 
-It is difficult to find an ordinary activity which owes nothing to the discoveries of other human beings.
-
-Nor would the consequences of those discoveries become an intelligible inheritance in the absence of someone capable of encountering them.
-
-Civilisation is continually renewed in the encounter between these two wealths.
+Try to imagine one of these wealths without the other for a moment. Our bedroom experiments have given us a little glimpse of what might happen. We have good reason to be delighted with both.
 
 ### On the bus
 
 Someone presses a button.
 
-A little light comes on.
+The little sign lights up. The bus stops a short while later and the person gets off.
 
-The bus continues on its way.
+There is a lovely economy to this arrangement. The driver now knows something that matters to the passenger without needing to know very much about the passenger at all.
 
-A few moments later it stops, a door opens and a person steps onto the pavement.
+It would be quite a bus if, every time you pressed the button, somebody came up to enquire why you wanted to get off.
 
-To someone who has never travelled by bus, this succession might be very difficult to understand. The other passengers, however, have scarcely given it a thought.
+Perhaps the passenger had seen a friend out of the window and changed their plans. Perhaps they were going to work. Perhaps they simply felt like walking the rest of the way.
 
-The passenger's intention has become relevant to a person sitting some distance away. There is no need to interrupt the driver with a lengthy exposition of the passenger's circumstances. The button furnishes a means through which one person can make an outstanding requirement intelligible to another.
+The person who designed the button didn't have to make a list of all the reasons for getting off a bus.
 
-It is worth considering what need not be communicated.
+The same arrangement will serve the passenger going to meet a friend and the passenger going home to be alone.
 
-The driver does not need to know why the passenger is getting off. It might be to go to work, to visit a friend, to take a walk, or to purchase a birthday present. Perhaps the passenger has changed their mind about where they are going.
+And we live amongst an astonishing number of arrangements of this kind.
 
-The same facility accommodates all these possibilities.
+A pavement can be walked along for reasons its builders never considered. A library may contain a book through which a reader makes a discovery its founder could not have imagined. Even the words with which we speak to one another are still capable of doing things that have never been done with them before.
 
-It would be quite a different accomplishment to construct an arrangement which could receive a request but which first required a person to establish the worthiness of their purpose.
-
-The ordinary stop button has no such curiosity.
-
-There is an interesting kind of hospitality in an arrangement whose usefulness is not restricted to the purposes of the people who established it.
-
-A pavement can be walked along for reasons its builders did not contemplate. A library can furnish the means of an inquiry that its founders would not have understood. A word can become the means of articulating an understanding which its earliest users never acquired.
-
-An invention need not embody the intentions of its future users in order to be of service to them.
-
-What has been inherited is not always an understanding of what should be done.
-
-It can be an availability through which something of our own can be done.
+We have received the means. There is considerable freedom in what we do with them.
 
 ### The conversation nobody prepared
 
-A person is sitting next to another person on the bus.
+On the same bus, two people who have never met are sitting beside one another.
 
-They have never met before.
+'Is this the bus that goes past the hospital?'
 
-One asks whether this bus goes past the hospital. The other explains that it goes quite near the hospital but that there is a shorter walk from the next stop than from the stop marked Hospital.
+'It goes very near it. You're better off getting out at the next stop, though.'
 
-A question arises about which side of the road to cross.
+'Really? I haven't been down this way for years. Is the entrance still on the same road?'
 
-The first person looks through the window, recognises the junction to which the other is referring, and asks whether the entrance is still where it used to be.
+'No, they moved it round the corner. See where that woman is crossing? It's down there.'
 
-It is not.
+'Oh, right. I know where you mean. Thanks very much.'
 
-Within a very short time these two people have established a rather elaborate acquaintance with one another's undertakings. They have not acquired a particularly elaborate acquaintance with one another as people.
+It is a small exchange, and most of the other passengers would have paid little attention to it.
 
-The person asking the question could recognise the difference between receiving an answer and receiving something more useful than the answer originally sought. The person responding could recognise the bearing of an apparently unasked detail upon the purpose of the question. A shared point of reference became available through a glance out of a window. An earlier understanding needed to be corrected. The implications of the correction became immediately relevant to the undertaking.
+Yet the person asking about the hospital got rather more than they had known to ask for. The other person understood why the question was being asked well enough to offer a more useful answer. They both knew where to look when a woman was pointed out through the window. Something that one of them had understood about the hospital when they were last there no longer held.
 
-Neither of them needed to be educated in the general forms of these achievements before participating in them.
+How many little discoveries went into that moment!
 
-The bus may have travelled only a few hundred metres.
+Neither needed to know what the discoveries were to be in order to begin the conversation.
 
-How frequently do we have conversations in the course of which the particular succession of accomplishments has never occurred before?
+On another occasion a passenger looking out of the window makes a remark which causes the person beside them to laugh. It was perhaps something they hadn't thought of saying until the moment before they said it.
 
-A remark makes somebody laugh.
+What did they bring to that moment?
 
-The possibility that it would be funny may have occurred to the speaker a moment before saying it. Something said earlier and something just noticed acquire an unexpected bearing on one another.
+A language, innumerable earlier conversations, knowledge of the place outside the window, the things they had been speaking of a moment before, and quite possibly something that we would never be in a position to uncover.
 
-For a moment, something that had not been available to either person becomes available to them both.
+What emerged between them was not waiting somewhere in a book of all the things two people can say to one another on a bus.
 
-There was no stock of conversations from which that particular conversation needed to be selected.
+Every day we participate in conversations that have never been had before.
 
-This is one of the ways in which we inhabit the inheritance differently.
-
-The bus was built before either of these people boarded it. The facilities by which they communicate have an older history still. They may derive a considerable part of their acquaintance with the world from people who are no longer alive.
-
-Nevertheless, between them something has just occurred which was not contained in the history of the bus, the button, the language, or either person's earlier life.
-
-The past has furnished them with circumstances in which they can accomplish something new.
+We can receive such a great deal from the past and still be the people through whom something entirely new comes into the world.
 
 ### Something you can return to
 
-Any ordinary object offers another entrance to this inquiry. How much intelligibility had to become available before it could enter a life in this particular form?
+If there is a pencil on the table, or a pair of spectacles, or even a teaspoon, it might be pleasant to give it a moment's attention.
 
-*There is room to follow any of these histories for as long as it interests us.*
+There are two histories you could follow.
 
-The sock has not changed.
+Try to follow its history as far as you can. How many things would somebody have had to understand before it could have been made? Your mind might wander off in directions that had never occurred to you in the presence of a teaspoon.
 
-The clock has not changed.
+Or consider the history of your own acquaintance with it. Can you remember a child learning to hold a spoon? You may have held a spoon so many thousands of times that it would never occur to you to congratulate yourself on the ability.
 
-The door handle has not changed.
+The ease with which we now do a thing can conceal how much there once was for us to learn.
 
-They may, however, occupy a different place in our attention.
+The little things around us are rich in both kinds of history.
 
-There is a curious asymmetry between the effort of acquiring a distinction and the ease with which we subsequently exercise it. A child may spend days learning to distinguish the hands of a clock. Years later, a glance is enough.
+You need not pursue either of these inquiries before we go on. The spoon can wait.
 
-Our acquaintance with these things develops through an activity quite as familiar as the things themselves.
+There is something much closer to hand that I would like us to consider.
 
-We can move amongst meanings, discover their significance, and quietly make one of them the means of understanding another.
+All this time we have been making our way through a succession of words. Perhaps you have been hearing them inwardly in a voice of your own. Perhaps what you have been understanding has been much more interesting to you than the words themselves.
 
-That activity is close at hand.
+And we have had something of the pleasure of a conversation without having heard one another speak.
 
-*It accompanies every sentence of our reading.*
-
-Let us turn our attention to the voice.
+Let us stay with the voice for a little while.
 
 ## Chapter Two — The Voice Within
 
