@@ -1,0 +1,580 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coherence Calculus — 54-Term Glossary Mapping (Moloneyan–Metatron)</title>
+
+<style>
+  :root {
+    --bg: #0b0f14;
+    --card: #111823;
+    --ink: #e6eef8;
+    --muted: #9fb3c8;
+    --accent: #7cc4ff;
+    --op-grad: #ffd166;
+    --op-div: #06d6a0;
+    --op-curl: #ef476f;
+    --op-int: #8ecae6;
+    --op-curlstar: #ffd6e0;
+    --op-id: #c2f970;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--ink); font: 15px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { padding: 28px 24px; border-bottom: 1px solid #1e2633; background: linear-gradient(180deg, #0b0f14 0%, #0b0f14 60%, #0e1420 100%); }
+  header h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: .3px; }
+  header .meta { color: var(--muted); font-size: 13px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px; display: grid; grid-template-columns: 1fr; gap: 18px; }
+  .card { background: var(--card); border: 1px solid #1e2633; border-radius: 14px; padding: 18px 18px 14px; box-shadow: 0 1px 0 #0a0f16, 0 8px 30px rgba(0,0,0,.25); }
+  h2 { margin: 0 0 10px; font-size: 18px; }
+  h3 { margin: 14px 0 8px; font-size: 16px; }
+  p { margin: 8px 0; color: #d9e6f2; }
+  .muted { color: var(--muted); }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .pill { display:inline-block; padding:4px 8px; border-radius:999px; font-size:12px; margin-right:6px; color:#0b0f14; font-weight:600; }
+  .grad { background: var(--op-grad); }
+  .div { background: var(--op-div); }
+  .curl { background: var(--op-curl); }
+  .int { background: var(--op-int); }
+  .curlstar { background: var(--op-curlstar); color:#111; }
+  .id { background: var(--op-id); }
+  .legend { display:flex; gap:8px; flex-wrap:wrap; }
+  .table { width:100%; border-collapse: collapse; border: 1px solid #1e2633; }
+  .table th, .table td { border-bottom: 1px solid #1e2633; padding: 10px 10px; text-align:left; vertical-align: top; }
+  .table th { background:#0e1520; color:#cfe3fb; position: sticky; top:0; }
+  .table tr:hover { background:#0e1520; }
+  .kicker { color:#cfe3fb; font-weight:700; font-size:13px; letter-spacing:.2px; text-transform: uppercase; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+  .hr { height:1px; background:#1e2633; margin: 8px 0 2px; }
+  footer { color: var(--muted); padding: 8px 24px 24px; text-align:center; font-size:12px; }
+  .toc a { display:block; padding:6px 0; }
+</style>
+
+</head>
+<body>
+<header>
+  <h1>Coherence Calculus — 54-Term Glossary Mapping (Moloneyan–Metatron)</h1>
+  <div class="meta">Generated 2025-10-18 21:26:32 • Base: 60° hex manifold • Grammar O₆ = {∇, div, curl, ∇·, curl*, I}</div>
+</header>
+<main>
+  
+<div class="card">
+  <div class="kicker">Thesis</div>
+  <h2 id="thesis">Closed Grammar, Fixed Forms</h2>
+  <p><b>T1.</b> The six operator classes <span class="mono">O₆ = {∇, div, curl, ∇·, curl*, I}</span> generate every coherence-preserving move available to mathematics on the 60° manifold.</p>
+  <p><b>T2.</b> The 54 glossary terms are the fixed configurations (normal forms) reached when compositions of <span class="mono">O₆</span> close.</p>
+  <p><b>T3.</b> Usability criterion: if a target process cannot be expressed as a path in <span class="mono">&lt;O₆&gt;</span> that lands in some subset of the 54 fixed forms, then either the formulation is incoherent on this base, or a different base manifold is required.</p>
+</div>
+
+  
+<div class="card">
+  <div class="kicker">Coherence Calculus</div>
+  <h2 id="calculus">How to Analyze Any Problem</h2>
+  <ol>
+    <li><b>Tag the operator path.</b> Write the smallest composition in <span class="mono">&lt;O₆&gt;</span> that moves inputs to outputs.</li>
+    <li><b>Reduce to a glossary normal form.</b> Simplify using hex symmetries and adjoint identities until you land in one (or a product) of the 54 invariants.</li>
+    <li><b>Score coherence.</b> Track minimal coherence μ across steps; if it drops below threshold, the formulation is off-manifold.</li>
+    <li><b>Decide feasibility.</b> If no reduction reaches any of the 54, re-express the problem or change the geometric base.</li>
+  </ol>
+  <div class="hr"></div>
+  <h3>Core Identities</h3>
+  <ul>
+    <li><span class="mono">div ∘ curl = 0</span>, <span class="mono">curl ∘ ∇ = 0</span>, adjoints: <span class="mono">⟨div·, ⟩ = ⟨ , ∇·⟩</span>, <span class="mono">⟨curl·, ⟩ = ⟨ , curl*⟩</span></li>
+    <li>Hex rotational invariance <span class="mono">R₆₀⁶ = I</span>; similarity transports lengths (scale) but not angles.</li>
+  </ul>
+</div>
+
+  
+<div class="card">
+  <div class="kicker">The 54 Invariants</div>
+  <h2 id="mapping">Glossary → Operator Mapping</h2>
+  
+<div class="legend">
+  <span class="pill grad">∇ gradient</span>
+  <span class="pill div">div divergence</span>
+  <span class="pill curl">curl rotation</span>
+  <span class="pill int">∇· integration (adjoint of div)</span>
+  <span class="pill curlstar">curl* counter-rotation (adjoint)</span>
+  <span class="pill id">I closure/identity</span>
+</div>
+
+  <div style="height:10px"></div>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Term</th>
+        <th>Primary Operator</th>
+        <th>Secondary</th>
+        <th>1‑line Rationale</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td class="mono">01</td>
+        <td><b>angle</b></td>
+        <td><span class="pill grad">∇</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Directional contrast; projection-defined.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">02</td>
+        <td><b>orthogonality</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Cancel rotation to 90°; symmetry restore.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">03</td>
+        <td><b>measure</b></td>
+        <td><span class="pill grad">∇</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Scalar field readout; norm.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">04</td>
+        <td><b>tangent</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill grad">∇</span></td>
+        <td class="muted">Local rotational contact; derivative orientation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">05</td>
+        <td><b>symmetry</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Global balance under group action.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">06</td>
+        <td><b>equidistance</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Integrated balance of distances.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">07</td>
+        <td><b>equivalence</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Invariance under structure-preserving maps.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">08</td>
+        <td><b>radical axis</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill int">∇·</span></td>
+        <td class="muted">Perpendicular locus by counter-rotation + balance.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">09</td>
+        <td><b>orthogonal bisector</b></td>
+        <td><span class="pill grad">∇</span> <span class="muted">primary</span></td>
+        <td><span class="pill curlstar">curl*</span></td>
+        <td class="muted">Gradient normal with symmetry restore.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">10</td>
+        <td><b>power of a point</b></td>
+        <td><span class="pill grad">∇</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Radial potential derivative.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">11</td>
+        <td><b>inversion mapping</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Radial–angular conjugation (rotation in tensor space).</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">12</td>
+        <td><b>homothety center</b></td>
+        <td><span class="pill grad">∇</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Extremum of scale potential; fixed point.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">13</td>
+        <td><b>orthogonal family</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Family stabilized by counter-rotation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">14</td>
+        <td><b>reflection composition</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">180° rotation equivalence; flip operator.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">15</td>
+        <td><b>coaxial reflection duality</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill curlstar">curl*</span></td>
+        <td class="muted">Paired rotation–counter-rotation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">16</td>
+        <td><b>orthogonal conjugate circle</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill curlstar">curl*</span></td>
+        <td class="muted">Mutual coupling at right angles.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">17</td>
+        <td><b>limiting point interchange</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Rotation swaps limiting sets.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">18</td>
+        <td><b>symmetric inversion</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Inversion commuting with lattice rotation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">19</td>
+        <td><b>orthogonal mirror pair</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill curlstar">curl*</span></td>
+        <td class="muted">Locked counter-rotations.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">20</td>
+        <td><b>orthogonal-family invariance</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Family stable under rotation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">21</td>
+        <td><b>axis–circle conjugate</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Axis/circle pairing via adjoint twist.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">22</td>
+        <td><b>reflective axis duality</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Axis as dual under reflection adjoint.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">23</td>
+        <td><b>conjugate dual pair</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Mutual inverses under rotation group.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">24</td>
+        <td><b>chain equilibrium</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Integrated balance along a cycle.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">25</td>
+        <td><b>conjugate inversion</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Inversion as a conjugacy action.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">26</td>
+        <td><b>conjugate equilibrium</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Balance fixed under a conjugation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">27</td>
+        <td><b>axial homology</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill int">∇·</span></td>
+        <td class="muted">Conserved flow along an axis.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">28</td>
+        <td><b>homology plane</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill int">∇·</span></td>
+        <td class="muted">Plane where homology flow balances.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">29</td>
+        <td><b>dual-axis equilibrium</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Two-axis integrated cancellation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">30</td>
+        <td><b>orthogonal lattice extension</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Extend grid while keeping right-angle cancelations.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">31</td>
+        <td><b>dual-plane homothety</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Scale flow across parallel planes.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">32</td>
+        <td><b>homology-inversion coupling</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Distributed flow meets rotation.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">33</td>
+        <td><b>axial projection conjugacy</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Commutation back to canonical frame.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">34</td>
+        <td><b>focal power equilibrium</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill int">∇·</span></td>
+        <td class="muted">Divergence-free focal frame.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">35</td>
+        <td><b>axial homology invariant plane</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Plane of zero net flux.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">36</td>
+        <td><b>rotational–axial homology bridge</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Coupling of flows regimes.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">37</td>
+        <td><b>tetrahedral symmetry</b></td>
+        <td><span class="pill div">div</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Distribution under T (3-fold) actions.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">38</td>
+        <td><b>diagonal–axial projection</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill div">div</span></td>
+        <td class="muted">Rotate between diagonal/axial frames.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">39</td>
+        <td><b>tetrahedral homology closure</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill div">div</span></td>
+        <td class="muted">Closed 3D axial-flow mode.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">40</td>
+        <td><b>diagonal–octahedral duality</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Rotate into cubic/octahedral dual.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">41</td>
+        <td><b>inter-polyhedral equilibrium</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill int">∇·</span></td>
+        <td class="muted">Global balance across solids.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">42</td>
+        <td><b>harmonic equilibrium</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Stationary harmonic state.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">43</td>
+        <td><b>equilibrium stratum</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Surface of zero net flux.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">44</td>
+        <td><b>dual-harmonic coupling</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill curlstar">curl*</span></td>
+        <td class="muted">Closed self-pair in spectrum (adjoint).</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">45</td>
+        <td><b>inter-polyhedral fixed harmonic</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Fixed spectral mode across polyhedra.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">46</td>
+        <td><b>extended homology manifold Π°</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill div">div</span></td>
+        <td class="muted">Manifold where homology flows terminate.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">47</td>
+        <td><b>cyclic harmonic exchange</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Order-3 closed cycle C→D→I→C.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">48</td>
+        <td><b>dual-manifold reciprocity</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Swap manifolds by adjoint twist.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">49</td>
+        <td><b>harmonic integration manifold</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Integrated locus where harmonic form closes.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">50</td>
+        <td><b>resonance quantization</b></td>
+        <td><span class="pill id">I</span> <span class="muted">primary</span></td>
+        <td><span class="pill curl">curl</span></td>
+        <td class="muted">Discrete spectrum = closed orbit condition.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">51</td>
+        <td><b>propagative resonance</b></td>
+        <td><span class="pill curl">curl</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Measure-preserving propagation along resonance paths.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">52</td>
+        <td><b>reciprocal harmonic pair</b></td>
+        <td><span class="pill curlstar">curl*</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Σ↔ι pair maintaining flux balance.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">53</td>
+        <td><b>extended equilibrium stratum</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">2-D sheets of harmonic equilibrium in Π⁴.</td>
+      </tr>
+    
+      <tr>
+        <td class="mono">54</td>
+        <td><b>stratum transport law</b></td>
+        <td><span class="pill int">∇·</span> <span class="muted">primary</span></td>
+        <td><span class="pill id">I</span></td>
+        <td class="muted">Conservation/advection across strata.</td>
+      </tr>
+    
+    </tbody>
+  </table>
+</div>
+
+  
+<div class="card">
+  <div class="kicker">Worked Examples</div>
+  <h2 id="examples">Modern Theorems, Reduced</h2>
+  <h3>Fourier Transform (ℝⁿ)</h3>
+  <p><span class="pill grad">∇</span> → phase-coupled <span class="pill curl">curl</span> → <span class="pill id">I</span> (Plancherel). Normal forms: harmonic equilibrium, dual‑harmonic coupling, resonance quantization.</p>
+  <h3>Noether’s Theorem</h3>
+  <p><span class="pill curl">curl</span> (symmetry) → <span class="pill div">div</span> (current) → <span class="pill int">∇·</span> (integrated charge) → <span class="pill id">I</span>. Normal forms: symmetry, equivalence, equilibrium stratum.</p>
+</div>
+
+  
+<div class="card">
+  <div class="kicker">Essence</div>
+  <h2 id="essence">What We’ve Shown</h2>
+  <ul>
+    <li><b>Closed grammar:</b> six operators (∇, div, curl, ∇·, curl*, I) suffice to generate all coherence-preserving moves on the 60° manifold.</li>
+    <li><b>Fixed vocabulary:</b> the 54 glossary terms are the stable normal forms (fixed points) of that grammar.</li>
+    <li><b>Operational test:</b> if a problem can’t be expressed as a short composition in <span class="mono">&lt;O₆&gt;</span> that lands in these forms, it’s off-base for this geometry.</li>
+    <li><b>Unified lens:</b> the same calculus reads geometry, algebra, logic, perception, and machine representations because each preserves coherence under transformation.</li>
+  </ul>
+</div>
+
+</main>
+<footer>
+  © Coherence Ledger • Moloneyan–Metatron Project — This document summarizes the operator grammar and the 54 fixed invariants.
+</footer>
+</body>
+</html>
