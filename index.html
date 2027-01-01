@@ -138,6 +138,13 @@
     @media(max-width:620px) { .chapter-nav { gap:.4rem; } .chapter-nav label { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap; } .chapter-nav select { font-size:14px; } }
     @media(max-width:760px) { .bar { flex-wrap:wrap; gap:.4rem; } .tabs { order:3; width:100%; } .tabs button { flex:1; padding:.55rem .35rem; } }
     @media(max-width:360px) { .tabs { gap:.1rem; } .tabs button { font-size:12px; padding:.5rem .15rem; } }
+    .sequence-nav { display:flex; flex-wrap:wrap; gap:.4rem 1rem; align-items:baseline; justify-content:space-between; font:13px/1.5 var(--sans); border-block-end:1px solid var(--line); padding:0 0 .75rem; margin:0 0 1.5rem; }
+    .sequence-nav[hidden] { display:none; }
+    .sequence-nav a { overflow-wrap:anywhere; }
+    .sequence-nav .sequence-previous { margin-right:auto; }
+    .sequence-nav .sequence-next { margin-left:auto; }
+    .sequence-nav-bottom { border-block:1px solid var(--line); padding:.75rem 0; margin:2rem 0 0; }
+    @media print { .sequence-nav { display:none!important; } }
     .reading-source { display:none; }
     @media(max-width:850px) { .reading-source { display:inline-block; font:12px/1.5 var(--sans); margin:0 0 1rem; } }
     @media print { .reading-source { display:none; } }
@@ -173,7 +180,9 @@
     <main id="reader" tabindex="-1">
       <div class="status" id="status" role="status">Opening the manuscript…</div>
       <a class="reading-source" id="mobile-source" href="MANUSCRIPT.md">Markdown source</a>
+      <nav class="sequence-nav" id="sequence-top" aria-label="Related research documents" hidden></nav>
       <article id="text" class="manuscript" aria-label="Manuscript"></article>
+      <nav class="sequence-nav sequence-nav-bottom" id="sequence-bottom" aria-label="Continue the research sequence" hidden></nav>
       <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a> or the <a href="Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md">twenty-eight imagined readings</a>. All research documents are listed in the <a href="README.md">complete repository guide</a>.</p></noscript>
     </main>
   </div>
@@ -191,6 +200,8 @@
   "appendices": "THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md",
   "reflections": "Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md",
   "research": "README.md",
+  "undertaking": "WHAT_INTELLECTUAL_WORK_IS_LOOKING_TO_BE_DONE.md",
+  "method": "MAKING_INTELLIGIBILITY_ITSELF_INTELLIGIBLE.md",
   "recognition": "THE_FIFTY_FOUR_IN_LIVING_RECOGNITION.md",
   "control": "THE_54_CONTROL%20%281%29.md",
   "examination": "STRUCTURAL_EXAMINATION_REGISTER.md",
@@ -206,6 +217,8 @@
       appendices:{name:"Appendices",unit:"appendix",start:"Start of appendices",opening:"Opening the appendices…"},
       reflections:{name:"Reflections",unit:"reading",start:"Twenty-eight possible readings",opening:"Opening the reflections…"},
       research:{"name":"Research and reading guide","unit":"section","start":"Start of document","opening":"Opening Research and reading guide…"},
+      undertaking:{"name":"What Intellectual Work Is Looking to Be Done?","unit":"section","start":"Start of document","opening":"Opening What Intellectual Work Is Looking to Be Done?…"},
+      method:{"name":"Making Intelligibility Itself Intelligible","unit":"section","start":"Start of document","opening":"Opening Making Intelligibility Itself Intelligible…"},
       recognition:{"name":"The Fifty-Four in Living Recognition","unit":"section","start":"Start of document","opening":"Opening The Fifty-Four in Living Recognition…"},
       control:{"name":"The 54 — Controlling Reference","unit":"section","start":"Start of document","opening":"Opening The 54 — Controlling Reference…"},
       examination:{"name":"Structural Examination Register","unit":"section","start":"Start of document","opening":"Opening Structural Examination Register…"},
@@ -864,6 +877,17 @@
     const source = document.getElementById("source");
     const mobileSource = document.getElementById("mobile-source");
     const primaryViews = new Set(["manuscript","appendices","reflections"]);
+    const researchSequence = ["undertaking","method","recognition"];
+    function updateResearchSequence(view) {
+      const pos=researchSequence.indexOf(view);
+      for(const nav of [document.getElementById("sequence-top"),document.getElementById("sequence-bottom")]) {
+        nav.replaceChildren(); nav.hidden=pos<0;
+        if(pos<0)continue;
+        const previous=researchSequence[pos-1],next=researchSequence[pos+1];
+        const a=document.createElement("a"); a.className="sequence-previous"; a.href="#"+(previous||"research"); a.textContent=previous?"Previous: "+viewInfo[previous].name:"Research guide"; nav.append(a);
+        const b=document.createElement("a"); b.className="sequence-next"; b.href="#"+(next||"research"); b.textContent=next?"Next: "+viewInfo[next].name:"Research guide"; nav.append(b);
+      }
+    }
     const buttons = Array.from(document.querySelectorAll("[data-view]"));
     let current = null, generation = 0;
     const escapeHTML = s => s.replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
@@ -1028,6 +1052,7 @@
       const ticket=++generation; current=null;
       const tab=primaryViews.has(view)?view:"research";
       buttons.forEach(b=>b.dataset.view===tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+      updateResearchSequence(view);
       source.href=files[view]; mobileSource.href=files[view]; text.className=view; text.setAttribute("aria-label",viewInfo[view].name);
       text.replaceChildren(); toc.replaceChildren(); clearChapterControl(view);
       status.textContent=viewInfo[view].opening;

@@ -4,9 +4,16 @@ An investigation into the nature, constitution and exercise of intelligibility, 
 
 [Open the public reading site](https://titanicparker.github.io/the-intelligibility-you-already-possess/)
 
-## From lived recognition into the architecture
+## The recent research sequence
 
-- [The Fifty-Four in Living Recognition](THE_FIFTY_FOUR_IN_LIVING_RECOGNITION.md) — the latest working document: 216 encounters, three candidate realisations and one neighbouring contrast for each cell. Begin here to experience the forms before naming them. The examples are working proposals, not adjudicated findings.
+These three documents form a continuous undertaking. Read them in this order to follow the emergence of the reflexive method, or begin with the third to exercise it directly.
+
+1. [What Intellectual Work Is Looking to Be Done?](WHAT_INTELLECTUAL_WORK_IS_LOOKING_TO_BE_DONE.md) — independent investigation of the accumulated repository, its conjunctions, and what intellectual work becomes possible through them (30 December 2026).
+2. [Making Intelligibility Itself Intelligible](MAKING_INTELLIGIBILITY_ITSELF_INTELLIGIBLE.md) — working document 01: the statement of the reflexive educational method and its first exercise (1 January 2027).
+3. [The Fifty-Four in Living Recognition](THE_FIFTY_FOUR_IN_LIVING_RECOGNITION.md) — the latest working document: 216 encounters, three candidate realisations and one neighbouring contrast for each cell. Begin here to experience the forms before naming them. The examples are working proposals, not adjudicated findings.
+
+## Living intelligibility
+
 - [The Living Dynamics of Intelligibility](The_Living_Dynamics_of_Intelligibility.md) — intelligibility in unfolding activity, voice, anticipation and inheritance.
 - [Intelligibility in the Course of Life: 100 Working Passages](Intelligibility_in_the_Course_of_Life_100_Working_Passages.md) — exploratory passages connecting familiar circumstances with accomplished intelligibility.
 
@@ -32,7 +39,7 @@ An investigation into the nature, constitution and exercise of intelligibility, 
 
 ## How these resources belong together
 
-The controlling reference and appendices furnish distinctions that can be exercised in the mathematical, living and literary fields. The structural register preserves what remains open. The new recognition document turns that accumulated material into an educational encounter with the architecture itself. Read it alongside the living dynamics, the working passages and the structural register, not as a replacement for them.
+The controlling reference and appendices furnish distinctions that can be exercised in the mathematical, living and literary fields. The structural register preserves what remains open. The independent investigation identifies what becomes available through the conjunction of the documents; the first working document develops the reflexive method; the recognition document turns that method into a finite educational field of 216 encounters with the architecture itself. Read it alongside the living dynamics, the working passages and the structural register, not as a replacement for them.
 
 This guide is a navigation aid, not a canonical definition or revision. Historical evidence, working hypotheses, illustrative realisations and the controlling reference retain their distinct statuses.
 
