@@ -136,6 +136,11 @@
     #toc a[aria-current="location"] { color:var(--accent); border-left:2px solid var(--accent); font-weight:650; }
     @media(max-width:850px) { .chapter-nav { padding:0 1rem .65rem; } }
     @media(max-width:620px) { .chapter-nav { gap:.4rem; } .chapter-nav label { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap; } .chapter-nav select { font-size:14px; } }
+    @media(max-width:760px) { .bar { flex-wrap:wrap; gap:.4rem; } .tabs { order:3; width:100%; } .tabs button { flex:1; padding:.55rem .35rem; } }
+    @media(max-width:360px) { .tabs { gap:.1rem; } .tabs button { font-size:12px; padding:.5rem .15rem; } }
+    .reading-source { display:none; }
+    @media(max-width:850px) { .reading-source { display:inline-block; font:12px/1.5 var(--sans); margin:0 0 1rem; } }
+    @media print { .reading-source { display:none; } }
   </style>
 </head>
 <body>
@@ -147,6 +152,7 @@
         <button type="button" data-view="manuscript" aria-current="page">Manuscript</button>
         <button type="button" data-view="appendices">Appendices</button>
         <button type="button" data-view="reflections">Reflections</button>
+        <button type="button" data-view="research">Research</button>
       </nav>
       <button id="quote-toggle" class="quote-button" type="button" aria-pressed="false" title="Select a sentence or highlight a passage to make a shareable image">Quote image</button>
     </div>
@@ -166,8 +172,9 @@
     </aside>
     <main id="reader" tabindex="-1">
       <div class="status" id="status" role="status">Opening the manuscript…</div>
+      <a class="reading-source" id="mobile-source" href="MANUSCRIPT.md">Markdown source</a>
       <article id="text" class="manuscript" aria-label="Manuscript"></article>
-      <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a> or the <a href="Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md">twenty-eight imagined readings</a>.</p></noscript>
+      <noscript><p>To read the original text, open the <a href="MANUSCRIPT.md">manuscript</a> the <a href="THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md">appendices</a> or the <a href="Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md">twenty-eight imagined readings</a>. All research documents are listed in the <a href="README.md">complete repository guide</a>.</p></noscript>
     </main>
   </div>
   <dialog class="quote-dialog" id="quote-dialog" aria-labelledby="quote-title">
@@ -179,11 +186,35 @@
   <iframe id="stencil-frame" src="theorem-zero-stencil.html" title="Theorem Zero quote background" aria-hidden="true" tabindex="-1"></iframe>
   <script>
     "use strict";
-    const files = { manuscript: "MANUSCRIPT.md", appendices: "THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md", reflections: "Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md" };
+    const files = {
+  "manuscript": "MANUSCRIPT.md",
+  "appendices": "THE_INTELLIGIBILITY_YOU_ALREADY_POSSESS.md",
+  "reflections": "Twenty_Eight_Readings_of_The_Intelligibility_You_Already_Possess.md",
+  "research": "README.md",
+  "recognition": "THE_FIFTY_FOUR_IN_LIVING_RECOGNITION.md",
+  "control": "THE_54_CONTROL%20%281%29.md",
+  "examination": "STRUCTURAL_EXAMINATION_REGISTER.md",
+  "comparison": "COMPARATIVE_RESOLUTION_OF_THE_TWO_54_REPERTOIRES.md",
+  "mathematics": "APPENDIX_C_MATHEMATICAL_COMPANION_FIELD.md",
+  "living": "The_Living_Dynamics_of_Intelligibility.md",
+  "passages": "Intelligibility_in_the_Course_of_Life_100_Working_Passages.md",
+  "editorial": "CONSTITUTIVE_EDITORIAL_REGISTER.md",
+  "questions": "The%20Questions%20Behind%20the%20Book.md"
+};
     const viewInfo = {
       manuscript:{name:"Manuscript",unit:"chapter",start:"Start of book",opening:"Opening the manuscript…"},
       appendices:{name:"Appendices",unit:"appendix",start:"Start of appendices",opening:"Opening the appendices…"},
-      reflections:{name:"Reflections",unit:"reading",start:"Twenty-eight possible readings",opening:"Opening the reflections…"}
+      reflections:{name:"Reflections",unit:"reading",start:"Twenty-eight possible readings",opening:"Opening the reflections…"},
+      research:{"name":"Research and reading guide","unit":"section","start":"Start of document","opening":"Opening Research and reading guide…"},
+      recognition:{"name":"The Fifty-Four in Living Recognition","unit":"section","start":"Start of document","opening":"Opening The Fifty-Four in Living Recognition…"},
+      control:{"name":"The 54 — Controlling Reference","unit":"section","start":"Start of document","opening":"Opening The 54 — Controlling Reference…"},
+      examination:{"name":"Structural Examination Register","unit":"section","start":"Start of document","opening":"Opening Structural Examination Register…"},
+      comparison:{"name":"Comparative Resolution of the Two 54 Repertoires","unit":"section","start":"Start of document","opening":"Opening Comparative Resolution of the Two 54 Repertoires…"},
+      mathematics:{"name":"Mathematical Companion Field","unit":"section","start":"Start of document","opening":"Opening Mathematical Companion Field…"},
+      living:{"name":"The Living Dynamics of Intelligibility","unit":"section","start":"Start of document","opening":"Opening The Living Dynamics of Intelligibility…"},
+      passages:{"name":"Intelligibility in the Course of Life","unit":"section","start":"Start of document","opening":"Opening Intelligibility in the Course of Life…"},
+      editorial:{"name":"Constitutive Editorial Register","unit":"section","start":"Start of document","opening":"Opening Constitutive Editorial Register…"},
+      questions:{"name":"The Questions Behind the Book","unit":"chapter","start":"Start of document","opening":"Opening The Questions Behind the Book…"}
     };
     const reflectionGuide = [
   {
@@ -831,20 +862,38 @@
     const readerHeader=document.querySelector("header");
     let chapterHeadings=[], chapterLinks=[], scrollPending=false;
     const source = document.getElementById("source");
+    const mobileSource = document.getElementById("mobile-source");
+    const primaryViews = new Set(["manuscript","appendices","reflections"]);
     const buttons = Array.from(document.querySelectorAll("[data-view]"));
     let current = null, generation = 0;
     const escapeHTML = s => s.replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
     function inline(s) {
       const codes = [];
+      const links = [];
+      function linkTarget(url) {
+        const local=Object.entries(files).find(([,path])=>path===url);
+        if(local)return "#"+local[0];
+        if(url==="index.html")return "#manuscript";
+        if(url==="coherence_calculus_54_mapping%25281%2529.html"||url==="theorem-zero-stencil.html")return url;
+        if(/^https?:\/\/[^\s<>]+$/i.test(url))return url;
+        if(/^#[a-z0-9-]+$/i.test(url))return "#"+route().view+"/"+url.slice(1);
+        return null;
+      }
       let escaped = s.split(/(`[^`\n]+`)/g).map((part,i) => {
-        if (i%2 === 0) return escapeHTML(part);
+        if (i%2 === 0) return escapeHTML(part.replace(/\[([^\]\n]+)\]\(([^\s()]+)\)/g,(whole,label,url)=>{
+          const href=linkTarget(url); if(!href)return whole;
+          const key=links.length;
+          links.push('<a href="'+escapeHTML(href)+'">'+escapeHTML(label)+'</a>');
+          return "\u0003"+key+"\u0004";
+        }));
         const key = codes.length;
         codes.push("<code>" + escapeHTML(part.slice(1,-1)) + "</code>");
         return "\u0001" + key + "\u0002";
       }).join("");
       return escaped.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
         .replace(/(?<!\*)\*([^*\n]+)\*(?!\*)/g,"<em>$1</em>")
-        .replace(/\u0001(\d+)\u0002/g,(_,i)=>codes[Number(i)]);
+        .replace(/\u0001(\d+)\u0002/g,(_,i)=>codes[Number(i)])
+        .replace(/\u0003(\d+)\u0004/g,(_,i)=>links[Number(i)]);
     }
     function markdown(input) {
       const lines = input.replace(/\r\n?/g,"\n").split("\n");
@@ -936,7 +985,7 @@
     }
     function showContents(items,view) {
       toc.replaceChildren(); clearChapterControl(view);
-      chapterHeadings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-Z]/.test(h.label):view==="reflections"?h.level===3 && /^\d+\.\s/.test(h.label):h.level===2);
+      chapterHeadings=items.filter(h=>view==="appendices"? h.level===1 && /^Appendix [A-Z]/.test(h.label):view==="reflections"?h.level===3 && /^\d+\.\s/.test(h.label):view==="recognition"?h.level===2||(h.level===3&&/^\d{2}\.\s/.test(h.label)):h.level===2);
       for(const h of chapterHeadings) {
         const a=document.createElement("a"); a.href="#"+view+"/"+h.id; a.textContent=h.label; toc.append(a); chapterLinks.push(a);
         jump.append(new Option(h.label,h.id));
@@ -977,8 +1026,9 @@
       const {view,id}=route();
       if(current===view) { scrollToSection(id); return; }
       const ticket=++generation; current=null;
-      buttons.forEach(b=>b.dataset.view===view?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
-      source.href=files[view]; text.className=view; text.setAttribute("aria-label",viewInfo[view].name);
+      const tab=primaryViews.has(view)?view:"research";
+      buttons.forEach(b=>b.dataset.view===tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+      source.href=files[view]; mobileSource.href=files[view]; text.className=view; text.setAttribute("aria-label",viewInfo[view].name);
       text.replaceChildren(); toc.replaceChildren(); clearChapterControl(view);
       status.textContent=viewInfo[view].opening;
       try {
@@ -986,7 +1036,7 @@
         if(!response.ok) throw new Error("HTTP "+response.status);
         const parsed=markdown(await response.text());
         if(ticket!==generation) return;
-        text.innerHTML=parsed.html; selectedPassage=""; prepareSentences();
+        text.innerHTML=parsed.html; selectedPassage=""; if(view!=="research")prepareSentences();
         if(view==="reflections") decorateReflections();
         if(view==="manuscript") decorateChapters(parsed.contents);
         showContents(parsed.contents,view);
@@ -1030,7 +1080,7 @@
       // Work from the final sentence backwards so text offsets remain stable.
       // DOM ranges preserve emphasis and inline code instead of rewriting the prose.
       for(const block of text.querySelectorAll("p,li,h1,h2,h3,h4,h5,h6,td,th")) {
-        if(block.querySelector(".quote-sentence")||block.closest("pre"))continue;
+        if(block.querySelector(".quote-sentence,a")||block.closest("pre"))continue;
         const full=block.textContent;
         const segments=segmentSentences(full);
         for(const s of segments.reverse()) {
